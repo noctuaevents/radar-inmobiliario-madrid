@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local newsletter subscribers — contains PII
+data/newsletter-subs.json
+
+# Brainstorming session files
+.superpowers/
