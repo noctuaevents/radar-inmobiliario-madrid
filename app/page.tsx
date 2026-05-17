@@ -1,65 +1,132 @@
-import Image from "next/image";
+import type { Metadata } from 'next'
+import { getDistritos } from '@/lib/data'
+import { getArticulos as getArticulosMdx } from '@/lib/mdx'
+import { MapaMadrid } from '@/components/map/MapaMadrid'
+import { PriceBadge } from '@/components/data/PriceBadge'
+import { ArticuloCard } from '@/components/data/ArticuloCard'
+import { NewsletterForm } from '@/components/data/NewsletterForm'
+import Link from 'next/link'
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: 'Inicio',
+  description:
+    'Inteligencia inmobiliaria sobre Madrid. Precios, rankings y análisis por distrito y barrio.',
+}
+
+export default function HomePage() {
+  const distritos = getDistritos()
+  const articulos = getArticulosMdx().slice(0, 3)
+
+  const masCaros = [...distritos].sort((a, b) => b.precioMedio - a.precioMedio).slice(0, 3)
+  const masSuben = [...distritos].sort((a, b) => b.variacionAnual - a.variacionAnual).slice(0, 3)
+  const masBaratos = [...distritos].sort((a, b) => a.precioMedio - b.precioMedio).slice(0, 3)
+
+  const precioMedio = Math.round(
+    distritos.reduce((sum, d) => sum + d.precioMedio, 0) / distritos.length
+  )
+  const variacionMedia = (
+    distritos.reduce((sum, d) => sum + d.variacionAnual, 0) / distritos.length
+  ).toFixed(1)
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <>
+      {/* Hero */}
+      <section className="max-w-6xl mx-auto px-4 pt-10 pb-6">
+        <h1 className="text-3xl md:text-4xl font-black text-slate-900 mb-2">
+          Inteligencia inmobiliaria sobre <span className="text-emerald-600">Madrid</span>
+        </h1>
+        <p className="text-slate-500 text-lg mb-8 max-w-xl">
+          Precios, tendencias y análisis por distrito y barrio. Datos actualizados.
+        </p>
+
+        {/* KPI strip */}
+        <div className="grid grid-cols-3 gap-4 mb-10">
+          {[
+            { label: '€/m² medio Madrid', value: precioMedio.toLocaleString('es-ES') + ' €' },
+            { label: 'Variación interanual', value: `+${variacionMedia}%` },
+            { label: 'Distritos analizados', value: distritos.length.toString() },
+          ].map((kpi) => (
+            <div key={kpi.label} className="bg-emerald-50 rounded-xl p-4 text-center">
+              <p className="text-2xl font-black text-slate-900">{kpi.value}</p>
+              <p className="text-xs text-slate-500 mt-1">{kpi.label}</p>
+            </div>
+          ))}
+        </div>
+
+        {/* Split: map left, rankings right */}
+        <div className="grid md:grid-cols-2 gap-10">
+          <div>
+            <MapaMadrid distritos={distritos} />
+          </div>
+
+          <div className="space-y-8">
+            {[
+              { title: '💰 Más caros', href: '/ranking/mas-caros', items: masCaros },
+              { title: '📈 Más suben', href: '/ranking/mas-suben', items: masSuben },
+              { title: '🏷️ Más baratos', href: '/ranking/mas-baratos', items: masBaratos },
+            ].map((group) => (
+              <div key={group.title}>
+                <div className="flex items-center justify-between mb-2">
+                  <h2 className="font-bold text-slate-900 text-sm">{group.title}</h2>
+                  <Link href={group.href} className="text-xs text-emerald-600 hover:underline">
+                    Ver ranking completo →
+                  </Link>
+                </div>
+                <div className="space-y-1">
+                  {group.items.map((d, i) => (
+                    <Link
+                      key={d.slug}
+                      href={`/barrios/${d.slug}`}
+                      className="flex items-center justify-between px-3 py-2 bg-slate-50 rounded-lg hover:bg-emerald-50 transition-colors"
+                    >
+                      <span className="text-sm text-slate-600">
+                        <span className="text-slate-400 mr-2">{i + 1}.</span>
+                        {d.nombre}
+                      </span>
+                      <div className="flex items-center gap-2">
+                        <span className="text-sm font-bold text-slate-900">
+                          {d.precioMedio.toLocaleString('es-ES')} €
+                        </span>
+                        <PriceBadge variacion={d.variacionAnual} />
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Newsletter CTA */}
+      <section className="bg-emerald-50 border-y border-emerald-100 py-12 mt-10">
+        <div className="max-w-2xl mx-auto px-4 text-center">
+          <h2 className="text-xl font-bold text-slate-900 mb-2">
+            Recibe el pulso del mercado cada mes
+          </h2>
+          <p className="text-slate-500 text-sm mb-6">
+            Análisis de precios, barrios emergentes y tendencias en tu bandeja de entrada.
           </p>
+          <NewsletterForm />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+      </section>
+
+      {/* Latest articles */}
+      {articulos.length > 0 && (
+        <section className="max-w-6xl mx-auto px-4 py-12">
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="text-xl font-bold text-slate-900">Últimos análisis</h2>
+            <Link href="/articulos" className="text-sm text-emerald-600 hover:underline">
+              Ver todos →
+            </Link>
+          </div>
+          <div className="grid md:grid-cols-3 gap-5">
+            {articulos.map((a) => (
+              <ArticuloCard key={a.slug} articulo={a} />
+            ))}
+          </div>
+        </section>
+      )}
+    </>
+  )
 }
