@@ -1,5 +1,4 @@
-import { describe, it, expect, vi, beforeEach } from 'vitest'
-import fs from 'fs'
+import { describe, it, expect, vi } from 'vitest'
 
 const mockDistritos = [
   { slug: 'salamanca', nombre: 'Salamanca', precioMedio: 8200, variacionAnual: -0.8, ranking: 1, barrios: ['goya'] },

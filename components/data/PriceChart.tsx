@@ -32,7 +32,7 @@ export function PriceChart({ data, nombre }: PriceChartProps) {
             width={36}
           />
           <Tooltip
-            formatter={(value: number) => [`${value.toLocaleString('es-ES')} €/m²`, 'Precio']}
+            formatter={(value) => [`${Number(value).toLocaleString('es-ES')} €/m²`, 'Precio']}
             contentStyle={{ fontSize: 12, borderRadius: 8, border: '1px solid #e2e8f0' }}
           />
           <Area
