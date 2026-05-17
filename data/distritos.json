@@ -1,0 +1,23 @@
+[
+  { "slug": "salamanca", "nombre": "Salamanca", "precioMedio": 8200, "variacionAnual": -0.8, "ranking": 1, "barrios": ["goya", "recoletos", "lista", "guindalera"] },
+  { "slug": "chamartin", "nombre": "Chamartín", "precioMedio": 6400, "variacionAnual": 1.5, "ranking": 2, "barrios": ["el-viso", "prosperidad", "ciudad-jardin"] },
+  { "slug": "chamberi", "nombre": "Chamberí", "precioMedio": 6100, "variacionAnual": 2.9, "ranking": 3, "barrios": ["almagro", "rios-rosas", "vallehermoso", "gaztambide"] },
+  { "slug": "retiro", "nombre": "Retiro", "precioMedio": 5800, "variacionAnual": 2.1, "ranking": 4, "barrios": ["ibiza", "jeronimos", "estrella", "adelfas"] },
+  { "slug": "centro", "nombre": "Centro", "precioMedio": 5200, "variacionAnual": 3.2, "ranking": 5, "barrios": ["sol", "malasana", "chueca", "la-latina", "lavapies"] },
+  { "slug": "moncloa-aravaca", "nombre": "Moncloa-Aravaca", "precioMedio": 5100, "variacionAnual": 2.4, "ranking": 6, "barrios": ["arguelles", "ciudad-universitaria"] },
+  { "slug": "tetuan", "nombre": "Tetuán", "precioMedio": 4600, "variacionAnual": 5.3, "ranking": 7, "barrios": ["bellas-vistas", "cuatro-caminos", "castillejos"] },
+  { "slug": "arganzuela", "nombre": "Arganzuela", "precioMedio": 4100, "variacionAnual": 4.8, "ranking": 8, "barrios": ["legazpi", "delicias", "acacias"] },
+  { "slug": "fuencarral-el-pardo", "nombre": "Fuencarral-El Pardo", "precioMedio": 3800, "variacionAnual": 3.7, "ranking": 9, "barrios": ["mirasierra", "las-tablas"] },
+  { "slug": "barajas", "nombre": "Barajas", "precioMedio": 3700, "variacionAnual": 2.7, "ranking": 10, "barrios": ["barajas-pueblo", "timon"] },
+  { "slug": "hortaleza", "nombre": "Hortaleza", "precioMedio": 3600, "variacionAnual": 3.8, "ranking": 11, "barrios": ["hortaleza-pueblo", "pinar-del-rey"] },
+  { "slug": "ciudad-lineal", "nombre": "Ciudad Lineal", "precioMedio": 3400, "variacionAnual": 4.2, "ranking": 12, "barrios": ["pueblo-nuevo", "colina"] },
+  { "slug": "san-blas-canillejas", "nombre": "San Blas-Canillejas", "precioMedio": 2950, "variacionAnual": 3.6, "ranking": 13, "barrios": ["canillejas", "rosas"] },
+  { "slug": "latina", "nombre": "Latina", "precioMedio": 2900, "variacionAnual": 4.1, "ranking": 14, "barrios": ["aguilas", "campamento"] },
+  { "slug": "usera", "nombre": "Usera", "precioMedio": 2800, "variacionAnual": 6.2, "ranking": 15, "barrios": ["pradolongo", "moscardo"] },
+  { "slug": "carabanchel", "nombre": "Carabanchel", "precioMedio": 2700, "variacionAnual": 5.8, "ranking": 16, "barrios": ["buenavista", "comillas"] },
+  { "slug": "moratalaz", "nombre": "Moratalaz", "precioMedio": 2600, "variacionAnual": 3.9, "ranking": 17, "barrios": ["marroquina", "media-legua"] },
+  { "slug": "puente-de-vallecas", "nombre": "Puente de Vallecas", "precioMedio": 2400, "variacionAnual": 4.5, "ranking": 18, "barrios": ["entrevias", "san-diego"] },
+  { "slug": "villa-de-vallecas", "nombre": "Villa de Vallecas", "precioMedio": 2300, "variacionAnual": 3.4, "ranking": 19, "barrios": ["casco-historico-vallecas", "santa-eugenia"] },
+  { "slug": "villaverde", "nombre": "Villaverde", "precioMedio": 2200, "variacionAnual": 3.1, "ranking": 20, "barrios": ["san-andres", "butarque"] },
+  { "slug": "vicalvaro", "nombre": "Vicálvaro", "precioMedio": 2100, "variacionAnual": 2.8, "ranking": 21, "barrios": ["vicalvaro-pueblo", "valdebernardo"] }
+]
