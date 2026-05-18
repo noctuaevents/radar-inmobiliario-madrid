@@ -2,6 +2,7 @@
 import { describe, it, expect } from 'vitest'
 import { render, screen, fireEvent } from '@testing-library/react'
 import { calcularAlquilerSugerido, calcularOutputs } from '@/lib/rentabilidad'
+import { CalculadoraRentabilidad } from '@/components/herramientas/CalculadoraRentabilidad'
 
 describe('calcularOutputs', () => {
   it('calcula yield bruto, capital invertido y yield neto correctamente', () => {
@@ -20,8 +21,6 @@ describe('calcularAlquilerSugerido', () => {
 
 describe('CalculadoraRentabilidad', () => {
   it('dirty flag: editar alquiler impide que cambiar precio lo sobreescriba', () => {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const { CalculadoraRentabilidad } = require('@/components/herramientas/CalculadoraRentabilidad')
     render(<CalculadoraRentabilidad />)
     const alquilerInput = screen.getByLabelText('Alquiler mensual')
     const precioInput = screen.getByLabelText('Precio compra')
@@ -33,8 +32,6 @@ describe('CalculadoraRentabilidad', () => {
   })
 
   it('botón sugerencia automática restablece alquiler a auto(precioActual)', () => {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const { CalculadoraRentabilidad } = require('@/components/herramientas/CalculadoraRentabilidad')
     render(<CalculadoraRentabilidad />)
     const alquilerInput = screen.getByLabelText('Alquiler mensual')
     const precioInput = screen.getByLabelText('Precio compra')
@@ -48,16 +45,12 @@ describe('CalculadoraRentabilidad', () => {
   })
 
   it('precarga el precio con la prop precioInicial', () => {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const { CalculadoraRentabilidad } = require('@/components/herramientas/CalculadoraRentabilidad')
     render(<CalculadoraRentabilidad precioInicial={500_000} />)
     const precioInput = screen.getByLabelText('Precio compra')
     expect((precioInput as HTMLInputElement).value).toBe('500000')
   })
 
   it('precio=0 muestra — en yield bruto y yield neto', () => {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const { CalculadoraRentabilidad } = require('@/components/herramientas/CalculadoraRentabilidad')
     render(<CalculadoraRentabilidad />)
     const precioInput = screen.getByLabelText('Precio compra')
     fireEvent.change(precioInput, { target: { value: '0' } })
