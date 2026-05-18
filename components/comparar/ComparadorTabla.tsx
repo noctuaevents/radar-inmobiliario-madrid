@@ -9,12 +9,12 @@ interface Props {
 export function ComparadorTabla({ distritos }: Props) {
   return (
     <div className="overflow-x-auto mt-8 rounded-2xl border border-slate-200 bg-white">
-      <table className="w-full text-sm">
+      <table className="w-full text-sm" aria-label="Comparación de distritos de Madrid">
         <thead>
           <tr className="border-b border-slate-100">
-            <th className="py-3 px-5 text-left text-slate-400 font-medium w-44"></th>
+            <th scope="col" className="py-3 px-5 text-left text-slate-400 font-medium w-44"></th>
             {distritos.map((d) => (
-              <th key={d.slug} className="py-3 px-5 text-left">
+              <th key={d.slug} scope="col" className="py-3 px-5 text-left">
                 <p className="font-bold text-slate-900 text-base">{d.nombre}</p>
                 <Link
                   href={`/distritos/${d.slug}`}
