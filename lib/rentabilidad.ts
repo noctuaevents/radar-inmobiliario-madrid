@@ -7,7 +7,7 @@ export interface OutputsRentabilidad {
 }
 
 export function calcularAlquilerSugerido(precio: number): number {
-  return Math.round((precio * 0.055) / 12)
+  return Math.round((Math.max(0, precio) * 0.055) / 12)
 }
 
 export function calcularOutputs(
@@ -20,6 +20,6 @@ export function calcularOutputs(
   const capitalInvertido = precio * (1 + costes / 100)
   const beneficioAnualNeto = alquilerAnual - gastos
   const yieldBruto = precio > 0 ? (alquilerAnual / precio) * 100 : null
-  const yieldNeto = precio > 0 ? (beneficioAnualNeto / capitalInvertido) * 100 : null
+  const yieldNeto = precio > 0 && capitalInvertido > 0 ? (beneficioAnualNeto / capitalInvertido) * 100 : null
   return { alquilerAnual, capitalInvertido, beneficioAnualNeto, yieldBruto, yieldNeto }
 }
