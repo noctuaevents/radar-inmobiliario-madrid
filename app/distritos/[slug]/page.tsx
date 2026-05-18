@@ -10,6 +10,7 @@ import {
 } from '@/lib/data'
 import { mesAnio } from '@/lib/format'
 import { PriceChart } from '@/components/data/PriceChart'
+import { CalculadoraRentabilidad } from '@/components/herramientas/CalculadoraRentabilidad'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -226,6 +227,15 @@ export default async function DistritoPage({ params }: Props) {
             </div>
           </aside>
         </div>
+
+        {/* Calculadora de rentabilidad */}
+        {/* precioInicial: precioMedio (€/m²) × 80 m² = precio total de piso tipo */}
+        <section className="mb-12">
+          <CalculadoraRentabilidad
+            precioInicial={distrito.precioMedio * 80}
+            contexto={distrito.nombre}
+          />
+        </section>
 
         {/* Barrios del distrito */}
         {barrios.length > 0 && (
