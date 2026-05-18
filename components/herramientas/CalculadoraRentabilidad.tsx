@@ -23,6 +23,7 @@ function formatEuros(n: number): string {
 export function CalculadoraRentabilidad({ precioInicial, contexto }: Props) {
   const defaultPrecio = precioInicial ?? 350_000
 
+  // precioInicial is treated as an initializer only — not reactive after mount
   const [precio, setPrecio] = useState(defaultPrecio)
   const [alquiler, setAlquiler] = useState(calcularAlquilerSugerido(defaultPrecio))
   const [alquilerEditado, setAlquilerEditado] = useState(false)
@@ -60,7 +61,7 @@ export function CalculadoraRentabilidad({ precioInicial, contexto }: Props) {
         </p>
       )}
 
-      <div className={cn('grid grid-cols-1 md:grid-cols-2 gap-8', contexto ? 'mt-4' : '')}>
+      <div className={cn('grid grid-cols-1 md:grid-cols-2 gap-8', contexto && 'mt-4')}>
         {/* Columna inputs */}
         <div className="space-y-5">
           {/* Precio compra */}
