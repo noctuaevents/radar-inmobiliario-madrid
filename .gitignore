@@ -43,5 +43,10 @@ next-env.d.ts
 # Local newsletter subscribers — contains PII
 data/newsletter-subs.json
 
+# Raw dataset downloads — keep only .gitkeep and DATASETS.md
+data/_sources/*.csv
+data/_sources/*.xlsx
+data/_sources/*.xls
+
 # Brainstorming session files
 .superpowers/
