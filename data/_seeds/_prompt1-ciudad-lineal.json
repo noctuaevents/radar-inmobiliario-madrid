@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "ventas",
+    "nombre": "Ventas",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 5306,
+    "precio_m2_hace_1_anio": 4237,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.75,
+    "variacion_anual_pct": 25.23,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio predominantemente residencial de densidad alta con viviendas de los años 1950-1970. La renta neta media de los hogares es moderada (alrededor de 30.442 €) y la población es mayoritariamente de clase trabajadora. Predominan pisos pequeños y medianos y buena conexión por Metro y la M-30.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Cubrición de la M-30 con el Parque Ventas, plataforma de 16.370 m² con zonas verdes y pasarelas peatonales, inicio de obras primavera 2025 y fin en 2027",
+      "Presupuesto municipal 2026 incluye 27,7 M€ para cubrir la M-30 en Puente de Ventas"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Su precio aún moderado y la ubicación cerca del centro, junto con la futura cubierta de la M‑30 que reducirá ruido y añadirá zonas verdes, auguran potencial de revalorización. La demanda de alquiler es alta por la buena conexión de transporte y servicios.",
+    "riesgos": "La cercanía a la M‑30 genera ruido y contaminación y las obras de la cubierta pueden provocar molestias temporales. El parque de viviendas es antiguo y a menudo requiere reformas; el rápido aumento de precios puede limitar la rentabilidad a largo plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/ventas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Presupuestos-municipales-2026/Noticia/Presupuestos-municipales-2026-Ciudad-Lineal",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "pueblo-nuevo",
+    "nombre": "Pueblo Nuevo",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 4533,
+    "precio_m2_hace_1_anio": 3606,
+    "precio_m2_hace_5_anios": 3338,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 5.56,
+    "variacion_anual_pct": 25.7,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona densamente poblada con bloques de viviendas de mediados del siglo XX. Renta neta media de los hogares en torno a 32.028 €, con población mayoritariamente trabajadora y pisos de pequeño y mediano tamaño. Buen acceso a la calle de Alcalá y varias líneas de metro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios siguen siendo relativamente asequibles para la capital y muestran un fuerte crecimiento anual, con rendimientos brutos superiores al 5 %. Su buena conectividad y proximidad al centro atraen a inquilinos y compradores jóvenes.",
+    "riesgos": "El parque de viviendas es antiguo y en muchos casos necesita rehabilitación, lo que limita la subida de precios. La densidad elevada y la falta de zonas verdes pueden reducir la calidad de vida y la demanda a largo plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pueblo-nuevo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_5_anios",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pueblo-nuevo",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "quintana",
+    "nombre": "Quintana",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 5205,
+    "precio_m2_hace_1_anio": 3979,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 4.38,
+    "variacion_anual_pct": 30.8,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial de densidad media con bloques de viviendas de mediados del siglo XX y renta media de 32.082 €. Las viviendas son mayoritariamente pisos de dos y tres habitaciones y está bien comunicado por la línea 5 de metro a lo largo de la calle de Alcalá.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El precio ha subido más del 30 % interanual y aún se sitúa por debajo de la media de Madrid, lo que ofrece recorrido. Es una zona bien comunicada con servicios y demanda de alquiler estable por parte de familias.",
+    "riesgos": "El parque de viviendas envejecido necesita inversiones en rehabilitación y la escasa aparición de obra nueva puede limitar el crecimiento a medio plazo. La subida rápida de precios puede reducir la accesibilidad y la rentabilidad futura.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/quintana",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "la-concepcion",
+    "nombre": "La Concepción",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 5805,
+    "precio_m2_hace_1_anio": 4377,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.34,
+    "variacion_anual_pct": 32.63,
+    "tendencia": "alcista",
+    "perfil_zona": "Área residencial consolidada con bloques de los años 1950-60 y renta media de 37.233 €. Alberga instalaciones municipales como el Centro Deportivo Municipal La Concepción y colegios. Bien comunicada por la M‑30 y la línea 7 de metro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reforma del Centro Deportivo Municipal La Concepción con una inversión de 2,5 M€ incluida en el presupuesto 2026.",
+      "Obras de adecuación en la Escuela Infantil Tarabilla con presupuesto de 1 M€"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Fuerte crecimiento interanual y previsión de mejoras de equipamientos públicos aumentan el atractivo del barrio. Su posición entre la M‑30 y la avenida de Donostiarra ofrece buena accesibilidad y demanda elevada de alquiler.",
+    "riesgos": "La oferta de vivienda es limitada y el parque inmobiliario es antiguo. La fuerte subida de precios podría moderarse en los próximos años y las obras pueden causar molestias temporales.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/concepcion",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Presupuestos-municipales-2026/Noticia/Presupuestos-municipales-2026-Ciudad-Lineal",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "san-pascual",
+    "nombre": "San Pascual",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 6453,
+    "precio_m2_hace_1_anio": 5551,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 4.28,
+    "variacion_anual_pct": 16.25,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio denso con unos 11.960 habitantes (2017) y una alta densidad de 417 personas por hectárea. Predominan bloques de viviendas de los años 1960 con población envejecida y renta media baja (27.760–31.040 €), lo que lo sitúa entre los barrios más vulnerables del distrito.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Regeneración de espacios interbloques y mejora de accesibilidad dentro del Plan Regenera, con inversión de 1,7 M€ y remodelación de 4.794 m².",
+      "Construcción de un centro cultural y juvenil de 2.250 m² en la calle Canal de Panamá con salas de estudio y auditorio; obras hasta 2027.",
+      "Proyecto de regeneración de Verdaguer y García y otras áreas (1,66 M€) incluido en el presupuesto 2026."
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Las inversiones municipales en regeneración urbana, creación de zonas verdes y equipamientos culturales mejorarán el entorno y pueden impulsar el precio. El barrio aún es relativamente asequible comparado con otros y puede ofrecer rentabilidades moderadas.",
+    "riesgos": "La población envejecida y las rentas bajas limitan la demanda de compra y los precios pueden crecer a un ritmo inferior al del distrito. La alta densidad y el envejecido parque de vivienda exigen inversiones en rehabilitación; además, la ejecución de obras puede generar inconvenientes.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/san-pascual",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Noticias-y-eventos/Noticia/Arrancan-las-obras-del-Plan-Regenera-en-San-Pascual",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "centro cultural",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Noticias-y-eventos/Noticia/Aprobado-un-nuevo-centro-cultural-y-juvenil-en-San-Pascual",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "san-juan-bautista",
+    "nombre": "San Juan Bautista",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 6934,
+    "precio_m2_hace_1_anio": 7886,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 3.63,
+    "variacion_anual_pct": -12.07,
+    "tendencia": "bajista",
+    "perfil_zona": "Área residencial de nivel socioeconómico alto (renta media 61.278 €) con viviendas unifamiliares, chalets adosados y algunas promociones modernas. Situada en torno a la calle Arturo Soria, ofrece buenas comunicaciones y servicios deportivos y educativos.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Reforma integral del campo de fútbol García de la Mata del CDM San Juan Bautista (ampliación de gradas y nuevos vestuarios) con inversión superior a 3 M€ y finalización prevista en 2026."
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Barrio consolidado con viviendas de calidad y renta alta que ofrece estabilidad y baja morosidad; la reforma del equipamiento deportivo reforzará los servicios del barrio. Puede ser interesante para inversores a largo plazo que busquen seguridad patrimonial.",
+    "riesgos": "Los precios son elevados y han mostrado caída del 12 % anual, señal de posible corrección. La rentabilidad bruta es baja (3,6 %) y la escasa oferta de viviendas en alquiler limita la liquidez; la recuperación podría ser lenta.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/san-juan-bautista",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Noticias-y-eventos/Noticia/Reforma-del-campo-de-futbol-Garcia-de-la-Mata",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "colina",
+    "nombre": "Colina",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 8729,
+    "precio_m2_hace_1_anio": 6959,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 3.02,
+    "variacion_anual_pct": 25.43,
+    "tendencia": "alcista",
+    "perfil_zona": "Barriada de alto poder adquisitivo con renta media de 56.253 €. Predominan chalets y bloques modernos con escasa densidad y zonas ajardinadas. La cercanía a la M‑30 y la A‑2 proporciona buena accesibilidad y servicios exclusivos.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Zona premium con alta revalorización anual y oferta limitada; adecuada para compradores que buscan viviendas de alto standing y estabilidad patrimonial. La demanda de compra de chalets y pisos grandes es constante entre familias de ingresos altos.",
+    "riesgos": "El precio por m² es muy elevado y la rentabilidad de alquiler se sitúa en torno al 3 %, por lo que la inversión puede tardar en recuperarse. La escasez de oferta y la ausencia de nuevos desarrollos limitan la liquidez y el riesgo de correcciones en ciclos bajistas.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/colina",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "atalaya",
+    "nombre": "Atalaya",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 5547,
+    "precio_m2_hace_1_anio": 4492,
+    "precio_m2_hace_5_anios": 3749,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.54,
+    "variacion_anual_pct": 23.48,
+    "tendencia": "alcista",
+    "perfil_zona": "Pequeño núcleo residencial de chalets adosados y viviendas unifamiliares con renta media muy alta (69.982 €). Goza de baja densidad y proximidad a la A‑2 y M‑30, aunque el entorno carece de comercios. Se caracteriza por viviendas amplias y un perfil de compradores acomodados.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Integración de la Cuña Norte de O'Donnell en el Bosque Metropolitano: limpieza y transformación de 112.000 m² de antiguo vertedero en parque con caminos, plantaciones y drenajes por 1,8 M€.",
+      "Presupuesto 2026 destina 3,34 M€ para el Bosque Metropolitano en la cuña norte de O'Donnell"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El barrio combina viviendas espaciosas con entornos verdes y exclusividad; el Bosque Metropolitano mejorará el paisaje y puede incrementar la demanda. Los precios han crecido de forma sostenida (23 % en un año y 47 % en cinco años) y siguen por debajo de otras zonas premium.",
+    "riesgos": "El acceso a servicios es limitado y la dependencia del coche es alta. La inversión inicial es elevada y la demanda de alquiler es reducida; eventuales cambios macroeconómicos podrían afectar la demanda de viviendas de lujo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/atalaya",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Noticias-y-eventos/Noticia/Cuna-Norte-de-O-Donnell-y-Bosque-Metropolitano",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "costillares",
+    "nombre": "Costillares",
+    "distrito": "ciudad-lineal",
+    "precio_m2_actual": 6170,
+    "precio_m2_hace_1_anio": 4966,
+    "precio_m2_hace_5_anios": 2828,
+    "precio_m2_alquiler": 18,
+    "rentabilidad_bruta_pct": 3.5,
+    "variacion_anual_pct": 24.25,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona septentrional del distrito también conocida como Pinar de Chamartín, con renta media alta (70.459 €). Presenta edificios modernos de gran altura y urbanizaciones de los años 1990‑2000, así como buenas comunicaciones por metro (líneas 1, 4 y ML1) y proximidad a la M‑11.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El barrio ofrece viviendas de calidad con amplias zonas comunes, buena conectividad y fuerte revalorización (precio quintuplicado en cinco años). La demanda de compra de familias acomodadas se mantiene y los precios aún están por debajo de otras zonas de lujo de Madrid.",
+    "riesgos": "La subida de precios de más del 118 % en cinco años puede anticipar una saturación del mercado y un ajuste futuro. La rentabilidad de alquiler es baja y la inversión inicial elevada, lo que reduce el atractivo para pequeños inversores.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/costillares",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

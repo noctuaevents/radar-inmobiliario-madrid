@@ -1,0 +1,330 @@
+[
+  {
+    "slug": "palomas",
+    "nombre": "Palomas",
+    "distrito": "hortaleza",
+    "precio_m2_actual": 5274,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.78,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio pequeño de 6.933 habitantes con un parque residencial mixto de urbanizaciones modernas y viviendas unifamiliares. La renta media es alta y la edad media ronda los 41 años. La proximidad a las autopistas M‑40 y A‑2 aísla parte del barrio y condiciona la movilidad.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Modificación puntual del plan general APE 16.13 'Campo de las Naciones–Guadalajara 25' que urbaniza el ámbito entre Palomas y Piovera, incluye nuevos equipamientos y espacios libres y prevé la construcción de puentes y carriles bici para conectar estos barrios con Corralejos y Canillejas"
+    ],
+    "infraestructuras_previstas": [
+      "El APE 16.13 prevé pasarelas sobre la M‑40 y la A‑2, carriles bici y senderos peatonales que mejoren la conectividad de Palomas con Piovera y los barrios vecinos"
+    ],
+    "oportunidad": "El mercado de Palomas es pequeño y de alto poder adquisitivo; la oferta es escasa y la mejora de la conexión mediante pasarelas y carriles bici aumentará la accesibilidad, lo que puede favorecer revalorizaciones moderadas. La cercanía a zonas empresariales como IFEMA también sostiene la demanda.",
+    "riesgos": "El elevado precio inicial limita la liquidez y segmenta la demanda. La ejecución de las obras del APE 16.13 puede generar molestias temporales y la dependencia del vehículo privado seguirá siendo un factor negativo hasta que se materialicen las nuevas conexiones.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/palomas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/palomas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Modificación del Plan General APE 16.13",
+        "url": "https://sede.madrid.es/FWProjects/urbanismo/ape1613-campo-naciones-guadalajara-25.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Modificación del Plan General APE 16.13",
+        "url": "https://sede.madrid.es/FWProjects/urbanismo/ape1613-campo-naciones-guadalajara-25.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Ministerio de Vivienda y Agenda Urbana",
+        "url": "https://www.mivau.gob.es/zonas-tensionadas",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "piovera",
+    "nombre": "Piovera",
+    "distrito": "hortaleza",
+    "precio_m2_actual": 5274,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.78,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Área residencial de 14.948 habitantes con viviendas unifamiliares de lujo y urbanizaciones exclusivas. Los ingresos familiares superan la media de la ciudad y la edad media es de unos 41,7 años. El barrio linda con el parque Juan Carlos I y tiene acceso rápido a la M‑40 y A‑2.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Construcción de la biblioteca municipal de Hortaleza en la calle Silvano 101‑103, con 3.194 m² de superficie, salas de lectura y hemeroteca y un presupuesto de 8,6 millones de euros; las obras comenzaron en 2025 y la apertura está prevista para 2026"
+    ],
+    "infraestructuras_previstas": [
+      "Modificación del Plan General APE 16.13 que prevé puentes y carriles bici para conectar Piovera con Palomas, Corralejos y Canillejas, mejorando la permeabilidad sobre la M‑40 y la A‑2"
+    ],
+    "oportunidad": "Zona consolidada y prestigiosa con oferta limitada de viviendas y alta renta per cápita. La construcción de la nueva biblioteca y las conexiones previstas en el APE 16.13 mejorarán los servicios culturales y la movilidad, lo que sostiene una demanda solvente tanto de compra como de alquiler.",
+    "riesgos": "El mercado está compuesto en su mayoría por viviendas de lujo con precios elevados, lo que reduce la rotación y puede hacer que la inversión sea menos líquida. Las futuras obras de urbanización pueden generar inconvenientes temporales y el alto nivel de precio reduce el potencial de grandes revalorizaciones.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/conde-orgaz-piovera",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/conde-orgaz-piovera",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/la-junta-de-gobierno-aprueba-el-proyecto-de-construccion-de-la-biblioteca-de-hortaleza-en-la-calle-silvano-101-103/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Modificación del Plan General APE 16.13",
+        "url": "https://sede.madrid.es/FWProjects/urbanismo/ape1613-campo-naciones-guadalajara-25.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Ministerio de Vivienda y Agenda Urbana",
+        "url": "https://www.mivau.gob.es/zonas-tensionadas",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "canillas",
+    "nombre": "Canillas",
+    "distrito": "hortaleza",
+    "precio_m2_actual": 4770,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 5.28,
+    "variacion_anual_pct": 2.86,
+    "tendencia": "alcista",
+    "perfil_zona": "Con 39.708 habitantes y una edad media de 48,2 años, Canillas ofrece viviendas en bloques de los años 1970 y promociones de cooperativas. Es un barrio residencial de clase media con buena dotación de comercios y colegios y acceso a las líneas 4 y 8 de metro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios por m² son inferiores a los de Piovera y Palomas y la zona cuenta con una amplia oferta de servicios y transporte, lo que genera una demanda sostenida de alquiler. El crecimiento moderado del precio refleja margen de revalorización y una rentabilidad bruta superior al 5 %.",
+    "riesgos": "El parque de viviendas es antiguo en muchas áreas y puede requerir reformas. La falta de proyectos urbanísticos específicos para el barrio limita la posibilidad de mejoras a corto plazo y el envejecimiento de la población puede reducir la demanda futura de compra.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/canillas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/canillas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa (tabla comparativa)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/canillas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Ministerio de Vivienda y Agenda Urbana",
+        "url": "https://www.mivau.gob.es/zonas-tensionadas",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "pinar-del-rey",
+    "nombre": "Pinar del Rey",
+    "distrito": "hortaleza",
+    "precio_m2_actual": 4579,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 6.03,
+    "variacion_anual_pct": -10.62,
+    "tendencia": "bajista",
+    "perfil_zona": "El barrio más poblado del distrito con 51.844 residentes y una edad media de 47,6 años. Combina bloques de los años 1960, la UVA de Hortaleza y urbanizaciones más recientes. La renta media es moderada y existe un elevado parque de vivienda social.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Urbanización de la UVA de Hortaleza para ejecutar 272 viviendas públicas: la Comunidad de Madrid invertirá 6,4 M€ en 35.000 m² para redes de saneamiento, suministros y zonas verdes, con obras desde principios de 2026 durante 16 meses",
+      "Rehabilitación integral del parque Pinar del Rey: el Ayuntamiento ejecuta en 2024 una inversión de 1,2 M€ que renueva el parque forestal y urbano con 290 nuevos árboles, carriles accesibles, drenaje sostenible y zonas recreativas"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios son los más bajos del distrito y la rentabilidad por alquiler supera el 6 %. La regeneración de la UVA de Hortaleza y la reforma del parque mejorarán la calidad urbana y pueden impulsar la demanda futura.",
+    "riesgos": "El mercado es heterogéneo, con gran parte del parque envejecido y deteriorado. La bajada anual de precios refleja cierta presión vendedora; la construcción de vivienda pública puede aumentar la oferta y limitar la apreciación del precio a corto plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pinar-del-rey",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pinar-del-rey",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa (tabla comparativa)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pinar-del-rey",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2025/12/27/comunidad-madrid-urbanizara-uva-hortaleza",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-impulsa-la-renovacion-del-pinar-del-rey-y-el-pinar-de-la-elipa-nuevos-espacios-para-los-vecinos-y-casi-600-arboles-mas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Ministerio de Vivienda y Agenda Urbana",
+        "url": "https://www.mivau.gob.es/zonas-tensionadas",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "apostol-santiago",
+    "nombre": "Apóstol Santiago",
+    "distrito": "hortaleza",
+    "precio_m2_actual": 4545,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 5.54,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Zona intermedia del distrito con 15.374 habitantes y una edad media de 45,9 años. Está compuesta por bloques de viviendas de los años 1980 y algunas urbanizaciones cerradas. Cuenta con buenas conexiones mediante las líneas de metro 4 y 8 y servicios educativos y sanitarios cercanos.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios son moderados respecto a los barrios de lujo y la rentabilidad bruta supera el 5 %, lo que la hace atractiva para inversores que buscan equilibrar precio y demanda. Su ubicación cerca de arterias como la M‑11 y buenas conexiones de transporte favorecen la estabilidad.",
+    "riesgos": "No existen grandes proyectos de regeneración anunciados en el corto plazo y el parque de viviendas carece de la exclusividad de otras zonas del distrito. La ausencia de mejoras estructurales puede limitar las revalorizaciones y la demanda es sensible a la evolución de la economía.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/apostol-santiago",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/apostol-santiago",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Ministerio de Vivienda y Agenda Urbana",
+        "url": "https://www.mivau.gob.es/zonas-tensionadas",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "valdefuentes",
+    "nombre": "Valdefuentes",
+    "distrito": "hortaleza",
+    "precio_m2_actual": 6711,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 3.76,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Extenso barrio que incluye los desarrollos de Sanchinarro y Valdebebas, con 66.210 habitantes y la población más joven del distrito (edad media 35,2 años). Presenta grandes avenidas, viviendas recientes de clase media‑alta y proximidad al aeropuerto y a la Ciudad de la Justicia.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Proyecto de urbanización de la Solana de Valdebebas (sector 4.10) aprobado en mayo de 2024 con un presupuesto de 118,3 M€ y un plazo de ejecución de 24 meses"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 del metro entre Mar de Cristal e IFEMA‑Valdebebas, con seis estaciones (IFEMA, Ciudad de la Justicia, Hospital Enfermera Isabel Zendal, Aeropuerto T4 y Valdebebas Norte), inversión de 880 M€ y ejecución 2027‑2031",
+      "Plan de bus rápido (BRT) y ramal de la línea 8 para conectar Valdebebas con Sanchinarro y la red de Cercanías (4,5 km de metro y 3,6 km de BRT, 15 M€)"
+    ],
+    "oportunidad": "Zona de expansión con fuerte crecimiento demográfico y abundante obra nueva. La ampliación del metro y la urbanización de la Solana de Valdebebas consolidarán la accesibilidad y la oferta de servicios, lo que favorece la revalorización a medio plazo. La demanda de alquiler es elevada debido a la cercanía al aeropuerto, IFEMA y la Ciudad de la Justicia.",
+    "riesgos": "El precio actual es el más alto del distrito y la rentabilidad bruta se sitúa por debajo del 4 %. La abundante oferta de obra nueva puede presionar los precios si la demanda no mantiene su ritmo, y los proyectos de metro no comenzarán hasta 2027, por lo que los beneficios tardarán en materializarse.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdebebas-valdefuentes",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdebebas-valdefuentes",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "BOCM (Boletín Oficial de la Comunidad de Madrid)",
+        "url": "https://www.bocm.es/eli/es/md/orden/2024/05/31/urb/11997",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2026/03/26/comunidad-madrid-da-inicio-las-obras-de-la-linea-11-del-metro-hasta-valdebebas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/en/noticia/2020/10/15/el-metromadrid-llevara-la-linea-8-a-valdebebas-y-se-implantara-un-bus-rapido",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Ministerio de Vivienda y Agenda Urbana",
+        "url": "https://www.mivau.gob.es/zonas-tensionadas",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

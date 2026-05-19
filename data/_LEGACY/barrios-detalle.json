@@ -1,0 +1,75 @@
+[
+  {
+    "slug": "chamberi",
+    "nombre": "Chamberí",
+    "distrito": "chamberi",
+    "precio_m2_actual": 6200,
+    "precio_m2_hace_1_anio": 5900,
+    "precio_m2_hace_5_anios": 4750,
+    "variacion_anual_pct": 5.1,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial de clase media-alta consolidado. Alta densidad de vivienda de principios del siglo XX rehabilitada. Perfil de comprador: familias con poder adquisitivo medio-alto y profesionales liberales de 35-55 años. Baja rotación de propiedades.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Rehabilitación integral del mercado de Vallehermoso (inicio previsto T3 2026)",
+      "Reurbanización de la calle Fuencarral entre Glorieta de Bilbao y Alberto Aguilera",
+      "Renovación de fachadas en el entorno de la calle Sagasta"
+    ],
+    "infraestructuras_previstas": [
+      "Nueva salida de metro en Iglesia (L1) con ascensores accesibles (2027)",
+      "Carril bici en Paseo de Santa María de la Cabeza"
+    ],
+    "oportunidad": "El diferencial de precio respecto a Salamanca (~2.300 €/m²) sigue siendo atractivo para compradores que buscan calidad de vida similar con mayor rentabilidad. La rehabilitación del mercado de Vallehermoso puede actuar como catalizador de valorización en un radio de 400 m.",
+    "riesgos": "Escasez estructural de oferta nueva limita la liquidez. Precio ya alto en términos absolutos reduce el potencial de revalorización a corto plazo. Sensible a subidas de tipos por el perfil hipotecario medio del comprador.",
+    "ultima_actualizacion": "2026-05-01"
+  },
+  {
+    "slug": "salamanca",
+    "nombre": "Salamanca",
+    "distrito": "salamanca",
+    "precio_m2_actual": 8500,
+    "precio_m2_hace_1_anio": 8200,
+    "precio_m2_hace_5_anios": 6900,
+    "variacion_anual_pct": 3.7,
+    "tendencia": "estable",
+    "perfil_zona": "Distrito prime de Madrid. Demanda concentrada en compradores de muy alto poder adquisitivo, compradores internacionales (latinoamericanos, estadounidenses) e inversores patrimonialistas. Predomina la vivienda de lujo y gran superficie. Ritmo de transacciones bajo pero precios muy sostenidos.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Reforma de locales comerciales en Calle Serrano para implantación de marcas de lujo internacionales",
+      "Obras de mejora en el Parque del Retiro (zona noreste, acceso por O'Donnell)"
+    ],
+    "infraestructuras_previstas": [
+      "Peatonalización parcial de Calle Ortega y Gasset (proyecto en fase de consulta pública)",
+      "Mejora de la accesibilidad en estación de metro Núñez de Balboa (L5/L9)"
+    ],
+    "oportunidad": "Activo refugio en contextos de incertidumbre macroeconómica. La demanda internacional sostiene el precio con independencia del ciclo hipotecario local. Rentabilidad vía alquiler turístico de alta gama en zonas próximas al Retiro.",
+    "riesgos": "Techo de precio cercano: la variación anual ha caído del 6.1% (2023) al 3.7% (2026). Escasez de producto nuevo obliga a reformas costosas. Regulación de alquiler turístico puede afectar a la rentabilidad en el segmento vacacional.",
+    "ultima_actualizacion": "2026-05-01"
+  },
+  {
+    "slug": "carabanchel",
+    "nombre": "Carabanchel",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 3100,
+    "precio_m2_hace_1_anio": 2900,
+    "precio_m2_hace_5_anios": 2150,
+    "variacion_anual_pct": 6.9,
+    "tendencia": "alcista",
+    "perfil_zona": "Distrito popular del sur en transformación acelerada. Mezcla de población trabajadora tradicional y nuevos residentes: jóvenes profesionales que no acceden al centro y familias de clase media desplazadas por el encarecimiento de Carabanchel norte. Parque de viviendas heterogéneo con oportunidades de compra a reformar.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reurbanización integral de la Avenida de Oporto (fase 2, inicio T4 2026)",
+      "Construcción de 340 viviendas de protección oficial en el PAU de Comillas",
+      "Rehabilitación del Centro Cultural Lucio Vega",
+      "Mejora del parque de praderas de Carabanchel Alto"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación del carril bici conectando Carabanchel con Madrid Río (apertura prevista 2027)",
+      "Nueva línea de autobús exprés a Atocha con parada en Plaza de Aluche",
+      "Estudio de viabilidad para prolongación de Metro L5 hasta Carabanchel Alto"
+    ],
+    "oportunidad": "Mayor variación anual de los tres barrios analizados (+6.9%). El precio absoluto sigue siendo de los más bajos de la almendra central, con margen de recorrido significativo. Alta rentabilidad bruta por alquiler (5.8-6.5%) frente al 3.2% de Salamanca. La mejora de infraestructuras prevista puede acelerar la convergencia de precios con distritos colindantes.",
+    "riesgos": "La construcción de VPO puede limitar la presión alcista en el segmento de precio bajo-medio. Imagen de distrito todavía en transición puede disuadir a perfiles de comprador premium. Incertidumbre sobre plazos de ejecución de las obras previstas.",
+    "ultima_actualizacion": "2026-05-01"
+  }
+]

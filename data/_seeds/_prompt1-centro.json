@@ -1,0 +1,235 @@
+[
+  {
+    "slug": "palacio",
+    "nombre": "Palacio",
+    "distrito": "centro",
+    "precio_m2_actual": 7562,
+    "precio_m2_hace_1_anio": 6046,
+    "precio_m2_hace_5_anios": 6463,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 3.81,
+    "variacion_anual_pct": 25.07,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio histórico con 24.001 habitantes (2025) y un parque de 13.656 viviendas, la mayoría construidas antes de 1960; abundan pisos de 40-60 m² y la población adulta entre 16-64 años es mayoritaria. El porcentaje de población extranjera es moderado (~9,6 %) y un 34 % del espacio público son zonas verdes. Compradores de renta alta y patrimonialistas buscan edificios rehabilitados cerca del Palacio Real.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "La Junta de Gobierno del distrito (nov 2025) destina 2,2 M€ para ajardinar la parcela de la calle del Almendro 3 y crear un área infantil en la calle de la Paloma"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro (tramo Plaza Elíptica–Conde de Casal) con nueva estación Atocha Renfe cerca del barrio"
+    ],
+    "oportunidad": "Zona monumental con baja oferta y gran demanda; los precios aún presentan recorrido al alza y la combinación de vivienda rehabilitada y áreas verdes atrae a familias de renta alta y a inversores patrimoniales. La futura estación de la línea 11 mejorará la movilidad y reforzará el atractivo turístico del entorno del Palacio Real.",
+    "riesgos": "La oferta de vivienda es muy limitada y las nuevas construcciones están sujetas a restricciones de patrimonio, por lo que los precios pueden ser volátiles. La presión turística y la competencia con pisos turísticos pueden elevar los costes de comunidad; además, eventuales cambios regulatorios (limitaciones al alquiler vacacional) podrían afectar la rentabilidad.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/palacio",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "embajadores",
+    "nombre": "Embajadores",
+    "distrito": "centro",
+    "precio_m2_actual": 6249,
+    "precio_m2_hace_1_anio": 5252,
+    "precio_m2_hace_5_anios": 6367,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 4.61,
+    "variacion_anual_pct": 18.98,
+    "tendencia": "alcista",
+    "perfil_zona": "Con 49.533 vecinos en 2025, es el barrio más poblado y diverso del distrito; un 19,7 % son inmigrantes. Predominan viviendas antiguas y pequeñas en Lavapiés, donde viven muchos jóvenes y familias de rentas medias y bajas. La rehabilitación de edificios ha atraído a nuevos residentes y emprendedores, elevando los precios de compraventa.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "El Ayuntamiento ejecuta obras (jul 2025–dic 2025) para convertir seis calles de Lavapiés en plataformas únicas con vegetación, mejorando la accesibilidad por 630 000 €",
+      "Reforma del Palacio de la Duquesa de Sueca: proyecto de 16,5 M€ para crear un centro de acogida y un centro de mayores en el edificio (2025–2027)",
+      "El presupuesto de Centro 2026 incluye la renovación de las zonas verdes del parque Casino de la Reina y de la plaza Nelson Mandela"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro con nueva estación Palos de la Frontera, que conectará el barrio con Atocha y Madrid Río"
+    ],
+    "oportunidad": "El fuerte crecimiento anual del precio y la mejora de infraestructuras favorecen la revalorización a medio plazo. La diversidad sociocultural y la demanda de alquiler turístico generan rentas atractivas, y las nuevas zonas verdes y equipamientos mejorarán la calidad de vida y atraerán a compradores jóvenes.",
+    "riesgos": "Gentrificación y desplazamiento de vecinos tradicionales pueden generar tensiones vecinales y cambios en la demanda. El alto porcentaje de inmigrantes y rentas bajas aumenta la sensibilidad a crisis económicas; además, la convivencia con un mercado turístico dinámico puede provocar fluctuaciones en los precios de alquiler.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/embajadores",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "cortes",
+    "nombre": "Cortes",
+    "distrito": "centro",
+    "precio_m2_actual": 8302,
+    "precio_m2_hace_1_anio": 7134,
+    "precio_m2_hace_5_anios": 5254,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 3.47,
+    "variacion_anual_pct": 16.38,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio histórico de 11.146 habitantes (2025) con un parque de viviendas pequeño y envejecido. Se localiza en el triángulo del arte (Huertas) y combina calles estrechas y viviendas de menos de 60 m² con un mercado turístico muy activo. La población es adulta y consolidada, y la oferta inmobiliaria se dirige a inversores y compradores de segunda residencia.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Reforma integral de la plaza Jacinto Benavente y calles aledañas (9,5 M€, 2025–2027) para ampliar espacios peatonales, instalar una pérgola y reordenar la plaza",
+      "Rehabilitación del edificio Prado 30 para convertirlo en espacio cultural y centro de salud (3,9 M€, 2025–2026)"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "La zona atrae a compradores interesados en un entorno cultural y turístico con fuerte apreciación histórica; las reformas de la plaza Jacinto Benavente y del edificio Prado 30 mejorarán la habitabilidad y el atractivo comercial. La escasez de oferta y la tendencia alcista ofrecen potencial de revalorización a medio plazo.",
+    "riesgos": "El peso del turismo y de la hostelería hace que los precios dependan de ciclos económicos y de la regulación de apartamentos turísticos. La densidad baja de residentes y la falta de viviendas nuevas limitan la capacidad de absorción en un mercado susceptible a saturación, lo que podría moderar los incrementos de precios.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/cortes",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "justicia",
+    "nombre": "Justicia",
+    "distrito": "centro",
+    "precio_m2_actual": 9704,
+    "precio_m2_hace_1_anio": 8670,
+    "precio_m2_hace_5_anios": 5386,
+    "precio_m2_alquiler": 26,
+    "rentabilidad_bruta_pct": 3.22,
+    "variacion_anual_pct": 11.92,
+    "tendencia": "alcista",
+    "perfil_zona": "Con 18.897 habitantes en 2025, Justicia (Chueca–Salesas) es un barrio gentrificado con alta renta. La mayor parte de sus viviendas datan de principios del siglo XX y están siendo rehabilitadas; predominan pisos de 50–80 m² orientados a profesionales y parejas sin hijos. La población es mayoritariamente adulta y se concentra un comercio de ocio y restauración de alto poder adquisitivo.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El barrio es uno de los más caros del distrito, pero mantiene margen de revalorización gracias a su oferta cultural y comercial de alto nivel. La demanda de alquiler por parte de ejecutivos y expatriados es alta y permite obtener rentas estables y seguras.",
+    "riesgos": "Los precios elevados limitan la rentabilidad y el acceso a nuevas compras; la escasez de oferta puede llevar a periodos de rotación más largos. Además, la dependencia del comercio de ocio expone al barrio a cambios de ciclo turístico o restricciones municipales.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/justicia",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "universidad",
+    "nombre": "Universidad",
+    "distrito": "centro",
+    "precio_m2_actual": 8184,
+    "precio_m2_hace_1_anio": 7165,
+    "precio_m2_hace_5_anios": 6870,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 3.52,
+    "variacion_anual_pct": 14.22,
+    "tendencia": "alcista",
+    "perfil_zona": "Con 34.194 residentes (2025), Malasaña–Universidad es un barrio joven y alternativo donde conviven estudiantes y profesionales. El parque de viviendas está formado por pisos de 40–70 m² en edificios de finales del siglo XIX rehabilitados. La oferta de ocio nocturno y cultural atrae a inquilinos temporales y compradores que buscan inversión en alquiler.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación de la plaza del Rastrillo y calles Espíritu Santo, Tesoro y San Andrés (≈2 M€, 2025–2026) con nuevas pavimentaciones, 69 árboles y una zona infantil con pérgola"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El dinamismo y la vida cultural del barrio consolidan una demanda elevada de alquiler por parte de jóvenes y estudiantes. La reurbanización de la plaza del Rastrillo incrementará la calidad del espacio público y puede impulsar la revalorización de los pequeños pisos del entorno.",
+    "riesgos": "Las molestias del ocio nocturno pueden generar conflictos vecinales y dificultar el alquiler a familias. La oferta limitada de viviendas de gran tamaño limita la diversificación y expone a los inversores a la volatilidad del mercado de alquiler juvenil.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/universidad",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "sol",
+    "nombre": "Sol",
+    "distrito": "centro",
+    "precio_m2_actual": 8309,
+    "precio_m2_hace_1_anio": 8396,
+    "precio_m2_hace_5_anios": 7555,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 3.47,
+    "variacion_anual_pct": -1.04,
+    "tendencia": "estable",
+    "perfil_zona": "El barrio de Sol tiene 8.578 habitantes (2025) y un parque de viviendas muy reducido; gran parte del espacio está destinado a comercio y turismo. Las viviendas, mayoritariamente de menos de 60 m², son escasas y se destinan a apartamentos de lujo o alquiler turístico. La población es adulta y con alto poder adquisitivo.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Remodelación de la plaza Jacinto Benavente y reordenación de calles Carretas, Bolsa y Atocha (9,5 M€, 2025–2027) que beneficiará el entorno de Sol"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Como epicentro turístico de Madrid, Sol ofrece fuerte visibilidad y liquidez; los precios se mantienen estables y las reformas en las plazas del entorno mejorarán el atractivo comercial y la calidad urbana. La inversión puede orientarse a apartamentos turísticos de alta rotación.",
+    "riesgos": "La dependencia del turismo hace que ingresos y ocupación estén expuestos a eventos globales y a posibles limitaciones al alquiler vacacional. El crecimiento del comercio puede desplazar la oferta residencial, reduciendo la disponibilidad de viviendas y limitando la rentabilidad a largo plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/sol",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  }
+]

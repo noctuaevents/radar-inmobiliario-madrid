@@ -1,0 +1,349 @@
+[
+  {
+    "slug": "imperial",
+    "nombre": "Imperial",
+    "distrito": "arganzuela",
+    "precio_m2_actual": 6249,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 4.42,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio situado junto al Manzanares y el parque Madrid Río. Predominan viviendas de mediados del siglo XX y nuevas promociones en torno al antiguo Vicente Calderón. Residentes de clase media y familias jóvenes atraídas por la cercanía al centro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Soterramiento de la M‑30 a su paso por el antiguo estadio Calderón para ampliar Madrid Río y mejorar la movilidad"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid entre Plaza Elíptica y Conde de Casal con nuevas estaciones en Madrid Río, Palos de la Frontera y Atocha"
+    ],
+    "oportunidad": "La zona se beneficia de la recuperación urbana del ámbito Mahou‑Calderón y de Madrid Río, con vivienda de segunda mano apreciada y una rentabilidad superior al 4 %. La ampliación de la línea 11 aumentará la conectividad y puede impulsar el valor de los activos.",
+    "riesgos": "La oferta de vivienda nueva es limitada y la mayor parte del parque es antiguo, lo que implica gastos de rehabilitación. La cercanía a obras de infraestructura puede generar molestias y retrasar la puesta en valor de la zona.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ferrovial",
+        "url": "https://newsroom.ferrovial.com/es/notas-prensa/ferrovial-soterramiento-m30/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/servicios/urbanismo-vivienda/ampliacion-linea-11",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Noticias para Municipios",
+        "url": "https://noticiasparamunicipios.com/comunidad-madrid/regional-la-comunidad-de-madrid-no-declarara-zonas-tensionadas-en-ningun-cas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "acacias",
+    "nombre": "Acacias",
+    "distrito": "arganzuela",
+    "precio_m2_actual": 6331,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 4.55,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Zona consolidada a lo largo del Paseo de las Acacias, mezcla de edificios residenciales de varias alturas y comercios tradicionales. Su proximidad a Madrid Río y a la estación de Embajadores atrae a familias y jóvenes profesionales. El parque de viviendas es variado, con pisos de tamaño medio predominantes.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Soterramiento de la M‑30 en el ámbito Mahou‑Calderón que generará nuevas zonas verdes en Madrid Río"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid, que creará nuevas estaciones en Madrid Río y Palos de la Frontera"
+    ],
+    "oportunidad": "La cercanía a Madrid Río y la mejora de la M‑30 incrementarán la calidad urbana. Con precios superiores a 6.300 €/m² y una rentabilidad del 4,5 %, sigue habiendo interés inversor para vivienda de segunda mano.",
+    "riesgos": "La zona está consolidada y ofrece poca obra nueva; el crecimiento de precios puede moderarse. El ruido de la M‑30 y las obras urbanísticas puede afectar a la calidad de vida a corto plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ferrovial",
+        "url": "https://newsroom.ferrovial.com/es/notas-prensa/ferrovial-soterramiento-m30/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/servicios/urbanismo-vivienda/ampliacion-linea-11",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Noticias para Municipios",
+        "url": "https://noticiasparamunicipios.com/comunidad-madrid/regional-la-comunidad-de-madrid-no-declarara-zonas-tensionadas-en-ningun-cas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "chopera",
+    "nombre": "Chopera",
+    "distrito": "arganzuela",
+    "precio_m2_actual": 6014,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 4.59,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio residencial con mayoría de viviendas de los años 1960‑1980, situado entre Paseo de la Chopera y el parque Enrique Tierno Galván. El perfil del comprador es familias y residentes de renta media que valoran la proximidad a zonas verdes y al complejo cultural Matadero. Parque de viviendas con presencia de viviendas protegidas y edificios de altura media.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro, que mejorará la conexión con Atocha y Conde de Casal"
+    ],
+    "oportunidad": "Los precios son algo inferiores a los del distrito y la rentabilidad bruta roza el 4,6 %, lo que puede atraer a inversores que buscan equilibrio entre precio y proximidad al centro. La conexión adicional por la línea 11 reforzará la accesibilidad.",
+    "riesgos": "La falta de obra nueva limita la revalorización a corto plazo y la tipología de viviendas es antigua. Puede haber saturación en alquiler si no se renueva el parque residencial.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/servicios/urbanismo-vivienda/ampliacion-linea-11",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Noticias para Municipios",
+        "url": "https://noticiasparamunicipios.com/comunidad-madrid/regional-la-comunidad-de-madrid-no-declarara-zonas-tensionadas-en-ningun-cas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "legazpi",
+    "nombre": "Legazpi",
+    "distrito": "arganzuela",
+    "precio_m2_actual": 7070,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 3.4,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Antiguo enclave industrial reconvertido en zona residencial y de ocio, alrededor de la plaza de Legazpi y el Matadero. Predominan viviendas rehabilitadas y nuevas promociones, lo que atrae a jóvenes profesionales y parejas. Buen acceso a Madrid Río y M‑30.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro, que conectará Legazpi con nuevas estaciones a través de Palos de la Frontera y Atocha"
+    ],
+    "oportunidad": "La transformación del barrio y la proximidad a centros culturales y a Madrid Río generan interés a medio plazo. Los precios son altos pero estables; la ampliación de la línea 11 mejorará la accesibilidad y puede mantener la demanda.",
+    "riesgos": "El nivel de precios (≈7.000 €/m²) reduce el margen de rentabilidad (3,4 %). La futura oferta de vivienda nueva puede aumentar la competencia y contener la revalorización.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/servicios/urbanismo-vivienda/ampliacion-linea-11",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Noticias para Municipios",
+        "url": "https://noticiasparamunicipios.com/comunidad-madrid/regional-la-comunidad-de-madrid-no-declarara-zonas-tensionadas-en-ningun-cas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "delicias",
+    "nombre": "Delicias",
+    "distrito": "arganzuela",
+    "precio_m2_actual": 6481,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 4.44,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio densamente poblado con edificios de viviendas de varias alturas y comercios en torno al Paseo de las Delicias. La proximidad a la estación de Atocha y la conexión con múltiples líneas de transporte atraen a inquilinos temporales y trabajadores. El parque de viviendas es variado pero dominan pisos antiguos.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro, con estación de Atocha Renfe como nodo de conexión"
+    ],
+    "oportunidad": "Con precios cercanos a la media del distrito y una rentabilidad del 4,4 %, la inversión puede ser interesante para alquiler. La ubicación estratégica cerca de Atocha asegura una demanda sostenida.",
+    "riesgos": "Densidad de población alta y falta de áreas verdes. Muchas viviendas necesitan reformas, lo que puede reducir la rentabilidad neta.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/servicios/urbanismo-vivienda/ampliacion-linea-11",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Noticias para Municipios",
+        "url": "https://noticiasparamunicipios.com/comunidad-madrid/regional-la-comunidad-de-madrid-no-declarara-zonas-tensionadas-en-ningun-cas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "palos-de-la-frontera",
+    "nombre": "Palos de la Frontera",
+    "distrito": "arganzuela",
+    "precio_m2_actual": 6004,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 4.8,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Pequeño barrio entre Paseo de Santa María de la Cabeza y calle Ferrocarril, de carácter residencial y comercial. Predominan bloques de viviendas de tamaño medio y población trabajadora. La proximidad a la estación de Palos de la Frontera (Línea 3) y a Atocha genera un perfil de comprador inversor y de familias que buscan buena comunicación.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro con nueva estación de Palos de la Frontera y conexión directa con Atocha Renfe"
+    ],
+    "oportunidad": "El barrio ofrece el precio más bajo del distrito (≈6.000 €/m²) y la mayor rentabilidad (4,8 %). La futura estación de la línea 11 incrementará la demanda y valorará las viviendas.",
+    "riesgos": "Zona muy transitada y con viviendas antiguas; las obras de la línea 11 pueden ocasionar molestias y ciertas restricciones de movilidad a corto plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/servicios/urbanismo-vivienda/ampliacion-linea-11",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Noticias para Municipios",
+        "url": "https://noticiasparamunicipios.com/comunidad-madrid/regional-la-comunidad-de-madrid-no-declarara-zonas-tensionadas-en-ningun-cas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "atocha",
+    "nombre": "Atocha",
+    "distrito": "arganzuela",
+    "precio_m2_actual": null,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": null,
+    "rentabilidad_bruta_pct": null,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio pequeño alrededor de la estación de Puerta de Atocha y del Paseo de las Delicias. Mezcla de edificios residenciales antiguos y oficinas asociadas al nudo ferroviario. El perfil comprador lo componen inversores y profesionales que valoran la cercanía a las estaciones AVE y Cercanías, así como a museos del eje Prado‑Recoletos.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro con nueva estación de Atocha Renfe, que permitirá intercambios con Líneas 1 y 3 y Cercanías"
+    ],
+    "oportunidad": "La ubicación central junto a la principal estación ferroviaria de Madrid asegura demanda constante tanto en alquiler como en venta. La futura conexión de la línea 11 reforzará su papel como nodo de transporte.",
+    "riesgos": "El parque de viviendas es antiguo y algunas fincas están sujetas a catalogación, lo que limita obras de reforma. La saturación de tráfico y las obras del metro pueden afectar a la habitabilidad.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/servicios/urbanismo-vivienda/ampliacion-linea-11",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Noticias para Municipios",
+        "url": "https://noticiasparamunicipios.com/comunidad-madrid/regional-la-comunidad-de-madrid-no-declarara-zonas-tensionadas-en-ningun-cas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

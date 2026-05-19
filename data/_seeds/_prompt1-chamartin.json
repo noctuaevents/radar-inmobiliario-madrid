@@ -1,0 +1,312 @@
+[
+  {
+    "slug": "el-viso",
+    "nombre": "El Viso",
+    "distrito": "chamartin",
+    "precio_m2_actual": 10217,
+    "precio_m2_hace_1_anio": 8947,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 2.8,
+    "variacion_anual_pct": 14.2,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona residencial de alto poder adquisitivo con unas 17.400 personas y unas 2.010 de origen extranjero (≈11,5 %). Predominan chalets y viviendas unifamiliares construidas en los años 1940‑60, ocupadas por familias con alto nivel socioeconómico. El parque de vivienda es limitado y muy demandado por compradores nacionales e internacionales.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Regeneración de las colonias El Viso e Iturbe IV: el Ayuntamiento está ejecutando obras de plataforma única en calles Nervión, Urumea, Oria, Urola, Sil, Genil y Miño para soterrar redes eléctricas, renovar pavimentos y reordenar aparcamientos entre 2024 y 2025"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "La oferta de vivienda es escasa y los precios siguen subiendo con fuerza; la zona atrae a compradores de renta alta y embajadas, por lo que mantiene su valor incluso en ciclos bajistas. La regeneración de calles mejorará el atractivo del barrio y puede impulsar el precio de las pocas viviendas disponibles.",
+    "riesgos": "El precio muy elevado limita el margen de revalorización y restringe la demanda a perfiles de alto poder adquisitivo. Las obras en curso y la falta de suelo disponible pueden generar molestias y dificultar nuevas promociones; un entorno de tipos altos puede frenar la liquidez.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/el-viso",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/el-viso",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/el-viso",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón 2020",
+        "url": "https://datos.madrid.es/egob/catalogo/202620-1-padron-municipal-habitantes-2020.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/transformacion-calles-colonia-el-viso-iturbe-iv",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "prosperidad",
+    "nombre": "Prosperidad",
+    "distrito": "chamartin",
+    "precio_m2_actual": 7444,
+    "precio_m2_hace_1_anio": 6305,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.7,
+    "variacion_anual_pct": 18.1,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio denso y heterogéneo con unas 36.940 personas y 4.002 extranjeros (≈10,8 %). Predominan edificios de viviendas colectivas de los años 1950‑70 con locales comerciales en planta baja, ocupados por familias de clase media y profesionales jóvenes. Su parque residencial ofrece pisos de tamaño medio y precios relativamente más asequibles dentro del distrito.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios aún son más bajos que en los barrios de lujo, con fuertes subidas recientes y elevado interés para alquiler, por lo que ofrece buen potencial de revalorización y rentabilidad. Su cercanía a la M‑30 y a los ejes de López de Hoyos y Príncipe de Vergara atrae a profesionales que buscan buena comunicación.",
+    "riesgos": "La fortísima subida del último año puede limitar la accesibilidad y provocar cierta corrección si el mercado se ajusta. La densidad de tráfico y la antigüedad de muchas fincas pueden exigir futuras inversiones en rehabilitación, lo que podría afectar la rentabilidad a corto plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/prosperidad",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/prosperidad",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/prosperidad",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón 2020",
+        "url": "https://datos.madrid.es/egob/catalogo/202620-1-padron-municipal-habitantes-2020.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "ciudad-jardin",
+    "nombre": "Ciudad Jardín",
+    "distrito": "chamartin",
+    "precio_m2_actual": 7825,
+    "precio_m2_hace_1_anio": 7097,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.5,
+    "variacion_anual_pct": 10.3,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial de 18.893 habitantes con 2.331 extranjeros (≈12,3 %). Se caracteriza por bloques de viviendas de tamaño medio y algunas casas ajardinadas, junto a colegios y equipamientos. Es apreciado por familias que buscan tranquilidad y proximidad a calles como López de Hoyos y Padre Claret.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios están por debajo de los del eje Castellana y las subidas son moderadas, lo que permite entrar en un barrio consolidado con margen de crecimiento. Su entorno tranquilo y la cercanía al parque de Berlín y a zonas comerciales lo hacen atractivo para alquiler a familias y trabajadores.",
+    "riesgos": "La mayoría de edificios necesitan rehabilitación energética y accesibilidad, lo que puede exigir derramas para propietarios. El mercado es menos líquido que en barrios más céntricos y puede verse afectado por la competencia de nuevas promociones en Madrid Nuevo Norte.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/ciudad-jardin",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/ciudad-jardin",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/ciudad-jardin",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón 2020",
+        "url": "https://datos.madrid.es/egob/catalogo/202620-1-padron-municipal-habitantes-2020.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "hispanoamerica",
+    "nombre": "Hispanoamérica",
+    "distrito": "chamartin",
+    "precio_m2_actual": 8478,
+    "precio_m2_hace_1_anio": 7219,
+    "precio_m2_hace_5_anios": 6399,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.3,
+    "variacion_anual_pct": 17.4,
+    "tendencia": "alcista",
+    "perfil_zona": "Área de alto nivel socioeconómico con 32.042 habitantes y 2.511 extranjeros (≈7,8 %). Se extiende en torno al Paseo de la Castellana y el estadio Santiago Bernabéu; predominan torres de viviendas de los años 1960‑80 y oficinas. Los compradores son ejecutivos y familias con alto poder adquisitivo.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "La renovación del estadio Bernabéu y su entorno y la proximidad a Castellana impulsan la demanda tanto residencial como de alquiler. Las rentabilidades son competitivas y existe demanda corporativa para alquiler de corta y media estancia.",
+    "riesgos": "Los precios son elevados y pueden verse afectados por la volatilidad del mercado de lujo. La actividad del estadio genera ruido y congestión, lo que puede limitar el interés de ciertos compradores; además, nuevas promociones de alta gama en el norte podrían competir con la zona.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/hispanoamerica-bernabeu",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/hispanoamerica-bernabeu",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/hispanoamerica-bernabeu",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_hace_5_anios",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/hispanoamerica-bernabeu",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón 2020",
+        "url": "https://datos.madrid.es/egob/catalogo/202620-1-padron-municipal-habitantes-2020.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "nueva-espana",
+    "nombre": "Nueva España",
+    "distrito": "chamartin",
+    "precio_m2_actual": 8611,
+    "precio_m2_hace_1_anio": 7265,
+    "precio_m2_hace_5_anios": 6561,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.2,
+    "variacion_anual_pct": 18.5,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio mixto de 25.015 habitantes con 2.396 extranjeros (≈9,6 %). Presenta bloques de viviendas y oficinas próximos a Plaza de Castilla y al complejo financiero Cuatro Torres. Los compradores son familias y profesionales que buscan proximidad a centros de negocios y buenas comunicaciones.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El barrio se beneficia de su proximidad al complejo financiero Cuatro Torres y a la futura transformación de la estación de Chamartín y de Madrid Nuevo Norte, lo que puede impulsar valoraciones. Los precios aún son inferiores a los del eje Castellana y ofrecen potencial de revalorización.",
+    "riesgos": "La puesta en marcha de Madrid Nuevo Norte incrementará la oferta de vivienda y oficinas al norte del distrito, lo que puede moderar los precios. La presencia de tráfico intenso y obras en Plaza de Castilla puede afectar a la calidad de vida temporalmente.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/nueva-espana",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/nueva-espana",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/nueva-espana",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_hace_5_anios",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/nueva-espana",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón 2020",
+        "url": "https://datos.madrid.es/egob/catalogo/202620-1-padron-municipal-habitantes-2020.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "castilla",
+    "nombre": "Castilla",
+    "distrito": "chamartin",
+    "precio_m2_actual": 7634,
+    "precio_m2_hace_1_anio": 6882,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 3.5,
+    "variacion_anual_pct": 10.9,
+    "tendencia": "alcista",
+    "perfil_zona": "El barrio más septentrional de Chamartín cuenta con 17.228 habitantes y 1.623 extranjeros (≈9,4 %). Se compone de bloques residenciales de diversas épocas junto a oficinas y comercios cercanos a la estación de Chamartín y el intercambiador de Plaza de Castilla. La población es diversa, con profesionales jóvenes que valoran la conectividad.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Transformación de la estación Madrid‑Chamartín Clara Campoamor: Adif ha puesto en servicio un vestíbulo central de 2.376 m² con escaleras mecánicas y ascensores que conecta las vías 1‑13 con el Metro; las obras incluyen duplicar la capacidad de alta velocidad, remodelar 13 vías y andenes y construir un paso inferior, con financiación del Plan de Recuperación europeo"
+    ],
+    "oportunidad": "Castilla se beneficiará directamente de la remodelación de la estación y del desarrollo de Madrid Nuevo Norte, lo que impulsará la revalorización de viviendas y oficinas. Los precios aún moderados permiten obtener rentabilidades atractivas con buena demanda de alquiler gracias a la cercanía a nodos de transporte.",
+    "riesgos": "El ritmo de las obras en la estación y en Madrid Nuevo Norte puede generar molestias y afectar a la habitabilidad a corto plazo. El incremento de oferta de vivienda y oficinas en el entorno una vez completados los proyectos puede moderar el crecimiento de precios a medio plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/castilla",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/castilla",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin/castilla",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Caminos Madrid / ADIF",
+        "url": "https://www.caminosmadrid.es/vestibulo-central-de-madrid-chamartin-clara-campoamor",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón 2020",
+        "url": "https://datos.madrid.es/egob/catalogo/202620-1-padron-municipal-habitantes-2020.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

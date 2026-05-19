@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "alameda-de-osuna",
+    "nombre": "Alameda de Osuna",
+    "distrito": "barajas",
+    "precio_m2_actual": 5137,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.91,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio residencial de alto nivel adquisitivo situado junto al parque de El Capricho. En 2020 vivían 19.820 habitantes con una edad media de 44,7 años y solo un 6,3 % de extranjeros. El parque de viviendas está formado sobre todo por pisos amplios de los años setenta y ochenta y chalets adosados, con demanda de familias de renta media-alta y ejecutivos que buscan zonas verdes.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Prolongación de la línea 5 de Metro de Madrid: el Gobierno regional construirá 3,9 km de vía nueva para unir la estación Alameda de Osuna con el aeropuerto Adolfo Suárez; las obras comenzarán en 2025 y terminarán en 2028.",
+      "Plan especial para la remodelación de la plaza Duquesa de Osuna: el Plan Especial aprobado por la Comunidad de Madrid plantea crear una plaza cívica y zona verde como antesala del Jardín de El Capricho, proteger elementos históricos y mejorar la movilidad del entorno."
+    ],
+    "infraestructuras_previstas": [
+      "Plan Director del Aeropuerto Adolfo Suárez Madrid-Barajas 2017-2026: AENA invertirá 1.571 M€ para ampliar y modernizar las terminales T1-T3 y el edificio T4 Satélite, con nuevos estacionamientos para aviones de gran tamaño y mejoras en accesos y servicios.",
+      "Prolongación línea 5: ampliación de la línea 5 hasta las terminales T1-T3 del aeropuerto, con conexión a la línea 8, mejorando la accesibilidad del barrio."
+    ],
+    "oportunidad": "Zona consolidada y demandada por familias con alto poder adquisitivo. La oferta de vivienda es limitada y las mejoras previstas en el parque de la Duquesa de Osuna y la prolongación de la línea 5 de Metro reforzarán la calidad de vida y el valor de la zona.",
+    "riesgos": "Los precios de salida son elevados y la rentabilidad del alquiler es moderada. La cercanía al aeropuerto implica ruido aéreo y las viviendas antiguas requieren reformas, lo que puede reducir el atractivo para algunos inversores.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/barajas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-da-luz-verde-a-las-obras-de-peatonalizacion-del-casco-historico-de-barajas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/infraestructuras/prolongacion-linea-5-metro",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "aeropuerto",
+    "nombre": "Aeropuerto",
+    "distrito": "barajas",
+    "precio_m2_actual": 5093,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.95,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Zona residencial pequeña situada junto al aeropuerto Adolfo Suárez Madrid-Barajas. Cuenta con unos 1.900 habitantes (2020) y una edad media de 41,5 años, pero destaca por su elevada presencia de inmigrantes (23,1 % de extranjeros). El parque de viviendas se compone de bloques de media altura y casas modestas para trabajadores del aeropuerto y empresas logísticas.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Prolongación de la línea 5 de Metro desde Alameda de Osuna hasta el Aeropuerto T1-T3, con 3,9 km de nueva vía y finalización prevista en 2028.",
+      "Peatonalización del casco histórico: aunque afecta principalmente al barrio vecino, la creación de itinerarios peatonales y zonas verdes conectará mejor el Aeropuerto con el núcleo de Barajas."
+    ],
+    "infraestructuras_previstas": [
+      "Plan Director del Aeropuerto Adolfo Suárez Madrid-Barajas 2017-2026: AENA ampliará y modernizará las terminales y áreas de estacionamiento para incrementar la capacidad a 80 millones de pasajeros, con 1.571 M€ de inversión.",
+      "Prolongación de la línea 5 de Metro: nueva conexión con la línea 8 en las terminales T1-T3, lo que mejorará el acceso para residentes y trabajadores."
+    ],
+    "oportunidad": "El barrio ofrece precios moderados dentro del distrito y una fuerte demanda de alquiler por parte de trabajadores del aeropuerto y empresas de logística. La prolongación de la línea 5 de Metro y la expansión del aeropuerto mejorarán notablemente la conectividad y pueden impulsar los valores a medio plazo.",
+    "riesgos": "El reducido tamaño del barrio limita la oferta de viviendas y puede dificultar la revalorización. Los inmuebles están expuestos al ruido aéreo y a la contaminación, y la elevada rotación de inquilinos puede incrementar la morosidad y los costes de gestión.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/barajas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid - Padrón Municipal",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padron%20Municipal%20de%20Habitantes/2020/Dto21.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "AENA",
+        "url": "https://www.aena.es/es/prensa/aena-invertira-1.571-m-en-el-plan-director-del-aeropuerto-adolfo-suarez---madrid-barajas-2017-2026-que-aumentara-su-capacidad-hasta-los-80---millones-de-pasajeros.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "casco-historico-de-barajas",
+    "nombre": "Casco Histórico de Barajas",
+    "distrito": "barajas",
+    "precio_m2_actual": 5093,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.95,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Centro original del antiguo pueblo de Barajas con viviendas de baja altura y trazado irregular. La población de 7.683 habitantes (2020) tiene una edad media de 43,7 años y un 19,2 % de extranjeros. El parque inmobiliario está compuesto por casas antiguas y pisos pequeños que atraen a familias trabajadoras y migrantes por sus precios más bajos respecto al resto del distrito.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Peatonalización del Casco Histórico: el Ayuntamiento invertirá 6,4 M€ para transformar más de 25.400 m² entre la plaza Mayor y la estación de metro de la avenida de Logroño, con 94 nuevos árboles y 940 arbustos; las obras comienzan a principios de 2026 y se alargarán hasta 2027.",
+      "Prolongación de la línea 5 de Metro: la conexión con las terminales del aeropuerto aumentará la accesibilidad al casco histórico al reducir el tráfico de vehículos en las calles."
+    ],
+    "infraestructuras_previstas": [
+      "Plan Director del Aeropuerto Madrid-Barajas: las mejoras en las terminales y la creación de nuevas áreas logísticas atraerán más visitantes y dinamizarán la zona."
+    ],
+    "oportunidad": "Los precios son inferiores a los de otros barrios de Barajas, lo que permite acceder a viviendas con margen de revalorización. La peatonalización del casco histórico creará espacios más atractivos y podría impulsar la demanda de vivienda y comercio local.",
+    "riesgos": "El parque de viviendas es antiguo y requiere reformas, lo que puede incrementar los costes de entrada. La gentrificación ligada a la peatonalización puede elevar los precios y expulsar a parte de la población actual. Además, la rentabilidad de alquiler podría verse afectada por la competencia con barrios vecinos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/barajas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-da-luz-verde-a-las-obras-de-peatonalizacion-del-casco-historico-de-barajas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Padrón Municipal de Habitantes",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padron%20Municipal%20de%20Habitantes/2020/Dto21.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "timon",
+    "nombre": "Timón",
+    "distrito": "barajas",
+    "precio_m2_actual": 5093,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.95,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Área residencial de tipología mixta formada por bloques de los años sesenta y setenta y algunas promociones más recientes. En 2020 contaba con 12.853 habitantes y es el barrio más joven del distrito, con edad media de 37,6 años y un 10,8 % de extranjeros. El parque de viviendas ofrece tamaños medios y precios moderados, atrayendo a familias de clase media y trabajadores del aeropuerto.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Prolongación de la línea 5 de Metro hacia el aeropuerto, con inicio en 2025 y final en 2028, que mejorará la conexión de Timón con la red de transporte.",
+      "Peatonalización del casco histórico de Barajas y remodelación de plazas que beneficiará al tráfico y a la calidad ambiental del área."
+    ],
+    "infraestructuras_previstas": [
+      "Plan Director del Aeropuerto Madrid-Barajas (2017-2026): ampliación de terminales y nueva plataforma de estacionamiento de aviones para aumentar la capacidad a 80 millones de pasajeros."
+    ],
+    "oportunidad": "Timón combina precios moderados con proximidad al aeropuerto y a los nuevos proyectos de infraestructura. La prolongación de la línea 5 de Metro reducirá los tiempos de desplazamiento y puede atraer a nuevos residentes. La estructura de población joven indica un mercado dinámico.",
+    "riesgos": "Algunas viviendas requieren actualización y la proximidad a vías rápidas genera ruido. El crecimiento de la oferta residencial en otros barrios puede limitar el incremento de precios. La rentabilidad de alquiler es moderada y puede verse afectada por la volatilidad del empleo en el aeropuerto.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/barajas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Padrón Municipal",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padron%20Municipal%20de%20Habitantes/2020/Dto21.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/infraestructuras/prolongacion-linea-5-metro",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "corralejos",
+    "nombre": "Corralejos",
+    "distrito": "barajas",
+    "precio_m2_actual": 5961,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.23,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio de urbanización moderna que incluye la zona empresarial y residencial de Campo de las Naciones. Cuenta con 7.754 habitantes (2020) con edad media de 37,3 años y solo un 6,5 % de extranjeros. El parque de viviendas lo forman principalmente pisos recientes de alta calidad cerca de IFEMA y de parques como Juan Carlos I, por lo que atrae a profesionales y familias con alto nivel de renta.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Prolongación de la línea 5 de Metro: la nueva conexión con la línea 8 del aeropuerto aumentará la conectividad con el centro de Madrid.",
+      "Peatonalización del casco histórico de Barajas: aunque ubicada en el barrio vecino, la reordenación de tráfico reducirá la circulación y mejorará la calidad ambiental en Corralejos."
+    ],
+    "infraestructuras_previstas": [
+      "Plan Director del Aeropuerto Madrid-Barajas (2017-2026): AENA ampliará terminales y construirá nuevos estacionamientos para aviones, potenciando el desarrollo de zonas hoteleras, oficinas y congresos cerca de Campo de las Naciones."
+    ],
+    "oportunidad": "Corralejos dispone de viviendas modernas y una ubicación estratégica junto a IFEMA y al aeropuerto, lo que genera alta demanda entre profesionales y expatriados. La ampliación del aeropuerto y la prolongación del Metro refuerzan su carácter de hub empresarial y residencial de alto nivel.",
+    "riesgos": "Los precios por metro cuadrado son los más altos del distrito y la rentabilidad por alquiler es la más baja. El mercado puede verse afectado por ciclos económicos que reduzcan la demanda de oficinas o ferias. Además, el tráfico generado por eventos en IFEMA puede restar atractivo en determinados periodos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/barajas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Padrón Municipal",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padron%20Municipal%20de%20Habitantes/2020/Dto21.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "AENA",
+        "url": "https://www.aena.es/es/prensa/aena-invertira-1.571-m-en-el-plan-director-del-aeropuerto-adolfo-suarez---madrid-barajas-2017-2026-que-aumentara-su-capacidad-hasta-los-80---millones-de-pasajeros.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

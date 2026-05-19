@@ -1,0 +1,317 @@
+[
+  {
+    "slug": "comillas",
+    "nombre": "Comillas",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 5191,
+    "precio_m2_hace_1_anio": 3883,
+    "precio_m2_hace_5_anios": 4134,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 5.09,
+    "variacion_anual_pct": 33.69,
+    "tendencia": "alcista",
+    "perfil_zona": "Comillas alberga unos 23.466 residentes, con solo un 10,6 % de menores y un 22,5 % de mayores de 65 años; el 14,8 % son inmigrantes. El parque de viviendas está compuesto sobre todo por bloques de los años 60‑70 de tamaño medio, con alta densidad y escaso stock nuevo. El comprador típico son familias y pequeños inversores atraídos por la cercanía a Madrid Río.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Ampliación de la línea 11 de Metro con nueva estación en Comillas y túnel hasta Madrid Río; obras al 50 % en enero 2026.",
+      "Implantación del Servicio de Estacionamiento Regulado (SER) con 2 186 plazas en el barrio desde el 21 de julio de 2025."
+    ],
+    "infraestructuras_previstas": [
+      "El nuevo eje de movilidad de la línea 11 conectará Comillas con Atocha, Palos de la Frontera y Conde de Casal y se prevé finalizar el primer tramo a finales de 2027"
+    ],
+    "oportunidad": "Zona consolidada junto al río Manzanares con demanda estable y conectividad en aumento; la nueva estación de Metro y la zona SER mejorarán la accesibilidad y revalorizarán los pisos. La escasez de obra nueva mantiene la presión sobre los precios y favorece la inversión a largo plazo.",
+    "riesgos": "Los precios ya son los más altos del distrito, lo que limita la rentabilidad; la fuerte subida interanual (33,7 %) puede no ser sostenible. Las obras de la línea 11 generarán molestias y la revalorización dependerá de que se cumplan los plazos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/comillas",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/comillas",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/es/nota-de-prensa/2026-01-20/la-comunidad-de-madrid-completa-el-50-de-las-obras-de-ampliacion-de-la-linea-11-de-metro",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-barrio-de-comillas-estrena-el-proximo-lunes-el-servicio-de-estacionamiento-regulado/",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "opanel",
+    "nombre": "Opañel",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 3984,
+    "precio_m2_hace_1_anio": 3707,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 6.02,
+    "variacion_anual_pct": 7.47,
+    "tendencia": "alcista",
+    "perfil_zona": "Opañel tiene cerca de 35.513 habitantes y un perfil joven‑adulto: solo el 11,2 % son menores de 15 años y el 19,3 % mayores de 65; la población inmigrante alcanza el 20,1 %. El barrio combina edificios de los 50‑70 con naves industriales reconvertidas y dispone de acceso rápido a la M‑30 y Metro (líneas 6 y 11 en Plaza Elíptica). Los compradores son principalmente familias obreras y pequeños inversores que buscan viviendas asequibles cercanas al centro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Proyecto de regeneración integral del conjunto residencial Roger de Flor en el barrio de San Isidro – aunque en el barrio vecino, mejorará accesos y zonas verdes cercanas a Opañel"
+    ],
+    "infraestructuras_previstas": [
+      "El nuevo eje de la línea 11 de Metro mejorará la conexión desde Plaza Elíptica hacia Atocha y Conde de Casal"
+    ],
+    "oportunidad": "Precios aún moderados comparados con barrios céntricos y una rentabilidad cercana al 6 % favorecen la inversión en vivienda usada. La futura mejora de la línea 11 aumentará la accesibilidad sin encarecer en exceso la oferta actual.",
+    "riesgos": "Edificios antiguos y un tejido industrial poco renovado implican gastos en rehabilitación. La subida de precios se ha moderado (+7,5 %), por lo que la plusvalía futura puede ser limitada.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/opanel",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/opanel",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/es/nota-de-prensa/2026-01-20/la-comunidad-de-madrid-completa-el-50-de-las-obras-de-ampliacion-de-la-linea-11-de-metro",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "san-isidro",
+    "nombre": "San Isidro",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 3872,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 6.51,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Con unos 42.184 habitantes, San Isidro es uno de los barrios más poblados del distrito. El 12,2 % de la población es menor de 15 años y el 18,0 % mayor de 65; los inmigrantes representan el 18,5 %. Su parque residencial es heterogéneo, predominan bloques de los 60‑80 y viviendas del IVIMA. La demanda proviene de familias de clase media y trabajadores que buscan proximidad al centro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Regeneración integral del conjunto residencial Roger de Flor (San Isidro) dentro del Plan Regenera Madrid, con un presupuesto de 1,94 M€ para mejorar 8 550 m², aumentar zonas verdes y accesibilidad",
+      "La Comunidad de Madrid planea construir un nuevo centro de salud San Isidro‑Quince de Mayo, dentro del plan de nuevos centros anunciados en octubre 2025"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro que conectará Plaza Elíptica con Atocha y Conde de Casal, beneficiando a los residentes de San Isidro"
+    ],
+    "oportunidad": "Precios moderados y rentabilidad superior al 6 % en un barrio muy poblado favorecen la compra para alquiler. La regeneración urbana de Roger de Flor y el nuevo centro de salud mejorarán calidad de vida y atractivo residencial.",
+    "riesgos": "Falta de datos precisos sobre variación de precios dificulta estimar la tendencia. Parte del parque de viviendas requiere rehabilitación y los beneficios de las obras dependerán de su ejecución dentro del plazo previsto.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/carabanchel",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-acomete-la-regeneracion-integral-del-conjunto-residencial-roger-de-flor/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2025/10/06/comunidad-madrid-abrira-finales-ano-cinco-nuevos-centros-salud-30-comprometidos-legislatura",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "vista-alegre",
+    "nombre": "Vista Alegre",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 3611,
+    "precio_m2_hace_1_anio": 2915,
+    "precio_m2_hace_5_anios": 2076,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 6.98,
+    "variacion_anual_pct": 23.87,
+    "tendencia": "alcista",
+    "perfil_zona": "Vista Alegre es el barrio más poblado de Carabanchel (50.153 habitantes) con un 11,9 % de menores y un 21,2 % de mayores de 65 años; el 21,5 % son inmigrantes. Cuenta con la plaza de toros de Vistalegre y abundan viviendas de los años 50‑70 de tamaño medio; las nuevas promociones se concentran en el suroeste. La población es diversa: familias trabajadoras y nueva inmigración latinoamericana.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "La ampliación de la línea 11 de Metro hasta Conde de Casal, con estaciones en Comillas y Madrid Río, mejorará las conexiones de Vista Alegre"
+    ],
+    "infraestructuras_previstas": [
+      "Plan Regenera Madrid para San Isidro incluye mejoras de accesibilidad y zonas verdes cercanas que beneficiarán a Vista Alegre"
+    ],
+    "oportunidad": "La combinación de precios accesibles y un crecimiento anual cercano al 24 % ofrece potencial de plusvalía. La elevada demanda de alquiler y la cercanía a grandes equipamientos aseguran ocupación rápida.",
+    "riesgos": "La fuerte revalorización puede moderarse a medida que se complete la obra de Metro. Parte del parque de viviendas es antiguo y requiere reformas; la alta densidad puede limitar nuevas promociones.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/vista-alegre",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/vista-alegre",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/es/nota-de-prensa/2026-01-20/la-comunidad-de-madrid-completa-el-50-de-las-obras-de-ampliacion-de-la-linea-11-de-metro",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "puerta-bonita",
+    "nombre": "Puerta Bonita",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 3655,
+    "precio_m2_hace_1_anio": 2600,
+    "precio_m2_hace_5_anios": 2221,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 7.55,
+    "variacion_anual_pct": 40.56,
+    "tendencia": "alcista",
+    "perfil_zona": "Puerta Bonita suma unos 38.781 habitantes; es un barrio relativamente joven con un 13,8 % de menores y solo un 16,3 % de mayores de 65 años, mientras que la inmigración alcanza el 22,3 %, la más alta del distrito. El parque de viviendas mezcla bloques de los años 60‑80 con nuevas promociones, y las calles se articulan alrededor de la plaza de Oporto. La zona atrae a familias jóvenes e inversores por sus precios moderados y buenas comunicaciones.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Proyecto municipal 'Carabanchel abre Puerta Bonita' para convertir el solar del antiguo mercado en un espacio polivalente con salón de actos, salas de lectura y zona verde; licitado en 2018 con un presupuesto de 4,1 M€ y plazo de ejecución de 13 meses"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro hacia Madrid Río y Atocha, mejorando el acceso a Puerta Bonita y plaza de Oporto"
+    ],
+    "oportunidad": "La rentabilidad bruta supera el 7 % gracias a alquileres elevados frente a precios de compra moderados. La reconversión del antiguo mercado en espacio comunitario y la mejora del transporte incrementarán el atractivo a medio plazo.",
+    "riesgos": "La abrupta subida de precios (+40,6 %) podría estabilizarse; parte de la oferta es de vivienda antigua con costes de reforma. La ejecución del proyecto del mercado ha sufrido retrasos, lo que genera incertidumbre.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/puerta-bonita",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/puerta-bonita",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "A Voces de Carabanchel",
+        "url": "https://www.avocesdecarabanchel.es/carabanchel/comienzan-obras-antiguo-mercado-puerta-bonita",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "buenavista",
+    "nombre": "Buenavista",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 3456,
+    "precio_m2_hace_1_anio": 2238,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 7.29,
+    "variacion_anual_pct": 54.43,
+    "tendencia": "alcista",
+    "perfil_zona": "Buenavista es el barrio más extenso (51.040 habitantes) y el más joven: un 16,8 % son menores de 15 años y solo un 13,4 % tienen más de 65 años. La inmigración es relativamente baja (10,8 %) y existen numerosos bloques de VPO y viviendas de los años 90 y 2000 con superficies amplias. El público comprador son familias que buscan espacio a precios moderados.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "La línea 11 de Metro, en obras, conectará Cuatro Vientos con Valdebebas y mejorará la accesibilidad a Buenavista"
+    ],
+    "oportunidad": "El barrio ofrece viviendas amplias a precios todavía bajos; la rentabilidad del alquiler supera el 7 % y la población joven garantiza demanda futura. La futura prolongación de la línea 11 aumentará la movilidad.",
+    "riesgos": "La fuerte subida de precios (+54,4 %) puede derivar en correcciones. La ausencia de grandes proyectos locales y la distancia al centro pueden limitar la revalorización a corto plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/buenavista",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/buenavista",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "abrantes",
+    "nombre": "Abrantes",
+    "distrito": "carabanchel",
+    "precio_m2_actual": 3512,
+    "precio_m2_hace_1_anio": 3154,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 7.18,
+    "variacion_anual_pct": 11.35,
+    "tendencia": "alcista",
+    "perfil_zona": "Abrantes cuenta con 33.269 habitantes. El 14,2 % son menores de 15 años y el 16,8 % mayores de 65, mientras que la inmigración asciende al 18,9 %. El barrio se extiende alrededor del parque Emperatriz María de Austria y combina torres de los años 70 con edificios de protección oficial. La demanda proviene de familias y trabajadores que buscan precios asequibles.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "La Comunidad de Madrid está construyendo un nuevo centro de salud en Abrantes, incluido en los nueve proyectos en ejecución en la capital en 2025"
+    ],
+    "infraestructuras_previstas": [
+      "Prolongación de la línea 11 de Metro, que configura un eje norte‑sur y mejora la conexión con Plaza Elíptica y Atocha"
+    ],
+    "oportunidad": "Los precios relativamente bajos y una rentabilidad del 7 % hacen de Abrantes una opción atractiva para inversores que buscan estabilidad. El nuevo centro de salud y la prolongación de la línea 11 mejorarán los servicios públicos y la conectividad.",
+    "riesgos": "La subida de precios ha sido moderada (+11,3 %), por lo que la plusvalía puede ser lenta. Algunas áreas presentan carencias de servicios y los proyectos tardarán en completarse.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/abrantes",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/abrantes",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2025/10/06/comunidad-madrid-abrira-finales-ano-cinco-nuevos-centros-salud-30-comprometidos-legislatura",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  }
+]

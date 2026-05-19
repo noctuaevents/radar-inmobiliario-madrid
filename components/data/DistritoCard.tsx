@@ -24,7 +24,7 @@ export function DistritoCard({ distrito }: DistritoCardProps) {
         <PriceBadge variacion={distrito.variacionAnual} />
       </div>
       <p className="text-2xl font-black text-slate-900">
-        {distrito.precioMedio.toLocaleString('es-ES')}
+        {distrito.precioMedio != null ? distrito.precioMedio.toLocaleString('es-ES') : '—'}
         <span className="text-sm font-normal text-slate-400 ml-1">€/m²</span>
       </p>
     </Link>

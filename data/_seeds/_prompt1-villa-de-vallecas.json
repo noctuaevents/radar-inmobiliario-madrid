@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "casco-historico-de-vallecas",
+    "nombre": "Casco Histórico de Vallecas",
+    "distrito": "villa-de-vallecas",
+    "precio_m2_actual": 3281,
+    "precio_m2_hace_1_anio": 2939,
+    "precio_m2_hace_5_anios": 1888,
+    "precio_m2_alquiler": 18,
+    "rentabilidad_bruta_pct": 6.6,
+    "variacion_anual_pct": 11.6,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio tradicional con unas 14.825 viviendas, sobre todo pisos de 60–75 m² construidos en los años 70. Viven en torno a 35.128 personas y la mayoría tiene entre 36 y 49 años. Aunque cuenta con espacios verdes (≈25 % del suelo), el parque residencial es de segunda mano y de clase media.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación del paseo Federico García Lorca (renovación de parterres, pavimentos, zonas biosaludables y juegos, con mobiliario y LED, obras 2025-26)"
+    ],
+    "infraestructuras_previstas": [
+      "Mejora de la accesibilidad del barrio y del paseo Federico García Lorca dentro del presupuesto municipal 2026"
+    ],
+    "oportunidad": "El precio medio (3.281 €/m²) sigue por debajo del promedio de Madrid, mientras que la subida anual del 11,6 % y una rentabilidad bruta de ~6,6 % ofrecen potencial de revalorización. La remodelación del paseo Federico García Lorca y su buena conexión por metro y autobuses aumentan la calidad urbana y atraerán a familias y jóvenes compradores. La consolidación del barrio lo convierte en refugio de inversión frente a zonas más saturadas.",
+    "riesgos": "Buena parte del parque de viviendas requiere rehabilitación y la escasa obra nueva limita la oferta. La reciente subida de precios podría moderarse si suben los tipos o se reduce la demanda. Las obras de mejora urbanística generarán molestias temporales en tráfico y acceso.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villa-de-vallecas/casco-historico-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villa-de-vallecas/casco-historico-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-villa-de-vallecas-alcanza-los-391-millones-en-2026-la-mayor-inversion-su-historia/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "santa-eugenia",
+    "nombre": "Santa Eugenia",
+    "distrito": "villa-de-vallecas",
+    "precio_m2_actual": 3933,
+    "precio_m2_hace_1_anio": 2856,
+    "precio_m2_hace_5_anios": 2142,
+    "precio_m2_alquiler": null,
+    "rentabilidad_bruta_pct": null,
+    "variacion_anual_pct": 37.7,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio periférico con unas 9.772 viviendas, principalmente pisos de 75–90 m² de los años setenta. Acoge a unas 24.000 personas; la población ha disminuido un 3 % en la última década y predominan los residentes mayores de 65 años. Dispone de un 36 % de espacios verdes.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Acondicionamiento del barrio de Santa Eugenia y del paseo Federico García Lorca para mejorar su accesibilidad en el marco del presupuesto 2026"
+    ],
+    "infraestructuras_previstas": [
+      "Construcción del paso inferior bajo las vías de la línea Madrid‑Barcelona para conectar el Hospital Universitario Infanta Leonor con Santa Eugenia (380 m, dos carriles y senda peatonal; obra financiada por la Comunidad de Madrid)"
+    ],
+    "oportunidad": "Los precios todavía contenidos (3.933 €/m²) y la cercanía a la M‑40 y al eje de la A‑3 favorecen la conectividad. La aprobación del paso inferior que unirá el barrio con el hospital y las mejoras de accesibilidad previstas mejorarán la comunicación y pueden impulsar la demanda. La fuerte subida anual (~38 %) sugiere potencial de plusvalía para quienes entren pronto en el mercado.",
+    "riesgos": "La demanda de alquiler es moderada por el envejecimiento de la población y la falta de vivienda nueva. Sin datos fiables de alquiler, la rentabilidad es incierta. Las obras de infraestructura pueden generar molestias y retrasos, y el ritmo de crecimiento de precios podría normalizarse tras el repunte reciente.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villa-de-vallecas/santa-eugenia/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-villa-de-vallecas-alcanza-los-391-millones-en-2026-la-mayor-inversion-su-historia/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-da-luz-verde-definitiva-al-paso-inferior-que-conectara-el-hospital-infanta-leonor-con-el-barrio-de-santa-eugenia/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "ensanche-de-vallecas",
+    "nombre": "Ensanche de Vallecas",
+    "distrito": "villa-de-vallecas",
+    "precio_m2_actual": 4162,
+    "precio_m2_hace_1_anio": 3717,
+    "precio_m2_hace_5_anios": 2767,
+    "precio_m2_alquiler": 17.9,
+    "rentabilidad_bruta_pct": 5.2,
+    "variacion_anual_pct": 12,
+    "tendencia": "alcista",
+    "perfil_zona": "Área de expansión reciente con 9.902 viviendas, principalmente pisos de 60–75 m² construidos entre 2000 y 2010. En ella viven unas 22.457 personas; la población ha crecido un 48 % en diez años y los residentes tienen mayoritariamente entre 36 y 49 años. El 24 % del espacio público corresponde a zonas verdes.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reurbanización del bulevar de la Gran Vía del Sureste y mejora de las zonas verdes y caminos en el Ensanche de Vallecas",
+      "Mejora de la accesibilidad y equipamientos deportivos dentro del Plan Integral de Barrio (PIBA) 2026"
+    ],
+    "infraestructuras_previstas": [
+      "Apertura del centro cultural y biblioteca del Ensanche de Vallecas prevista para 2026",
+      "Prolongación de la carretera de Valdecarros para conectar el Ensanche con el nuevo desarrollo"
+    ],
+    "oportunidad": "Las viviendas son modernas y el barrio está en plena expansión, lo que atrae a familias jóvenes y mantiene alta la demanda. Con un precio medio de 4.162 €/m² y un crecimiento anual cercano al 12 %, las viviendas tienen margen de revalorización. La inauguración del centro cultural y biblioteca y la reurbanización del bulevar Gran Vía del Sureste mejorarán la oferta de servicios y la calidad de vida, reforzando el atractivo inversor.",
+    "riesgos": "La fuerte construcción de nuevos desarrollos (Valdecarros) podría aumentar la oferta y moderar la subida de precios. El barrio aún depende de la ejecución de infraestructuras (colegios, centros de salud), y las obras de la Gran Vía del Sureste o la prolongación de la carretera de Valdecarros pueden generar molestias y demoras. La rentabilidad de alquiler (~5,2 %) es menor que en zonas consolidadas, lo que puede desincentivar a algunos inversores.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villa-de-vallecas/ensanche-de-vallecas-la-gavia/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villa-de-vallecas/ensanche-de-vallecas-la-gavia/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-villa-de-vallecas-alcanza-los-391-millones-en-2026-la-mayor-inversion-su-historia/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-villa-de-vallecas-alcanza-los-391-millones-en-2026-la-mayor-inversion-su-historia/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

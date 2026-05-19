@@ -1,0 +1,374 @@
+[
+  {
+    "slug": "entrevias",
+    "nombre": "Entrevías",
+    "distrito": "puente-de-vallecas",
+    "precio_m2_actual": 2837,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 9.31,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio popular con abundante vivienda protegida. Forma parte de Puente de Vallecas, un distrito con 91.319 habitantes, edad media de 43 años, renta per cápita de 23.577 € y paro del 14,65 %. La zona combina bloques de vivienda social levantados a partir de los años 50 y promociones recientes, con alta presencia de hogares trabajadores e inmigrantes.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Mejora del Centro Deportivo Municipal Entrevías y de otras instalaciones deportivas del distrito según el presupuesto de 2026",
+      "Recuperación del edificio histórico de Peironcely, 10 incluida en las inversiones municipales de 2026",
+      "Actuaciones en la plaza de la Imagen y en la calle Hermanos Carpi para mejorar espacios públicos"
+    ],
+    "infraestructuras_previstas": [
+      "Proyecto 'Vallecas Abierto': transformación del entorno del Puente de Vallecas con peatonalización de la calle Monte Oliveti, nuevos pasos de peatones, jardines verticales y mobiliario urbano, plantación de 48 árboles y más de 10.000 arbustos",
+      "Nuevo edificio para la Agencia para el Empleo dentro del presupuesto de 2026 del distrito",
+      "Reapertura del Centro de Mayores Alto del Arenal prevista en el presupuesto de 2026"
+    ],
+    "oportunidad": "Los precios son los más bajos del distrito, con rendimientos brutos superiores al 9 % gracias al alquiler asequible y a la revalorización esperada por los planes de regeneración urbana. La mejora del puente de Vallecas y la rehabilitación de equipamientos deportivos y sociales favorecen la consolidación del barrio y atraen a inversores con presupuesto ajustado.",
+    "riesgos": "Entrevías presenta indicadores socioeconómicos inferiores a la media (renta per cápita de 23.577 € y paro 14,65 % en el distrito). La elevada presencia de vivienda protegida y el estigma asociado pueden moderar el crecimiento de precios; además, las mejoras dependen de que las inversiones municipales se ejecuten en plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/entrevias",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://gacetinmadrid.com/2025/11/27/vallecas-845-millones-presupuesto-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/almeida-presenta-vallecas-abierto-el-proyecto-ambicioso-y-realista-que-transformara-y-conectara-el-entorno-del-puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Paisaje Urbano",
+        "url": "https://madridpaisajeurbano.es/distrito-madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "san-diego",
+    "nombre": "San Diego",
+    "distrito": "puente-de-vallecas",
+    "precio_m2_actual": 3328,
+    "precio_m2_hace_1_anio": 3226,
+    "precio_m2_hace_5_anios": 2002,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 8.65,
+    "variacion_anual_pct": 3.15,
+    "tendencia": "estable",
+    "perfil_zona": "Barrio densamente poblado con mezcla de edificios de los años 1960–1980 y bloques más recientes. Como el resto del distrito, San Diego se integra en una zona con 91.319 habitantes, edad media 43 años y renta per cápita de 23.577 €. La población es mayoritariamente trabajadora y el barrio se caracteriza por su oferta comercial de proximidad y buena comunicación por la avenida de la Albufera.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación de instalaciones deportivas básicas Puerto de Costabona y Carlos Solé recogida en el presupuesto municipal de 2026",
+      "Proyectos de mejora de la plaza de la Imagen y de la calle Hermanos Carpi incluidos en el Plan SURES",
+      "Recuperación del edificio histórico de Peironcely, 10"
+    ],
+    "infraestructuras_previstas": [
+      "Proyecto 'Vallecas Abierto': peatonalización y conexión del puente de Vallecas con Retiro, nuevos pasos de peatones, jardines verticales y pantallas antirruido",
+      "Reordenación del Campus Sur de la Universidad Politécnica de Madrid y mejoras de accesibilidad contempladas en las inversiones de 2026",
+      "Construcción de un nuevo edificio para la Agencia para el Empleo en Puente de Vallecas"
+    ],
+    "oportunidad": "La estabilidad de precios (3,15 % interanual) y la alta demanda de alquiler convierten a San Diego en una opción defensiva con una rentabilidad bruta cercana al 8,7 %. La ubicación junto a la avenida de la Albufera y las mejoras en equipamientos deportivos y espacios públicos apoyan la revalorización futura.",
+    "riesgos": "El barrio comparte los niveles de renta modestos del distrito y un paro registrado del 14,65 %, lo que limita la capacidad adquisitiva local. La población envejecida y la escasez de suelo disponible podrían frenar nuevas promociones; la ejecución efectiva de los proyectos municipales es esencial para sostener el atractivo inversor.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/san-diego",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/san-diego",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://gacetinmadrid.com/2025/11/27/vallecas-845-millones-presupuesto-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/almeida-presenta-vallecas-abierto-el-proyecto-ambicioso-y-realista-que-transformara-y-conectara-el-entorno-del-puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Paisaje Urbano",
+        "url": "https://madridpaisajeurbano.es/distrito-madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "palomeras-bajas",
+    "nombre": "Palomeras Bajas",
+    "distrito": "puente-de-vallecas",
+    "precio_m2_actual": 3162,
+    "precio_m2_hace_1_anio": 2091,
+    "precio_m2_hace_5_anios": 1895,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 8.35,
+    "variacion_anual_pct": 51.2,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial con un alto peso de zonas verdes: el 41 % del espacio público son áreas verdes y la mayoría de las viviendas se construyeron entre 1990 y 1999. La población ronda los 40.525 habitantes, predominando edades de 50 a 65 años. Comparte el perfil social del distrito (renta per cápita de 23.577 € y paro 14,65 %) y ofrece viviendas de tamaño medio con numerosos parques y colegios.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Actuaciones en la plaza de la Imagen y en la calle Hermanos Carpi para mejorar espacios públicos y zonas verdes",
+      "Rehabilitación del edificio de Peironcely, 10 y otras actuaciones en patrimonio histórico del distrito",
+      "Mejoras en instalaciones deportivas municipales dentro del presupuesto de 2026"
+    ],
+    "infraestructuras_previstas": [
+      "Proyecto 'Vallecas Abierto' de peatonalización y ajardinamiento del Puente de Vallecas con inversiones superiores a 11,5 millones de euros",
+      "Construcción de un nuevo edificio para la Agencia para el Empleo en el distrito",
+      "Reapertura del Centro de Mayores Alto del Arenal y mejoras de accesibilidad en la avenida de Santa Catalina previstas en 2026"
+    ],
+    "oportunidad": "El fuerte incremento interanual del precio (51,2 %) muestra un potencial de revalorización elevado, mientras que la rentabilidad bruta ronda el 8,3 %. La abundancia de zonas verdes y de viviendas modernas atrae a familias y mejora la calidad de vida, y las inversiones municipales en espacios públicos reforzarán este atractivo.",
+    "riesgos": "El rápido incremento de precios podría no ser sostenible si se ralentiza la demanda o suben los tipos de interés. El barrio comparte los niveles de renta y paro del distrito, por lo que el poder adquisitivo limitado puede frenar el crecimiento. La ejecución de las actuaciones previstas dependerá del cumplimiento del presupuesto municipal.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/palomeras-bajas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/palomeras-bajas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/puente-de-vallecas/palomeras-bajas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://gacetinmadrid.com/2025/11/27/vallecas-845-millones-presupuesto-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/almeida-presenta-vallecas-abierto-el-proyecto-ambicioso-y-realista-que-transformara-y-conectara-el-entorno-del-puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Paisaje Urbano",
+        "url": "https://madridpaisajeurbano.es/distrito-madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "palomeras-sureste",
+    "nombre": "Palomeras Sureste",
+    "distrito": "puente-de-vallecas",
+    "precio_m2_actual": 3522,
+    "precio_m2_hace_1_anio": 2829,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 7.5,
+    "variacion_anual_pct": 24.5,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona residencial con grandes avenidas y urbanizaciones de los años 1980–2000. Al igual que el distrito, la población tiene 43 años de edad media y renta per cápita de 23.577 €. Se caracteriza por amplias zonas escolares, parques y bloques de 4–7 alturas que atraen a familias de clase media con mayor poder adquisitivo dentro de Puente de Vallecas.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Reordenación del Campus Sur de la Universidad Politécnica de Madrid contemplada en el presupuesto de 2026",
+      "Mejoras en instalaciones deportivas y espacios públicos del distrito incluidas en el presupuesto municipal",
+      "Actuaciones en la plaza de la Imagen y la calle Hermanos Carpi"
+    ],
+    "infraestructuras_previstas": [
+      "Proyecto 'Vallecas Abierto': transformación del puente de Vallecas con mejoras peatonales, jardines verticales y pantallas antirruido",
+      "Nuevo edificio de la Agencia para el Empleo en el distrito",
+      "Reapertura del Centro de Mayores Alto del Arenal y mejoras de accesibilidad en la avenida de Santa Catalina"
+    ],
+    "oportunidad": "La subida interanual del 24,5 % refleja un mercado en crecimiento; la presencia de avenidas anchas y equipamientos educativos atrae a familias y aumenta la estabilidad de la demanda. Las inversiones en campus universitario, espacios públicos y el proyecto Vallecas Abierto pueden impulsar el valor a medio plazo.",
+    "riesgos": "La rentabilidad bruta es menor (7,5 %) que en otros barrios y parte del aumento de precios podría deberse a expectativas sobre las obras. Existe riesgo de que las mejoras se retrasen o no se ejecuten, y la renta per cápita del distrito sigue siendo baja (23.577 €) con paro del 14,65 %, lo que limita la capacidad de absorción del mercado.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/palomeras-sureste",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/palomeras-sureste",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://gacetinmadrid.com/2025/11/27/vallecas-845-millones-presupuesto-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/almeida-presenta-vallecas-abierto-el-proyecto-ambicioso-y-realista-que-transformara-y-conectara-el-entorno-del-puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Paisaje Urbano",
+        "url": "https://madridpaisajeurbano.es/distrito-madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "portazgo",
+    "nombre": "Portazgo",
+    "distrito": "puente-de-vallecas",
+    "precio_m2_actual": 3316,
+    "precio_m2_hace_1_anio": 2806,
+    "precio_m2_hace_5_anios": 1841,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 7.96,
+    "variacion_anual_pct": 18.18,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio muy bien comunicado por la línea 1 del Metro. En el entorno del Plan Integral de Barrio 'Triángulo del Agua' reside una población joven: el 50,9 % tiene entre 30 y 64 años y el 31,8 % es menor de 30 años; la renta media del sector era de unos 23.345 € y la tasa de desempleo alcanzaba el 14,4 % en 2018. El barrio combina bloques de los años 60 con urbanizaciones más recientes y ofrece abundantes equipamientos y centros educativos.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Mejoras en instalaciones deportivas y vestuarios del Centro Deportivo Municipal y de otros equipamientos del distrito",
+      "Actuaciones en la plaza de la Imagen y la calle Hermanos Carpi para recuperar espacios públicos",
+      "Rehabilitación del edificio histórico de Peironcely, 10"
+    ],
+    "infraestructuras_previstas": [
+      "Instalación de dos nuevos ascensores en la estación de Metro de Portazgo (Línea 1) con un presupuesto de 4,168 millones de euros para hacerla 100 % accesible",
+      "Proyecto 'Vallecas Abierto' que peatonaliza el Puente de Vallecas y conecta con Retiro con nuevos pasos de peatones y jardines verticales",
+      "Nuevo edificio para la Agencia para el Empleo y mejoras de accesibilidad en Avenida de Santa Catalina según el presupuesto de 2026"
+    ],
+    "oportunidad": "El barrio registra un alza de precios del 18,18 % anual y una rentabilidad bruta cercana al 8 %. La instalación de ascensores en la estación de metro y las mejoras en espacios públicos y equipamientos deportivos incrementarán la calidad de vida y la demanda. Su ubicación junto a la M-30 y la avenida de la Albufera atrae a inquilinos que buscan buena conectividad.",
+    "riesgos": "El nivel socioeconómico es moderado: la renta media del ámbito Triángulo del Agua era de 23.345 € y la tasa de paro 14,4 %, por lo que los precios podrían resentirse ante un empeoramiento del empleo. La ejecución de las obras municipales es clave y el crecimiento sostenido depende de que el mercado del alquiler no se sature.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/portazgo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/portazgo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://gacetinmadrid.com/2025/11/27/vallecas-845-millones-presupuesto-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/almeida-presenta-vallecas-abierto-el-proyecto-ambicioso-y-realista-que-transformara-y-conectara-el-entorno-del-puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Paisaje Urbano",
+        "url": "https://madridpaisajeurbano.es/distrito-madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDGParticipacionCiudadana/Fondo_Reequilibrio_Territorial/Folleto_PuenteVallecas/PIBAs_Puente-Vallecas_Info-2019.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "numancia",
+    "nombre": "Numancia",
+    "distrito": "puente-de-vallecas",
+    "precio_m2_actual": 3498,
+    "precio_m2_hace_1_anio": 2986,
+    "precio_m2_hace_5_anios": 2290,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 7.89,
+    "variacion_anual_pct": 17.15,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio consolidado junto a la M-30 y el cerro del Tío Pío. Cuenta con un parque de viviendas heterogéneo: bloques de 4 a 7 alturas de las décadas de 1950 a 1980 y algunas promociones más recientes. Comparte el perfil socioeconómico del distrito de Puente de Vallecas (91.319 habitantes, edad media 43 años, renta per cápita 23.577 €, paro 14,65 %). La proximidad a la M-30 y a la Línea 1 del Metro atrae a inquilinos que buscan buena comunicación.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Mejoras en instalaciones deportivas y equipamientos municipales según el presupuesto 2026",
+      "Actuaciones en la plaza de la Imagen y en la calle Hermanos Carpi para recuperar espacios públicos",
+      "Rehabilitación del edificio histórico de Peironcely, 10"
+    ],
+    "infraestructuras_previstas": [
+      "Proyecto 'Vallecas Abierto': peatonalización del puente de Vallecas y nuevos pasos de peatones y jardines verticales",
+      "Nuevo edificio para la Agencia para el Empleo y mejoras en avenida de Santa Catalina según el presupuesto 2026",
+      "Reapertura del Centro de Mayores Alto del Arenal"
+    ],
+    "oportunidad": "El barrio experimenta un crecimiento interanual del 17,15 % y ofrece una rentabilidad bruta cercana al 7,9 %. La ubicación junto a la M-30 y la buena conectividad en transporte público asegura demanda constante. Las inversiones municipales en espacios públicos y equipamientos podrían incrementar la calidad del entorno.",
+    "riesgos": "La rentabilidad es inferior a la de otros barrios del distrito y el parque de vivienda envejecido requiere reformas. El poder adquisitivo del distrito es bajo (renta per cápita 23.577 € y paro 14,65 %), lo que puede limitar la demanda interna. Las obras previstas dependen de la ejecución del presupuesto municipal.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/numancia",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/numancia",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://gacetinmadrid.com/2025/11/27/vallecas-845-millones-presupuesto-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/almeida-presenta-vallecas-abierto-el-proyecto-ambicioso-y-realista-que-transformara-y-conectara-el-entorno-del-puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Paisaje Urbano",
+        "url": "https://madridpaisajeurbano.es/distrito-madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

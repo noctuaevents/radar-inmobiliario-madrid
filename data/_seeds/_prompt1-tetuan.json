@@ -1,0 +1,304 @@
+[
+  {
+    "slug": "bellas-vistas",
+    "nombre": "Bellas Vistas",
+    "distrito": "tetuan",
+    "precio_m2_actual": 5987,
+    "precio_m2_hace_1_anio": 4760,
+    "precio_m2_hace_5_anios": 3784,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 4.61,
+    "variacion_anual_pct": 25.77,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio popular con viviendas mayoritariamente anteriores a 1960 y apartamentos de pequeño tamaño. La población es diversa, predominan familias jóvenes e inmigrantes y muchos residentes son inquilinos. El parque de viviendas es antiguo y la modernización avanza lentamente.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación de la plaza de Leopoldo de Luis con 192 k € en 2025 (Plan Integral de Barrio)"
+    ],
+    "infraestructuras_previstas": [
+      "Mejoras de accesibilidad en calles estrechas y pasos de peatones con 270 k € y 125 k € (Presupuesto 2026)"
+    ],
+    "oportunidad": "Los precios siguen subiendo más del 25 % anual y el alquiler genera una rentabilidad bruta alrededor del 4,6 %. La cercanía al centro y las futuras mejoras urbanas atraen a inversores que buscan pisos pequeños para alquilar.",
+    "riesgos": "El parque de viviendas es muy antiguo y muchas fincas requieren rehabilitación. La fuerte subida reciente podría moderarse si la economía se enfría y la saturación de alquiler reduce el potencial de revalorización.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/bellas-vistas-madrid/barrios?radius=35",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2025)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Fotocasa Life",
+        "url": "https://www.fotocasa.es/fotocasa-life/sector/zonas-tensionadas-de-alquiler-en-la-nueva-ley-vivienda-cuales-son/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "cuatro-caminos",
+    "nombre": "Cuatro Caminos",
+    "distrito": "tetuan",
+    "precio_m2_actual": 7492,
+    "precio_m2_hace_1_anio": 7256,
+    "precio_m2_hace_5_anios": 4903,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 3.52,
+    "variacion_anual_pct": 3.25,
+    "tendencia": "estable",
+    "perfil_zona": "Zona mixta de oficinas y vivienda junto al distrito financiero de AZCA. Predominan edificios de los años setenta y ochenta y apartamentos de tamaño medio ocupados por profesionales jóvenes. La demanda se centra en viviendas de gama media-alta cercanas a la Castellana.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Recuperación de espacios en el complejo AZCA con 1 M € (presupuesto 2026)"
+    ],
+    "infraestructuras_previstas": [
+      "Renovación de instalaciones deportivas Triángulo de Oro y Antonio Díaz Miguel con 435 k € (presupuesto 2026)"
+    ],
+    "oportunidad": "El barrio mantiene precios elevados y su cercanía a centros de trabajo garantiza demanda estable. Las actuaciones para recuperar espacios en AZCA y renovar equipamientos deportivos deberían incrementar su atractivo sin un riesgo elevado de sobreoferta.",
+    "riesgos": "El crecimiento anual es bajo (3 %) y la rentabilidad por alquiler ronda el 3,5 %, inferior a otros barrios de Tetuán. La oferta de oficinas puede frenar la demanda residencial y los pisos grandes tienen un mercado más limitado.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/cuatro-caminos-azca-madrid/barrios?radius=35",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Fotocasa Life",
+        "url": "https://www.fotocasa.es/fotocasa-life/sector/zonas-tensionadas-de-alquiler-en-la-nueva-ley-vivienda-cuales-son/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "castillejos",
+    "nombre": "Castillejos",
+    "distrito": "tetuan",
+    "precio_m2_actual": 7130,
+    "precio_m2_hace_1_anio": 6334,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 3.7,
+    "variacion_anual_pct": 12.56,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio pegado al Paseo de la Castellana con viviendas de los años sesenta y setenta y bloques más recientes cerca de Cuzco. La población es de clase media-alta y abundan compradores que buscan proximidad a oficinas y buena comunicación. La oferta de vivienda es relativamente limitada.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Sin planes urbanos específicos anunciados para 2026"
+    ],
+    "infraestructuras_previstas": [
+      "Renovación de instalaciones deportivas Triángulo de Oro y Antonio Díaz Miguel con 435 k € (presupuesto 2026)"
+    ],
+    "oportunidad": "La combinación de escasez de oferta y crecimiento anual superior al 12 % impulsa la revalorización. Proximidad a la Castellana y a centros empresariales atrae a inversores con perfil de medio y largo plazo.",
+    "riesgos": "La rentabilidad por alquiler es moderada (3,7 %) y las viviendas suelen requerir reformas para modernizarlas. La falta de obras municipales concretas puede limitar la mejora del entorno urbano.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/castillejos-cuzco-madrid/barrios?radius=35",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Fotocasa Life",
+        "url": "https://www.fotocasa.es/fotocasa-life/sector/zonas-tensionadas-de-alquiler-en-la-nueva-ley-vivienda-cuales-son/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "almenara",
+    "nombre": "Almenara",
+    "distrito": "tetuan",
+    "precio_m2_actual": 5662,
+    "precio_m2_hace_1_anio": 4086,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 4.87,
+    "variacion_anual_pct": 38.58,
+    "tendencia": "alcista",
+    "perfil_zona": "La Ventilla‑Almenara es una zona tradicionalmente obrera con viviendas de los años sesenta y parque de viviendas público y privado. La población es diversa con familias y migrantes y la densidad es alta. En los últimos años se desarrolla un plan integral para mejorar parques y accesibilidad.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Mejora de la zona verde de Manuel Marchamalo 1 con rampas, juegos adaptados y arbolado (152 k €, Plan Integral La Ventilla 2026)",
+      "Obras de accesibilidad en el barrio con 165 k € (presupuesto 2025)"
+    ],
+    "infraestructuras_previstas": [
+      "Mejora de pistas de baloncesto en Parque de la Ventilla y frontón de Tudelillas con 250 k € (presupuesto 2026)"
+    ],
+    "oportunidad": "Los precios siguen subiendo con fuerza (casi 39 % interanual) y la rentabilidad bruta por alquiler se aproxima al 5 %. Las inversiones en accesibilidad y en áreas deportivas mejorarán la calidad de vida y pueden atraer a compradores que busquen viviendas más asequibles dentro de la M‑30.",
+    "riesgos": "El barrio todavía presenta problemas de envejecimiento del parque de viviendas y conflictos sociales que pueden disuadir a algunos inversores. La volatilidad de los precios tras fuertes subidas puede provocar correcciones si la demanda se enfría.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/almenara-ventilla-madrid/barrios?radius=35",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Plan Integral La Ventilla-Almenara 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Fotocasa Life",
+        "url": "https://www.fotocasa.es/fotocasa-life/sector/zonas-tensionadas-de-alquiler-en-la-nueva-ley-vivienda-cuales-osa/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "valdeacederas",
+    "nombre": "Valdeacederas",
+    "distrito": "tetuan",
+    "precio_m2_actual": 5908,
+    "precio_m2_hace_1_anio": 5086,
+    "precio_m2_hace_5_anios": 4410,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 4.47,
+    "variacion_anual_pct": 16.16,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial al noroeste del distrito con viviendas de media altura de los años cincuenta y sesenta y algunas promociones recientes. La población es de clase trabajadora y familias jóvenes y hay una elevada proporción de alquileres. La zona combina pequeños comercios con zonas verdes.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Urbanización del paseo de la Dirección con 5,255 M € y construcción de colegio, piscinas de verano y polideportivo (programa 2024‑2026)"
+    ],
+    "infraestructuras_previstas": [
+      "Reurbanización del paseo de la Dirección y su parque de Cornisa con 3,31 M € en 2025",
+      "Programas de accesibilidad y pasos peatonales financiados en 2026 (270 k € y 125 k €)"
+    ],
+    "oportunidad": "Los precios suben con fuerza (16 % anual) pero siguen siendo moderados frente a otros barrios del distrito. El proyecto de urbanización del paseo de la Dirección con nuevo colegio y equipamientos aumentará la calidad urbana y la demanda futura.",
+    "riesgos": "Las obras de larga duración pueden generar molestias y retrasos en la entrega de viviendas. La rentabilidad bruta (4,5 %) es correcta pero depende de que los proyectos de regeneración se ejecuten en plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/valdeacederas-madrid/barrios?radius=35",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Plan Paseo de la Dirección 2024)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2025-2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Fotocasa Life",
+        "url": "https://www.fotocasa.es/fotocasa-life/sector/zonas-tensionadas-de-alquiler-en-la-nueva-ley-vivienda-cuales-son/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "berruguete",
+    "nombre": "Berruguete",
+    "distrito": "tetuan",
+    "precio_m2_actual": 5861,
+    "precio_m2_hace_1_anio": 4747,
+    "precio_m2_hace_5_anios": 3861,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.3,
+    "variacion_anual_pct": 23.46,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona residencial tranquila con edificios de baja altura de las décadas de 1950 y 1960 y un tejido comercial tradicional. La población es mayoritariamente local con muchas familias que llevan años en el barrio. La oferta de vivienda es variada, con pisos antiguos y algunos proyectos de rehabilitación.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Mejoras de accesibilidad en calles estrechas y pasos de peatones con 270 k € y 125 k € (presupuesto 2026)"
+    ],
+    "infraestructuras_previstas": [
+      "Adecuación de pistas deportivas como frontón de Tudelillas y otras instalaciones de barrio (250 k €, presupuesto 2026)"
+    ],
+    "oportunidad": "La revalorización anual supera el 23 % y el barrio mantiene precios más bajos que otras zonas cercanas a la Castellana. La rentabilidad bruta por alquiler (4,3 %) es interesante para un perfil de inversión defensivo.",
+    "riesgos": "Las viviendas son antiguas y pueden requerir inversiones en rehabilitación. La falta de grandes proyectos urbanísticos limita el crecimiento a medio plazo y el mercado puede verse afectado por la competencia de otros barrios con más servicios.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/berruguete-madrid/barrios?radius=35",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid (presupuesto 2026)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/el-ayuntamiento/Estrategia-Desarrollo/Presupuesto/distritos/Tetuan",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Fotocasa Life",
+        "url": "https://www.fotocasa.es/fotocasa-life/sector/zonas-tensionadas-de-alquiler-en-la-nueva-ley-vivienda-cuales-son/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

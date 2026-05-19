@@ -1,0 +1,343 @@
+[
+  {
+    "slug": "pacifico",
+    "nombre": "Pacífico",
+    "distrito": "retiro",
+    "precio_m2_actual": 6770,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 3.9,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Pacífico es un barrio consolidado con edad media de 47,1 años y un 9,5 % de población extranjera. Su parque residencial se compone de pisos de tamaño medio en edificios de posguerra y la demanda procede de familias y profesionales que buscan proximidad a Atocha y buenas comunicaciones.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Construcción del intercambiador de transporte de Conde de Casal en el entorno de Pacífico/Adelfas (13 dársenas, inversión 28,5 M €, obras adjudicadas en enero 2026 y finalización prevista primer semestre 2027)"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid (fase I Cuatro Vientos‑Conde de Casal). El proyecto alcanzaba un 50 % de ejecución en enero 2026 y prevé terminarse en 2027"
+    ],
+    "oportunidad": "Precio de compra moderado dentro de Retiro y rentabilidad bruta en torno al 3,9 %. La cercanía a Atocha, la M‑30 y el futuro intercambiador de Conde de Casal mejorarán la accesibilidad, lo que puede impulsar la demanda y revalorizar el parque residencial.",
+    "riesgos": "Edificios antiguos que requieren reformas y costes de comunidad altos. Las obras del intercambiador y la ampliación de la línea 11 pueden generar molestias a corto plazo. Un incremento generalizado de precios podría reducir la rentabilidad de nuevas compras.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pacifico",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pacifico",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2026/01/28/comunidad-aprueba-adjudicacion-obras-intercambiador-conde-casal",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/comunicacion/nota-de-prensa/linea-11-avanza-50-puntos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón Municipal de Habitantes 2020 Distrito 03 Retiro",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padrón%20Municipal%20de%20Habitantes/2020/Dto03.pdf",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "adelfas",
+    "nombre": "Adelfas",
+    "distrito": "retiro",
+    "precio_m2_actual": 6373,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Adelfas presenta una edad media de 44,7 años y alrededor del 7,4 % de residentes extranjeros. El barrio cuenta con bloques de vivienda de los años 50‑70 y algunas promociones recientes; la demanda proviene de parejas jóvenes y familias que buscan precios más asequibles que en el centro y buena conexión con la M‑30.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Construcción del intercambiador de transporte de Conde de Casal (13 dársenas, inversión 28,5 M €, obras adjudicadas en enero 2026 y finalización prevista primer semestre 2027)"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid (fase I Cuatro Vientos‑Conde de Casal) con estación en Conde de Casal; las obras alcanzaban un 50 % de ejecución en enero 2026 y se prevé su finalización en 2027"
+    ],
+    "oportunidad": "Precio por metro cuadrado relativamente bajo respecto a otros barrios del distrito y rentabilidad bruta cercana al 4 %. La cercanía a la M‑30 y al futuro intercambiador de Conde de Casal incrementará la accesibilidad y puede atraer a más inquilinos y compradores.",
+    "riesgos": "Barrio en transformación con edificios antiguos que pueden requerir inversiones en rehabilitación. La proximidad a la M‑30 implica ruido y contaminación y las obras del intercambiador pueden generar molestias. Una subida de precios podría reducir la rentabilidad y dificultar la venta futura.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/adelfas",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/adelfas",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2026/01/28/comunidad-aprueba-adjudicacion-obras-intercambiador-conde-casal",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/comunicacion/nota-de-prensa/linea-11-avanza-50-puntos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón Municipal de Habitantes 2020 Distrito 03 Retiro",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padrón%20Municipal%20de%20Habitantes/2020/Dto03.pdf",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "estrella",
+    "nombre": "Estrella",
+    "distrito": "retiro",
+    "precio_m2_actual": 7771,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 3.1,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Estrella es un barrio residencial con edad media de 48,2 años y cerca de un 14,2 % de población extranjera. Predominan viviendas construidas en los años 60‑70 de tamaño medio y la demanda procede de familias y personas mayores que valoran su tranquilidad y cercanía al parque de Roma y al eje Doctor Esquerdo.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid (fase I Cuatro Vientos‑Conde de Casal) que mejorará la movilidad del distrito al crear un eje diagonal y aliviará la línea 6"
+    ],
+    "oportunidad": "Ubicado entre Pacífico y Moratalaz, Estrella se beneficia de buena conexión con la M‑30 y líneas de bus. El precio de compra (7.771 €/m²) es inferior al de los barrios más exclusivos de Retiro y la rentabilidad se mantiene en torno al 3,1 %. La falta de obra nueva limita la oferta, lo que puede sostener los precios.",
+    "riesgos": "Mercado poco dinámico y predominio de edificios de los años 60 con necesidad de reformas. La rentabilidad es moderada y el barrio carece de grandes proyectos de transformación, por lo que la revalorización puede ser más lenta. Proximidad a vías de tráfico (Doctor Esquerdo y M‑30) implica ruido y contaminación.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/estrella",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/estrella",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/comunicacion/nota-de-prensa/linea-11-avanza-50-puntos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón Municipal de Habitantes 2020 Distrito 03 Retiro",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padrón%20Municipal%20de%20Habitantes/2020/Dto03.pdf",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "ibiza",
+    "nombre": "Ibiza",
+    "distrito": "retiro",
+    "precio_m2_actual": 10192,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 2.7,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Ibiza, con edad media de 46,2 años y un 7,2 % de población extranjera, se caracteriza por edificios residenciales de tamaño mediano y pequeño construidos a mediados del siglo XX. Su proximidad al Parque del Retiro y a hospitales como el Gregorio Marañón atrae a profesionales sanitarios y familias de ingresos medios‑altos.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación de la calle de Alcalá entre la plaza de Cibeles y la plaza de la Independencia, que incluye un paseo central transitable de 3,8 metros, carril bici, ampliación de aceras y plantación de 57 árboles, con inversión de 6,1 M € y duración desde febrero 2026 hasta el primer trimestre de 2027"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid, que generará un nuevo eje norte‑sur y aliviará la línea 6"
+    ],
+    "oportunidad": "El barrio combina cercanía al Retiro y oferta sanitaria con la renovación del eje de Alcalá, lo que mejora la movilidad peatonal y ciclista. A pesar de su elevado precio por m², la demanda de vivienda sigue alta y la escasez de suelo disponible mantiene el valor de los inmuebles. Es una zona prime para inversores conservadores.",
+    "riesgos": "Los precios son muy altos y la rentabilidad bruta se sitúa en torno al 2,7 %, por debajo de la media del distrito. La mayoría de edificios son antiguos y requieren rehabilitación. La presión turística y el tráfico pueden afectar a la calidad de vida, y cualquier corrección del mercado afectaría de forma significativa a los valores.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/ibiza-de-madrid",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/ibiza-de-madrid",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid (Ayuntamiento de Madrid)",
+        "url": "https://diario.madrid.es/blog/2026/02/02/mirala-y-cruzala-la-puerta-de-alcala-sera-transitable/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/comunicacion/nota-de-prensa/linea-11-avanza-50-puntos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón Municipal de Habitantes 2020 Distrito 03 Retiro",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padrón%20Municipal%20de%20Habitantes/2020/Dto03.pdf",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "los-jeronimos",
+    "nombre": "Los Jerónimos",
+    "distrito": "retiro",
+    "precio_m2_actual": 9722,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 3,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Los Jerónimos es el barrio más exclusivo del distrito; su edad media ronda los 47,4 años y la población extranjera es del 12 %. El parque residencial está formado por edificios históricos y viviendas de lujo cercanas al parque del Retiro y a museos del Prado y Reina Sofía; los compradores son patrimonios altos y extranjeros que buscan localización prime.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación de la calle de Alcalá y Puerta de Alcalá (paseo central transitable de 3,8 m, carril bici, ampliación de aceras y arbolado; obras desde febrero 2026 hasta primer trimestre 2027)"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid, que creará un nuevo eje de movilidad diagonal y mejorará la accesibilidad al barrio"
+    ],
+    "oportunidad": "Zona prime con demanda internacional y poca oferta; la remodelación de la Puerta de Alcalá y la mejora del Paisaje de la Luz incrementan el atractivo turístico y cultural. A pesar de su elevado precio, la estabilidad del valor y su condición de activo de lujo hacen que sea un refugio para inversores de largo plazo.",
+    "riesgos": "La rentabilidad (3 %) es baja y los precios son elevados, lo que limita la liquidez. La oferta es muy escasa y depende de edificios protegidos con altos costes de mantenimiento. Las obras en el eje de Alcalá pueden afectar a la movilidad y al ruido durante varios meses.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/jeronimos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/jeronimos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid (Ayuntamiento de Madrid)",
+        "url": "https://diario.madrid.es/blog/2026/02/02/mirala-y-cruzala-la-puerta-de-alcala-sera-transitable/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/comunicacion/nota-de-prensa/linea-11-avanza-50-puntos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón Municipal de Habitantes 2020 Distrito 03 Retiro",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padrón%20Municipal%20de%20Habitants/2020/Dto03.pdf",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "slug": "nino-jesus",
+    "nombre": "Niño Jesús",
+    "distrito": "retiro",
+    "precio_m2_actual": 8543,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.2,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Niño Jesús es un barrio residencial con edad media de 45,9 años y una de las proporciones más altas de residentes extranjeros del distrito (15,6 %). Con viviendas de tamaño medio y algunas cooperativas, es apreciado por familias con niños por su cercanía al parque del Retiro y al hospital infantil.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Obras de reforma para crear una unidad para el avance de la investigación clínica en el Hospital Infantil Universitario Niño Jesús (expediente 003/2026; reforma de espacios para una unidad de investigación en niños y adolescentes)"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro de Madrid, que mejorará la conectividad con Atocha y el resto de la ciudad",
+      "Remodelación del eje de la Puerta de Alcalá y la calle de Alcalá, con paseo central y carril bici que facilitará la conexión peatonal con el Retiro"
+    ],
+    "oportunidad": "El barrio ofrece proximidad a equipamientos sanitarios y al parque, con precios más moderados que Jerónimos e Ibiza. La creación de la nueva unidad de investigación en el hospital y las mejoras de movilidad previstas aumentarán la actividad y pueden revalorizar las viviendas. Rentabilidad bruta alrededor del 3,2 %.",
+    "riesgos": "La dependencia del sector sanitario puede generar ruido y tráfico alrededor del hospital. Algunos edificios necesitan reformas y la rentabilidad es moderada. Las nuevas infraestructuras pueden atraer más demanda y elevar los precios, reduciendo la accesibilidad para nuevos compradores.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-18",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/nino-jesus",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/nino-jesus",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Portal de Contratación de la Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/contratos-publicos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/comunicacion/nota-de-prensa/linea-11-avanza-50-puntos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Diario de Madrid (Ayuntamiento de Madrid)",
+        "url": "https://diario.madrid.es/blog/2026/02/02/mirala-y-cruzala-la-puerta-de-alcala-sera-transitable/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid – Padrón Municipal de Habitantes 2020 Distrito 03 Retiro",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Publicaciones/Padrón%20Municipal%20de%20Habitants/2020/Dto03.pdf",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  }
+]

@@ -41,11 +41,10 @@ export function ComparadorTabla({ distritos }: Props) {
               <td
                 key={d.slug}
                 className={`py-3 px-5 font-semibold tabular-nums ${
-                  d.variacionAnual >= 0 ? 'text-emerald-600' : 'text-rose-500'
+                  (d.variacionAnual ?? 0) >= 0 ? 'text-emerald-600' : 'text-rose-500'
                 }`}
               >
-                {d.variacionAnual >= 0 ? '+' : ''}
-                {d.variacionAnual.toFixed(1)}%
+                {d.variacionAnual != null ? `${d.variacionAnual >= 0 ? '+' : ''}${d.variacionAnual.toFixed(1)}%` : '—'}
               </td>
             ))}
           </tr>

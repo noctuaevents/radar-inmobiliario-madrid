@@ -1,23 +1,859 @@
 [
-  { "slug": "salamanca", "nombre": "Salamanca", "precioMedio": 8200, "variacionAnual": -0.8, "ranking": 1, "barrios": ["goya", "recoletos", "lista", "guindalera"] },
-  { "slug": "chamartin", "nombre": "Chamartín", "precioMedio": 6400, "variacionAnual": 1.5, "ranking": 2, "barrios": ["el-viso", "prosperidad", "ciudad-jardin"] },
-  { "slug": "chamberi", "nombre": "Chamberí", "precioMedio": 6100, "variacionAnual": 2.9, "ranking": 3, "barrios": ["almagro", "rios-rosas", "vallehermoso", "gaztambide"] },
-  { "slug": "retiro", "nombre": "Retiro", "precioMedio": 5800, "variacionAnual": 2.1, "ranking": 4, "barrios": ["ibiza", "jeronimos", "estrella", "adelfas"] },
-  { "slug": "centro", "nombre": "Centro", "precioMedio": 5200, "variacionAnual": 3.2, "ranking": 5, "barrios": ["sol", "malasana", "chueca", "la-latina", "lavapies"] },
-  { "slug": "moncloa-aravaca", "nombre": "Moncloa-Aravaca", "precioMedio": 5100, "variacionAnual": 2.4, "ranking": 6, "barrios": ["arguelles", "ciudad-universitaria"] },
-  { "slug": "tetuan", "nombre": "Tetuán", "precioMedio": 4600, "variacionAnual": 5.3, "ranking": 7, "barrios": ["bellas-vistas", "cuatro-caminos", "castillejos"] },
-  { "slug": "arganzuela", "nombre": "Arganzuela", "precioMedio": 4100, "variacionAnual": 4.8, "ranking": 8, "barrios": ["legazpi", "delicias", "acacias"] },
-  { "slug": "fuencarral-el-pardo", "nombre": "Fuencarral-El Pardo", "precioMedio": 3800, "variacionAnual": 3.7, "ranking": 9, "barrios": ["mirasierra", "las-tablas"] },
-  { "slug": "barajas", "nombre": "Barajas", "precioMedio": 3700, "variacionAnual": 2.7, "ranking": 10, "barrios": ["barajas-pueblo", "timon"] },
-  { "slug": "hortaleza", "nombre": "Hortaleza", "precioMedio": 3600, "variacionAnual": 3.8, "ranking": 11, "barrios": ["hortaleza-pueblo", "pinar-del-rey"] },
-  { "slug": "ciudad-lineal", "nombre": "Ciudad Lineal", "precioMedio": 3400, "variacionAnual": 4.2, "ranking": 12, "barrios": ["pueblo-nuevo", "colina"] },
-  { "slug": "san-blas-canillejas", "nombre": "San Blas-Canillejas", "precioMedio": 2950, "variacionAnual": 3.6, "ranking": 13, "barrios": ["canillejas", "rosas"] },
-  { "slug": "latina", "nombre": "Latina", "precioMedio": 2900, "variacionAnual": 4.1, "ranking": 14, "barrios": ["aguilas", "campamento"] },
-  { "slug": "usera", "nombre": "Usera", "precioMedio": 2800, "variacionAnual": 6.2, "ranking": 15, "barrios": ["pradolongo", "moscardo"] },
-  { "slug": "carabanchel", "nombre": "Carabanchel", "precioMedio": 2700, "variacionAnual": 5.8, "ranking": 16, "barrios": ["buenavista", "comillas"] },
-  { "slug": "moratalaz", "nombre": "Moratalaz", "precioMedio": 2600, "variacionAnual": 3.9, "ranking": 17, "barrios": ["marroquina", "media-legua"] },
-  { "slug": "puente-de-vallecas", "nombre": "Puente de Vallecas", "precioMedio": 2400, "variacionAnual": 4.5, "ranking": 18, "barrios": ["entrevias", "san-diego"] },
-  { "slug": "villa-de-vallecas", "nombre": "Villa de Vallecas", "precioMedio": 2300, "variacionAnual": 3.4, "ranking": 19, "barrios": ["casco-historico-vallecas", "santa-eugenia"] },
-  { "slug": "villaverde", "nombre": "Villaverde", "precioMedio": 2200, "variacionAnual": 3.1, "ranking": 20, "barrios": ["san-andres", "butarque"] },
-  { "slug": "vicalvaro", "nombre": "Vicálvaro", "precioMedio": 2100, "variacionAnual": 2.8, "ranking": 21, "barrios": ["vicalvaro-pueblo", "valdebernardo"] }
+  {
+    "codigo": "01",
+    "slug": "centro",
+    "nombre": "Centro",
+    "precioMedio": 8052,
+    "alquilerM2": 24.3,
+    "rentabilidadBrutaPct": 3.62,
+    "variacionAnual": 14.25,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 5,
+    "barrios": [
+      "palacio",
+      "embajadores",
+      "cortes",
+      "justicia",
+      "universidad",
+      "sol"
+    ],
+    "perfil": "Centro mantiene una renta media por persona superior a la media de la ciudad y elevada presencia de hogares unipersonales y población joven-adulta e internacional, según el Atlas de Distribución de Renta del INE y el Panel de Indicadores 2023 del Ayuntamiento. El parque residencial es mayoritariamente plurifamiliar, con alta proporción de edificios anteriores a 1950 y rehabilitados tras 1990 en tejido urbano consolidado, de acuerdo con el Censo de Viviendas y la estadística municipal de mercado del alquiler. La fuerte subida acumulada de los alquileres desde 2015 sitúa al distrito entre los más tensionados económicamente, aunque la capacidad de ahorro media es mayor que en distritos del sur. El comprador tipo 2026 es de renta medio-alta, mezcla de profesionales cualificados, inversor patrimonialista orientado a alquiler y demanda internacional con elevada tolerancia a precios, más reposición que primera vivienda. Entre 2025 y 2026 los precios de venta y alquiler siguen creciendo, pero a ritmos moderados frente al pico 2021-2023, por lo que Centro se sitúa en fase de ciclo maduro, con menor recorrido de expansión relativa. Catalizadores 2026-2028 se centran en rehabilitación energética y accesibilidad del parque existente, y en la mejora de conectividad derivada de la ampliación de la red de Metro y Cercanías en el entorno de Atocha, sin grandes bolsas adicionales de suelo. Pese a indicadores de esfuerzo por vivienda elevados, la Comunidad de Madrid ha reiterado que no declarará zonas de mercado residencial tensionado en ningún municipio.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "INE, Atlas de Distribución de Renta de los Hogares 2015-2023; Ayuntamiento de Madrid, Panel de indicadores de distritos y barrios 2023 y Mercado de la Vivienda en Alquiler por distrito; informes de precios de Idealista y Fotocasa para Madrid capital y sus distritos",
+        "url": "https://datos.madrid.es/dataset/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista, declaración del consejero de Vivienda de la Comunidad de Madrid sobre no declarar zonas tensionadas en la región",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "02",
+    "slug": "arganzuela",
+    "nombre": "Arganzuela",
+    "precioMedio": 6358,
+    "alquilerM2": 23,
+    "rentabilidadBrutaPct": 4.34,
+    "variacionAnual": null,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 7,
+    "barrios": [
+      "imperial",
+      "acacias",
+      "chopera",
+      "legazpi",
+      "delicias",
+      "palos-de-la-frontera",
+      "atocha"
+    ],
+    "perfil": "Arganzuela presenta renta media por persona algo por encima de la media municipal y estructura sociodemográfica mixta, con peso de parejas jóvenes y hogares de tamaño reducido, según el Atlas de Renta del INE y el Panel de Indicadores 2023. El parque de viviendas es fundamentalmente plurifamiliar de densidad media-alta, con bloques de los años 60-80 junto a rehabilitaciones recientes en zonas como Legazpi y los desarrollos ligados al frente del Manzanares. La estadística de alquiler municipal muestra rentas por metro cuadrado superiores a la media de la ciudad, pero por debajo de los distritos prime, lo que atrae a comprador de reposición de clase media-alta y a inversor orientado a alquiler residencial estable. La ampliación de la línea 11 de Metro, con nuevas estaciones en Comillas y Madrid Río y enlaces en Palos de la Frontera y Atocha, supera ya el 50% de ejecución en 2026 y refuerza el atractivo del eje sur del distrito. Arganzuela se beneficia también del efecto arrastre de la renovación de Madrid Río y del incremento de la centralidad terciaria en el entorno de Atocha, sin generar todavía una saturación comparable a Salamanca o Chamberí. El distrito se encuentra en fase de ciclo maduro, con margen de crecimiento de precios por debajo de la periferia sur-este pero todavía sin señales claras de corrección. Jurídicamente no está declarado como zona de mercado residencial tensionado, en línea con la posición de la Comunidad para toda la región.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Ayuntamiento de Madrid, Panel de indicadores de distritos y barrios 2023 y Mercado de la Vivienda en Alquiler por distritos 2022; INE, Atlas de Distribución de Renta de los Hogares; informes Idealista/Fotocasa por distritos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Edificacion%20y%20Vivienda/Mercado%20de%20la%20Vivienda/Arrendamientos/Arrendamiento_2024.xls",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y cobertura de medios sobre la negativa de la Comunidad de Madrid a aplicar la figura de zonas tensionadas de la Ley 12/2023",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "03",
+    "slug": "retiro",
+    "nombre": "Retiro",
+    "precioMedio": 8229,
+    "alquilerM2": 22.2,
+    "rentabilidadBrutaPct": 3.24,
+    "variacionAnual": null,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 4,
+    "barrios": [
+      "pacifico",
+      "adelfas",
+      "estrella",
+      "ibiza",
+      "los-jeronimos",
+      "nino-jesus"
+    ],
+    "perfil": "Retiro registra niveles de renta media por persona claramente superiores a la media de Madrid y patrones sociodemográficos próximos a los distritos del eje norte, con alta proporción de titulados superiores y hogares con capacidad de ahorro relevante. El parque residencial se compone de edificios plurifamiliares de los años 50-70 en barrios como Pacífico y Adelfas, y de fincas anteriores a 1940 en Jerónimos, junto a promociones recientes en ámbitos puntuales, según Censo 2021 y estadísticas municipales. Los precios de venta se sitúan entre los más elevados de la ciudad, con incrementos acumulados superiores al 70% en la última década, lo que restringe la demanda a comprador de reposición de renta alta y a inversor patrimonialista con horizonte de largo plazo. El alquiler mantiene rentas por encima de la media municipal, pero con subidas más contenidas que en los distritos periféricos, según Idealista. Entre 2026 y 2028, la principal palanca de valor es la consolidación de la ampliación de la línea 11 de Metro con estación de intercambio en Conde de Casal, reforzando la conectividad diagonal norte-sur. El distrito se encuentra en fase de ciclo maduro, con fuerte nivel de precio y recorrido adicional ligado más a mejora cualitativa del parque y escasez de oferta que a expansión agresiva de valores unitarios. Retiro no ha sido declarado zona de mercado residencial tensionado por la Comunidad de Madrid.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "INE, Atlas de Distribución de Renta de los Hogares; Ayuntamiento de Madrid, Panel de indicadores de distritos 2023; informes de precios Idealista y Fotocasa con detalle distrital",
+        "url": "https://datos.madrid.es/dataset/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Cobertura de Idealista y Europa Press sobre la no aplicación de zonas tensionadas por la Comunidad de Madrid",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "04",
+    "slug": "salamanca",
+    "nombre": "Salamanca",
+    "precioMedio": 10404,
+    "alquilerM2": 24.3,
+    "rentabilidadBrutaPct": 2.8,
+    "variacionAnual": 12.73,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 1,
+    "barrios": [
+      "recoletos",
+      "goya",
+      "fuente-del-berro",
+      "guindalera",
+      "lista",
+      "castellana"
+    ],
+    "perfil": "Salamanca concentra algunas de las rentas medias por hogar más altas de Madrid y de España, con fuerte presencia de hogares de alto patrimonio y elevada capacidad de ahorro respecto a distritos del sur, según el Atlas del INE y estudios de desigualdad municipal. El parque residencial está formado por edificios plurifamiliares de alta calidad edificados principalmente entre 1900 y 1970, con numerosas rehabilitaciones integrales y cambios de uso a terciario y lujo residencial, de acuerdo con el Censo de Viviendas. Los precios de venta superan los 10.000 €/m² en los barrios más demandados, situando al distrito como el más caro de la ciudad, mientras que el alquiler alcanza rentas muy superiores a la media, según Fotocasa e Idealista. El comprador tipo 2026 es inversor patrimonial nacional e internacional y hogar de renta muy alta en reposición, con menor peso de primera vivienda, lo que reduce la sensibilidad a tipos de interés y refuerza el componente de valor refugio. La combinación de escasez de suelo, elevada centralidad comercial y consolidación de la demanda de lujo mantiene el distrito en fase de ciclo saturado, con incrementos de precio todavía positivos pero limitados y riesgos de corrección en submercados muy sobrevalorados. Los catalizadores 2026-2028 se centran en rehabilitación energética, mejora de movilidad y regulación del comercio de alta gama, sin desarrollos urbanísticos de nueva creación relevantes. Legalmente, Salamanca no está reconocida como zona de mercado residencial tensionado, al no haberse aplicado esta figura en la Comunidad.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "INE, Atlas de Distribución de Renta de los Hogares; informes de desigualdad de Más Madrid; informes de precios Idealista y Fotocasa por distrito",
+        "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Declaraciones de la Comunidad de Madrid y análisis de Idealista sobre la no declaración de zonas tensionadas en la región",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "05",
+    "slug": "chamartin",
+    "nombre": "Chamartín",
+    "precioMedio": 8368,
+    "alquilerM2": 23,
+    "rentabilidadBrutaPct": 3.3,
+    "variacionAnual": 14.9,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 3,
+    "barrios": [
+      "el-viso",
+      "prosperidad",
+      "ciudad-jardin",
+      "hispanoamerica",
+      "nueva-espana",
+      "castilla"
+    ],
+    "perfil": "Chamartín presenta rentas medias por hogar muy por encima de la media municipal y un perfil sociodemográfico de alta cualificación y elevada capacidad de ahorro, duplicando la renta de distritos del sur como Usera o Villaverde según estudios recientes. El parque residencial combina edificios plurifamiliares de los años 50-70 en Prosperidad y Ciudad Jardín, tipología de bloque abierto en Nueva España y Castellana, y vivienda de alto nivel en El Viso, con un parque de oficinas consolidado en el eje de Paseo de la Castellana. Los precios de venta y alquiler se sitúan entre los más altos de Madrid, con incrementos relevantes en la última década pero algo más moderados que en distritos de catch-up del sur. El comprador tipo 2026 es hogar de renta alta que compra reposición cerca de centros de empleo cualificado, junto a inversor institucional y patrimonialista interesado en producto prime bien comunicado. Madrid Nuevo Norte, cuyo núcleo de negocios y residencial se articula en torno a la estación de Chamartín y ámbitos contiguos en Chamartín y Fuencarral-El Pardo, es el principal catalizador 2026-2028, con urbanización y primeras edificaciones ya en preparación. Esta operación reforzará la centralidad terciaria y la demanda residencial de renta alta, manteniendo el distrito en fase de ciclo saturado, con tensiones de precios pero también cierta segmentación entre producto prime y stock más maduro. Chamartín no ha sido declarado zona de mercado residencial tensionado por la Comunidad.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Ayuntamiento de Madrid, Panel de indicadores 2023; INE Atlas de Renta; documentación municipal sobre Madrid Nuevo Norte e informes de mercado Idealista/Fotocasa",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCObservEconomico/Monograficos/Ficheros/002%20Nuevo%20Norte/MadridNuevoNorte.pdf",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y declaraciones oficiales del Gobierno regional sobre la no aplicación de zonas tensionadas",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "06",
+    "slug": "tetuan",
+    "nombre": "Tetuán",
+    "precioMedio": 6340,
+    "alquilerM2": 22.2,
+    "rentabilidadBrutaPct": 4.2,
+    "variacionAnual": 19.96,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 8,
+    "barrios": [
+      "bellas-vistas",
+      "cuatro-caminos",
+      "castillejos",
+      "almenara",
+      "valdeacederas",
+      "berruguete"
+    ],
+    "perfil": "Tetuán muestra una fuerte heterogeneidad interna, con renta media inferior a la de Chamartín o Salamanca pero por encima de distritos del sur, según el Atlas de Renta y estudios de desigualdad municipal. El parque de viviendas combina tejido denso pre-1960 en Cuatro Caminos y Bellas Vistas, con edificaciones de los años 60-80 y operaciones puntuales de renovación y vivienda protegida, reflejadas en el Censo 2021 y el Panel de Indicadores. La proximidad a Castellana y al futuro ámbito de Madrid Nuevo Norte, aunque el grueso del desarrollo se sitúa en Chamartín y Fuencarral-El Pardo, ha impulsado un fuerte incremento de precios y alquileres, con rentas que superan ya de forma clara la media municipal. El comprador tipo 2026 es mixto: inversor buscando rentabilidad en alquiler en zonas aún relativamente accesibles frente a los prime, y hogares de clase media que aceptan tipologías más antiguas a cambio de centralidad. La consolidación del Plan Regenera en tejidos vulnerables y la cercanía al eje Castellana/Madrid Nuevo Norte actúan como catalizadores 2026-2028, especialmente en términos de rehabilitación y reposicionamiento de barrios consolidados. Tras subidas de precio muy intensas 2021-2025, el distrito se sitúa en fase de ciclo maduro, con riesgo de desplazamiento de demanda hacia periferia si tipos de interés y esfuerzo financiero se mantienen altos. No existe declaración de zona de mercado residencial tensionado en Tetuán.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "INE Atlas de Renta; Ayuntamiento de Madrid, Panel de indicadores 2023; documentación municipal sobre Madrid Nuevo Norte y Plan Regenera Madrid; informes Idealista/Fotocasa",
+        "url": "https://datos.madrid.es/dataset/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y medios nacionales sobre la decisión de la Comunidad de Madrid de no declarar zonas tensionadas",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "07",
+    "slug": "chamberi",
+    "nombre": "Chamberí",
+    "precioMedio": 9129,
+    "alquilerM2": 24,
+    "rentabilidadBrutaPct": 3.15,
+    "variacionAnual": 12.98,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 2,
+    "barrios": [
+      "gaztambide",
+      "arapiles",
+      "trafalgar",
+      "almagro",
+      "rios-rosas",
+      "vallehermoso"
+    ],
+    "perfil": "Chamberí es uno de los distritos con mayor renta media por hogar y por persona, con estructura sociodemográfica de profesionales cualificados y elevada proporción de alquiler privado de nivel alto, de acuerdo con Atlas del INE y el Panel de Indicadores. El parque residencial está formado por edificios plurifamiliares de alta densidad, construidos básicamente entre 1900 y 1970, con fuerte presencia de rehabilitación de fachada y actualización interior, sin grandes reservas de suelo vacante. Los precios de venta y alquiler figuran entre los más altos de Madrid y han registrado incrementos significativos en la última década, aunque algo inferiores a Salamanca, con escasa elasticidad de oferta. El comprador tipo 2026 es reposición de renta medio-alta y alta, muchas veces con demanda de proximidad a núcleos de empleo del propio distrito y del eje Castellana, junto a inversor que busca seguridad de ocupación más que máximos rendimientos. En términos de catalizadores 2026-2028, Chamberí se beneficia indirectamente de la ampliación y mejora de intercambiadores y de la consolidación de Castellana como eje terciario, pero no dispone de grandes proyectos urbanísticos en suelo nuevo. Tras años de encarecimiento intenso, el distrito se sitúa en fase de ciclo saturado, con riesgo de cierto estancamiento real de precios en términos constantes y mayor selectividad de la demanda. No hay declaración de zona de mercado residencial tensionado para Chamberí ni para el resto de distritos madrileños.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Atlas de Distribución de Renta del INE, Panel de indicadores 2023 del Ayuntamiento de Madrid e informes de precios Idealista/Fotocasa por distritos",
+        "url": "https://datos.madrid.es/dataset/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Informaciones de Idealista y Europa Press sobre la no declaración de zonas tensionadas en la Comunidad de Madrid",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "08",
+    "slug": "fuencarral-el-pardo",
+    "nombre": "Fuencarral-El Pardo",
+    "precioMedio": 5452,
+    "alquilerM2": 20,
+    "rentabilidadBrutaPct": 4.4,
+    "variacionAnual": -0.87,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 10,
+    "barrios": [
+      "el-pardo",
+      "fuentelarreina",
+      "penagrande",
+      "pilar",
+      "la-paz",
+      "valverde",
+      "mirasierra",
+      "el-goloso"
+    ],
+    "perfil": "Fuencarral-El Pardo presenta una renta media superior a la de la ciudad, pero con fuerte contraste entre áreas consolidadas de clase media-alta y barrios con niveles de renta más modestos, según el Atlas de Renta y el Panel de Indicadores 2023. El parque de viviendas combina ciudad jardín de baja densidad (Mirasierra, El Pardo) con bloques de los años 60-80 y nuevos desarrollos en el entorno de Las Tablas y Montecarmelo, reflejando una mezcla de tipologías unifamiliares y plurifamiliares recientes. La posición del distrito como frontera norte del casco urbano y su conexión con la M-30 y la M-40 lo hacen atractivo para hogares de renta media-alta que priorizan superficie y calidad de vivienda sobre centralidad estricta. Madrid Nuevo Norte, cuyo ámbito incluye parte de Fuencarral-El Pardo y zonas colindantes a la estación de Chamartín, constituye el principal catalizador 2026-2028, con impacto previsto en creación de empleo, aumento de demanda residencial y mejora de infraestructuras. El Plan Regenera Madrid también contempla actuaciones en tejidos residenciales anteriores a 1985 del distrito, centradas en mejora de espacios interbloque y rehabilitación del entorno construido. Tras incrementos de precio significativos, pero no tan extremos como en algunos distritos del sur, Fuencarral-El Pardo se sitúa en fase de ciclo maduro, con potencial adicional vinculado a MNN y a la consolidación de los PAUs. El distrito no ha sido declarado zona de mercado residencial tensionado.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Ayuntamiento de Madrid, Panel de indicadores 2023 y documentación sobre Madrid Nuevo Norte y Plan Regenera; INE Atlas de Renta; informes Idealista/Fotocasa",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCObservEconomico/Monograficos/Ficheros/002%20Nuevo%20Norte/MadridNuevoNorte.pdf",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y prensa económica sobre la postura de la Comunidad de Madrid ante la Ley de Vivienda 12/2023",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "09",
+    "slug": "moncloa-aravaca",
+    "nombre": "Moncloa-Aravaca",
+    "precioMedio": 6656,
+    "alquilerM2": 22,
+    "rentabilidadBrutaPct": 3.97,
+    "variacionAnual": 23.35,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 6,
+    "barrios": [
+      "casa-de-campo",
+      "arguelles",
+      "ciudad-universitaria",
+      "valdezarza",
+      "valdemarin",
+      "el-plantio",
+      "aravaca"
+    ],
+    "perfil": "Moncloa-Aravaca se sitúa entre los distritos con renta media más elevada, con presencia significativa de población de alta cualificación y hogares con fuerte capacidad de ahorro, según Atlas del INE y estudios de desigualdad que lo equiparan a Chamartín. El parque residencial combina bloques de los años 60-80 en Moncloa y Ciudad Universitaria, vivienda unifamiliar y pareada en Aravaca y Valdemarín, y tipologías plurifamiliares recientes en operaciones de borde. La posición entre el eje Castellana y la A-6 confiere al distrito un carácter mixto residencial-terciario-educativo, con peso de la población universitaria y de trabajadores del sector público y privado de renta media-alta. Los precios medios de venta se sitúan entre los más altos de Madrid, aunque con diferencias relevantes entre áreas consolidadas interiores y urbanizaciones de Aravaca, mientras el alquiler muestra niveles elevados pero algo inferiores a Salamanca o Chamberí. El comprador tipo 2026 es reposición de renta alta que valora entorno consolidado y acceso a equipamientos, junto a inversor selectivo con foco en activos bien ubicados y liquidez estable. Como catalizadores 2026-2028 destacan la mejora de intercambiadores de transporte y la extensión de actuaciones de rehabilitación energética, sin grandes desarrollos residenciales de nueva planta previstos a corto plazo. El distrito se encuentra en fase de ciclo saturado, con precios altos y dinámica más estable que los distritos de catch-up del sur. No existe declaración de zona de mercado residencial tensionado para Moncloa-Aravaca.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "INE Atlas de Renta; informes de desigualdad de Más Madrid; Panel de indicadores del Ayuntamiento de Madrid; informes Idealista/Fotocasa",
+        "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088&menu=ultiDatos&idp=1254735976608",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y medios nacionales sobre la no declaración de zonas tensionadas por la Comunidad de Madrid",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "10",
+    "slug": "latina",
+    "nombre": "Latina",
+    "precioMedio": 3891,
+    "alquilerM2": 17.8,
+    "rentabilidadBrutaPct": 5.49,
+    "variacionAnual": 25.14,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 17,
+    "barrios": [
+      "los-carmenes",
+      "puerta-del-angel",
+      "lucero",
+      "aluche",
+      "campamento",
+      "cuatro-vientos",
+      "aguilas"
+    ],
+    "perfil": "Latina presenta renta media por persona y hogar inferior a la de la almendra norte, con población de clase media y media-baja y porcentajes relevantes de hogares con dificultades para llegar a fin de mes, según Atlas del INE y estudios de desigualdad municipal. El parque residencial está formado principalmente por bloques de los años 60-80 y tejidos de vivienda protegida en altura, con escasa presencia de unifamiliar, de acuerdo con el Censo 2021 y el Panel de Indicadores. Los precios de venta siguen siendo inferiores a la media de la ciudad, pero han experimentado uno de los mayores incrementos de Madrid en 2025, superando el 30% interanual según informes de segunda mano, lo que refleja un fuerte proceso de revalorización. El alquiler, aunque por debajo de los niveles del centro, absorbe una proporción elevada de la renta disponible, situando a parte del distrito en situación de tensión económica residencial. Como catalizadores 2026-2028 destacan la Operación Campamento, ubicada en el distrito, con 10.700 viviendas previstas (60% protegidas) cuya urbanización debe arrancar entre 2025 y 2026, y el soterramiento de la A-5 en el Paseo Verde del Suroeste, con obras ya en marcha. Además, Latina es uno de los ámbitos de actuación del Plan Regenera Madrid para mejora de espacios interbloque y regeneración urbana en tejido anterior a 1985. El distrito se encuentra en fase alcista temprana, con convergencia de precios hacia la media y fuerte atractivo para inversores y primera vivienda de clases medias. No existe declaración de zona tensionada, pese a los indicadores de esfuerzo elevando.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "INE Atlas de Renta y Censos; Ayuntamiento de Madrid, Panel de indicadores y documentación sobre Operación Campamento y Paseo Verde del Suroeste; informes Fotocasa e Idealista",
+        "url": "https://www.eldiario.es/madrid/somos/mapa-madrid-tensionado-vivienda-alquileres-disparados-16-21-distritos_1_11212118.html",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y prensa nacional sobre la negativa de la Comunidad a declarar zonas tensionadas en la región",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "11",
+    "slug": "carabanchel",
+    "nombre": "Carabanchel",
+    "precioMedio": 3897,
+    "alquilerM2": 21.3,
+    "rentabilidadBrutaPct": 6.56,
+    "variacionAnual": 28.56,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 16,
+    "barrios": [
+      "comillas",
+      "opanel",
+      "san-isidro",
+      "vista-alegre",
+      "puerta-bonita",
+      "buenavista",
+      "abrantes"
+    ],
+    "perfil": "Carabanchel se sitúa en el grupo de distritos con renta media por hogar inferior a la media municipal y presencia destacada de hogares trabajadores con menor capacidad de ahorro, según Atlas del INE y estudios de desigualdad. El parque de viviendas está dominado por bloques de los años 60-80, con abundancia de vivienda protegida y promociones de densidad media, complementadas por actuaciones de renovación en ámbitos concretos y algo de unifamiliar en periferia. Los precios de venta continúan por debajo de la media de Madrid, pero el distrito ha registrado subidas cercanas al 30% en 2025 en el mercado de segunda mano, reflejando un proceso de revalorización y búsqueda de alternativas más asequibles por parte de la demanda expulsada del centro. El alquiler, aunque más bajo que en la almendra central, concentra un esfuerzo de pago elevado sobre la renta disponible, lo que sitúa a parte de la población en situación de tensión residencial. El comprador tipo 2026 combina primera vivienda de clase media y media-baja, que prioriza precio y superficie, con inversor minorista en busca de rentabilidades brutas superiores a las de los distritos prime. La ampliación de la línea 11 de Metro, con nuevas estaciones en Comillas y la mejora de la conexión con Plaza Elíptica, es un catalizador clave 2026-2028, junto con actuaciones del Plan Regenera en tejidos residenciales envejecidos. Carabanchel se encuentra en fase alcista temprana, con recorrido de precio significativo ligado a infraestructuras y mejora urbana. No existe declaración de zona tensionada a pesar de los indicadores de esfuerzo elevados.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Atlas de Renta del INE; Panel de indicadores 2023 y documentación del Plan Regenera; informes Idealista y Fotocasa con desglose por distrito y análisis de La Razón/El Debate sobre distritos más baratos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Edificacion%20y%20Vivienda/Mercado%20de%20la%20Vivienda/Arrendamientos/Arrendamiento_2024.xls",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y otros medios sobre la no aplicación de zonas tensionadas por la Comunidad de Madrid",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "12",
+    "slug": "usera",
+    "nombre": "Usera",
+    "precioMedio": 3413,
+    "alquilerM2": 21.3,
+    "rentabilidadBrutaPct": 7.49,
+    "variacionAnual": null,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 19,
+    "barrios": [
+      "orcasitas",
+      "orcasur",
+      "san-fermin",
+      "almendrales",
+      "moscardo",
+      "zofio",
+      "pradolongo"
+    ],
+    "perfil": "Usera se sitúa entre los distritos con menor renta media por hogar de Madrid y registra alta proporción de hogares con dificultades para llegar a fin de mes, según Atlas de Renta y el informe de desigualdad municipal. El parque de viviendas está compuesto mayoritariamente por bloques de los años 60-80 y vivienda protegida en altura, con carencias de calidad constructiva en algunos ámbitos y escaso peso de unifamiliar. Pese a niveles de precio aún inferiores a la media de la ciudad, Usera ha experimentado una de las mayores subidas de precios de venta y de alquiler de Madrid en los últimos años, situándose entre los distritos donde mayor porcentaje del salario se destina al pago de la vivienda. El comprador tipo 2026 es primera vivienda de clase trabajadora y media-baja, junto a inversor que busca rentabilidad en alquiler en zonas todavía asequibles pero con potencial de apreciación, asumiendo riesgo social y de liquidez. El distrito es uno de los focos iniciales del Plan Regenera Madrid, con actuaciones de regeneración de espacios interbloque y mejora del tejido residencial, lo que puede impactar positivamente en calidad urbana y percepción de riesgo. Además, se beneficia indirectamente de la mejora de la conectividad de la línea 11 y del eje sur en su conjunto. Usera se encuentra en fase alcista temprana, con fuertes incrementos de precio desde niveles de partida bajos. Aunque numerosos indicadores económicos lo situarían como zona tensionada, la Comunidad no ha aplicado esta figura legal.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Atlas de Renta del INE; informes sobre desigualdad de Más Madrid; Panel de indicadores y Plan Regenera del Ayuntamiento; informes Idealista y artículos de análisis sobre zonas tensionadas potenciales",
+        "url": "https://datos.gob.es/es/catalogo/l01280796-panel-de-indicadores-de-distritos-y-barrios-de-madrid-estudio-sociodemografico1",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y otras fuentes que recogen la negativa de la Comunidad de Madrid a declarar zonas tensionadas a pesar de la Ley 12/2023",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "13",
+    "slug": "puente-de-vallecas",
+    "nombre": "Puente de Vallecas",
+    "precioMedio": 3277,
+    "alquilerM2": 22.5,
+    "rentabilidadBrutaPct": 8.24,
+    "variacionAnual": 22.84,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 20,
+    "barrios": [
+      "entrevias",
+      "san-diego",
+      "palomeras-bajas",
+      "palomeras-sureste",
+      "portazgo",
+      "numancia"
+    ],
+    "perfil": "Puente de Vallecas figura entre los distritos con menor renta media y mayor porcentaje de hogares con dificultades económicas, con un 62% de residentes que declara problemas para llegar a fin de mes, según el informe de desigualdad de 2026 y el Atlas del INE. El parque de viviendas está formado por bloques de los años 60-80, muchas veces con tipología de bloque abierto y densidad alta, junto a tejido más antiguo en Entrevías y zonas con déficits urbanos que motivan actuaciones de regeneración. Los precios de venta han registrado algunas de las mayores subidas de la ciudad, superando el 25% anual en determinados barrios, aunque siguen por debajo de la media de Madrid; el alquiler ha crecido más del 50% en la última década. El comprador tipo 2026 es primera vivienda de renta media-baja, a menudo con financiación ajustada, y pequeño inversor que busca rentabilidades superiores al promedio asumiendo riesgo socioeconómico. Puente de Vallecas es uno de los ámbitos de despliegue del Plan Regenera Madrid, con actuaciones en espacios interbloque y mejora de entornos residenciales, y se beneficia de planes de mejora de movilidad y conexiones con la M-30. El distrito se encuentra en fase alcista temprana desde niveles de precio bajos, con revalorización apoyada en la búsqueda de alternativas asequibles y en la regeneración urbana. Aunque diversos informes lo califican de zona tensionada en términos socioeconómicos, no existe declaración oficial de zona de mercado residencial tensionado.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Atlas de Renta del INE; informe 'Madrid para ricos' y cobertura asociada; Panel de indicadores y Plan Regenera del Ayuntamiento; informes de precios Fotocasa e Idealista",
+        "url": "https://datos.gob.es/es/catalogo/l01280796-panel-de-indicadores-de-distritos-y-barrios-de-madrid-estudio-sociodemografico1",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "El Diario, Idealista y otros medios que señalan a Puente de Vallecas como distrito tensionado de facto pero sin declaración legal por parte de la Comunidad",
+        "url": "https://www.eldiario.es/madrid/somos/mapa-madrid-tensionado-vivienda-alquileres-disparados-16-21-distritos_1_11212118.html",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "14",
+    "slug": "moratalaz",
+    "nombre": "Moratalaz",
+    "precioMedio": 4471,
+    "alquilerM2": 19,
+    "rentabilidadBrutaPct": 5.1,
+    "variacionAnual": 19.81,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 13,
+    "barrios": [
+      "pavones",
+      "horcajo",
+      "marroquina",
+      "media-legua",
+      "fontarron",
+      "vinateros"
+    ],
+    "perfil": "Moratalaz tiene una renta media por hogar ligeramente inferior a la media de la ciudad, con población de clase media envejecida y presencia creciente de hogares jóvenes que buscan vivienda relativamente asequible bien conectada con el centro, según Atlas del INE y Panel de Indicadores. El parque residencial se caracteriza por grandes conjuntos de bloques de los años 60-70, con abundante espacio interbloque y tipología de bloque abierto, lo que lo convierte en objetivo prioritario de políticas de regeneración urbana. Los precios de venta siguen siendo inferiores a la media de Madrid, pero las subidas recientes lo sitúan en el grupo de distritos con mayor revalorización relativa desde 2020, aunque por debajo de los picos de Villaverde o Latina. El alquiler representa un esfuerzo relevante para parte de los hogares, pero mantiene niveles más moderados que la almendra central, lo que sostiene la demanda de primera vivienda y reposición de clase media. Moratalaz es uno de los primeros ámbitos del Plan Regenera Madrid, con actuaciones ya ejecutadas en espacios interbloque y mejora de zonas residenciales consolidadas, lo que puede impactar positivamente en calidad urbana y percepción de seguridad. El comprador tipo 2026 es hogar de renta media que busca equilibrio entre precio, superficie y accesibilidad, junto a inversor minorista que acepta rentabilidades moderadas en un entorno relativamente estable. El distrito se sitúa en fase alcista temprana, con potencial de convergencia de precios hacia otros distritos del este, sin señales de sobrecalentamiento extremo. No existe declaración de zona de mercado residencial tensionado para Moratalaz.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Panel de indicadores de distritos y barrios 2023; documentación del Plan Regenera Madrid; Atlas de Renta INE; informes Idealista/Fotocasa",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-da-salida-a-la-regeneracion-urbana-del-barrio-de-oroquieta-en-villaverde/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y prensa económica sobre la decisión de la Comunidad de Madrid de no activar zonas tensionadas",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "15",
+    "slug": "ciudad-lineal",
+    "nombre": "Ciudad Lineal",
+    "precioMedio": 6076,
+    "alquilerM2": 20.8,
+    "rentabilidadBrutaPct": 4.11,
+    "variacionAnual": 21.3,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 9,
+    "barrios": [
+      "ventas",
+      "pueblo-nuevo",
+      "quintana",
+      "la-concepcion",
+      "san-pascual",
+      "san-juan-bautista",
+      "colina",
+      "atalaya",
+      "costillares"
+    ],
+    "perfil": "Ciudad Lineal presenta una renta media próxima a la media de Madrid, con fuerte diversidad interna entre barrios de clase media consolidada y otros con mayores vulnerabilidades socioeconómicas, según el Atlas de Renta y el Panel de Indicadores municipal. El parque residencial incluye bloques de mediana altura construidos entre los años 50 y 80, con ejes comerciales como Arturo Soria donde existe producto de mayor calidad y tipología de vivienda unifamiliar o baja densidad. Los precios de venta han crecido con fuerza en la última década, con incrementos acumulados superiores al 60%, situándose en un punto intermedio entre los distritos prime y la periferia sur. El alquiler se sitúa ligeramente por debajo de la media de la ciudad, pero con aumentos significativos, lo que impulsa la demanda de compra de primera vivienda de hogares de renta media. Ciudad Lineal es uno de los distritos incluidos en la primera fase del Plan Regenera Madrid, que actúa sobre barrios construidos antes de 1985 para mejorar espacios interbloque, accesibilidad y calidad ambiental. El comprador tipo 2026 es hogar de clase media que busca proximidad razonable al centro y buena dotación de servicios, junto a pequeño inversor local interesado en rentabilidades moderadas en entornos consolidados. El distrito se encuentra en fase de ciclo maduro, con subidas aún relevantes pero menor margen de revalorización relativa que los distritos del sur. No se ha declarado zona de mercado residencial tensionado en Ciudad Lineal.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Panel de indicadores 2023 del Ayuntamiento; Plan Regenera Madrid; Atlas de Renta INE; informes de mercado Fotocasa/Idealista",
+        "url": "https://datos.madrid.es/dataset/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y fuentes oficiales que recogen que la Comunidad de Madrid no ha declarado zonas de mercado residencial tensionado",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "16",
+    "slug": "hortaleza",
+    "nombre": "Hortaleza",
+    "precioMedio": 5192,
+    "alquilerM2": 21.3,
+    "rentabilidadBrutaPct": 4.92,
+    "variacionAnual": -3.88,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 12,
+    "barrios": [
+      "palomas",
+      "piovera",
+      "canillas",
+      "pinar-del-rey",
+      "apostol-santiago",
+      "valdefuentes"
+    ],
+    "perfil": "Hortaleza muestra una renta media por hogar ligeramente por encima de la media municipal, con población diversa que combina clases medias consolidadas y hogares jóvenes en PAUs recientes, según Atlas de Renta y Panel de Indicadores. El parque residencial integra barrios tradicionales de bloques de los años 60-80 con nuevos desarrollos como Sanchinarro y Las Tablas, donde predomina la vivienda plurifamiliar reciente con zonas comunes y garaje. A pesar de esta oferta relativamente moderna, Hortaleza fue el único distrito donde el precio de la vivienda usada descendió en 2025, con una caída del 2,6%, frente a subidas en 20 de los 21 distritos, lo que indica un ajuste tras fuertes encarecimientos previos. El alquiler se mantiene en niveles elevados pero contenidos respecto a los distritos prime, con buena aceptación entre hogares de renta media-alta que priorizan vivienda nueva y servicios. Hortaleza está incluido en el ámbito del Plan Regenera y se ve afectado de forma indirecta por las ampliaciones de Metro y la mejora de conexiones con Valdebebas, así como por el desarrollo de equipamientos en PAUs cercanos. El comprador tipo 2026 es hogar de clase media y media-alta con preferencia por vivienda reciente, junto a inversor que asume una fase de ciclo más avanzada y selectiva. El distrito se encuentra en fase de ciclo correctivo suave, tras años de fuertes subidas y con cierto reequilibrio de precios entre zonas. Hortaleza no cuenta con declaración de zona de mercado residencial tensionado.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Atlas de Renta INE; Panel de indicadores del Ayuntamiento; informe Fotocasa 2025 sobre variación de precios por distrito; Plan Regenera Madrid",
+        "url": "https://www.eldebate.com/espana/madrid/20260110/precio-vivienda-sube-20-21-distritos-madrid_372623.html",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y prensa económica sobre la posición de la Comunidad de Madrid ante las zonas tensionadas",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "17",
+    "slug": "villaverde",
+    "nombre": "Villaverde",
+    "precioMedio": 2945,
+    "alquilerM2": 17.7,
+    "rentabilidadBrutaPct": 7.21,
+    "variacionAnual": 18.5,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 21,
+    "barrios": [
+      "villaverde-alto-casco-historico-de-villaverde",
+      "san-cristobal",
+      "butarque",
+      "los-rosales",
+      "angeles"
+    ],
+    "perfil": "Villaverde se sitúa entre los distritos con menor renta media de Madrid, con niveles de ingresos sensiblemente inferiores a los de la almendra norte y elevada proporción de hogares con dificultades económicas, según Atlas del INE y estudios de desigualdad. El parque residencial está compuesto principalmente por bloques de los años 60-80 y tejido de vivienda protegida, con limitaciones de calidad urbana en algunas zonas del casco antiguo y en barrios como San Cristóbal. A pesar de partir de precios muy bajos, Villaverde ha registrado la mayor subida de precios de la ciudad en 2025, con un incremento próximo al 34%, manteniéndose aun así como el distrito más barato para comprar vivienda. El alquiler también ha aumentado de forma significativa, pero continúa ofreciendo rentabilidades atractivas para inversores frente a distritos centrales. El comprador tipo 2026 es primera vivienda de renta media-baja y media, así como inversor con tolerancia a riesgo que busca revalorización y yield superiores al promedio. Villaverde es uno de los focos del Plan Regenera Madrid, con obras de regeneración urbana en el entorno del CEIP Sagunto y actuaciones sobre 10.745 m² financiadas parcialmente con fondos municipales, y con nuevos proyectos en el casco antiguo (unidad Vieja de Pinto-Antimonio) que incluyen vivienda y zonas verdes. El distrito se encuentra claramente en fase alcista temprana, con potencial de convergencia de precios si se consolidan las mejoras urbanas y de conectividad. No existe declaración de zona de mercado residencial tensionado para Villaverde pese a su elevado esfuerzo por vivienda.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Atlas de Renta INE; informes de desigualdad municipal; Panel de indicadores y Plan Regenera Madrid; informes Fotocasa e Idealista sobre precios por distrito; notas de prensa del Ayuntamiento sobre actuaciones en Villaverde",
+        "url": "https://www.larazon.es/madrid/madrid-este-entorno-distrito-villaverde-cambiara-radicalmente_2025030167c2d4551ba31400010988cf.html",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y prensa regional sobre la decisión de la Comunidad de Madrid de no declarar zonas tensionadas en ningún municipio",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "18",
+    "slug": "villa-de-vallecas",
+    "nombre": "Villa de Vallecas",
+    "precioMedio": 3792,
+    "alquilerM2": 17.9,
+    "rentabilidadBrutaPct": 5.66,
+    "variacionAnual": 20.43,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 18,
+    "barrios": [
+      "casco-historico-de-vallecas",
+      "santa-eugenia",
+      "ensanche-de-vallecas"
+    ],
+    "perfil": "Villa de Vallecas combina rentas medias por hogar inferiores a la media de Madrid en el casco histórico con niveles algo más elevados en los PAUs recientes (Valdecarros, Ensanche), según Atlas del INE y el Panel de Indicadores. El parque residencial refleja esta dualidad: tejido tradicional de bloques antiguos en el casco y vivienda plurifamiliar reciente con urbanismo de amplias avenidas y zonas comunes en los nuevos desarrollos. Los precios de venta se mantienen por debajo de la media de la ciudad, pero han experimentado subidas significativas desde 2020, impulsados por la búsqueda de vivienda más asequible y por la expectativa de desarrollo de grandes operaciones en el sureste. El alquiler presenta rentas moderadas pero en aumento, con esfuerzo elevado para parte de los hogares de menor renta. El comprador tipo 2026 es primera vivienda de clase media y media-baja, junto con inversores que buscan suelo de crecimiento en PAUs con horizonte de consolidación a medio plazo. Villa de Vallecas está incluida en el Plan Regenera Madrid, con actuaciones en áreas residenciales previas a 1985, y se ve afectada por los desarrollos del sureste y ampliaciones de infraestructuras viarias y de transporte previstas para 2026-2028. El distrito se encuentra en fase alcista temprana, con margen para que sus precios converjan hacia otros distritos del este conforme se consoliden los desarrollos y equipamientos. No existe declaración de zona de mercado residencial tensionado.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Atlas de Renta INE; Panel de indicadores del Ayuntamiento; documentación sobre Plan Regenera y desarrollos del sureste; informes Idealista/Fotocasa por distritos",
+        "url": "https://datos.madrid.es/dataset/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y medios regionales que recogen la ausencia de zonas tensionadas en la Comunidad de Madrid",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "19",
+    "slug": "vicalvaro",
+    "nombre": "Vicálvaro",
+    "precioMedio": 3987,
+    "alquilerM2": 20,
+    "rentabilidadBrutaPct": 6.02,
+    "variacionAnual": 4.6,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 15,
+    "barrios": [
+      "casco-historico-de-vicalvaro",
+      "valdebernardo",
+      "valderrivas",
+      "el-canaveral"
+    ],
+    "perfil": "Vicálvaro presenta una renta media por hogar algo inferior a la media de la ciudad, con presencia relevante de población joven instalada en los PAUs y hogares de renta media-baja en el casco tradicional, según Atlas de Renta y Panel de Indicadores. El parque residencial combina bloques antiguos de los años 60-80 en el núcleo histórico con vivienda plurifamiliar reciente en Valdebernardo y Valderrivas, caracterizada por urbanizaciones con zonas comunes y garaje. Los precios de venta se sitúan entre los más bajos de la capital, pero con aumentos relevantes en los últimos años que lo colocan en la lista de distritos recomendados para compra por su relación precio/conectividad. El alquiler, aunque moderado en términos absolutos, absorbe un porcentaje elevado de la renta disponible de los hogares con menor ingreso. El comprador tipo 2026 es primera vivienda de clase media y joven, que prioriza vivienda relativamente nueva y bien comunicada por Cercanías y Metro, junto a inversor que busca rentabilidades razonables sin asumir los niveles de riesgo social de otros distritos. Vicálvaro está incluido en el despliegue del Plan Regenera Madrid y se beneficia de las mejoras progresivas de la red de transporte público y de los desarrollos del este metropolitano durante 2026-2028. El distrito se encuentra en fase alcista temprana, con recorrido de precio asociado a la consolidación de los PAUs y al efecto desbordamiento desde Moratalaz, San Blas y Ciudad Lineal. No hay declaración de zona de mercado residencial tensionado.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Panel de indicadores del Ayuntamiento; Atlas de Renta del INE; informes de mercado Idealista/Fotocasa y prensa sobre distritos más asequibles; documentación del Plan Regenera",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Idealista y prensa económica sobre la ausencia de zonas tensionadas declaradas en la Comunidad de Madrid",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "20",
+    "slug": "san-blas-canillejas",
+    "nombre": "San Blas-Canillejas",
+    "precioMedio": 4322,
+    "alquilerM2": 19.4,
+    "rentabilidadBrutaPct": 5.39,
+    "variacionAnual": null,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 14,
+    "barrios": [
+      "simancas",
+      "hellin",
+      "amposta",
+      "arcos",
+      "rosas",
+      "rejas",
+      "canillejas",
+      "el-salvador"
+    ],
+    "perfil": "San Blas-Canillejas presenta una renta neta media anual de los hogares en torno a 38.000 € en 2020, algo por debajo de la media de Madrid pero claramente por encima de los niveles de los distritos más vulnerables, con unos 161.000 habitantes y alrededor del 14% de población extranjera, principalmente de origen latinoamericano y rumano. Socioeconómicamente es un distrito de clases trabajadoras y medias emergentes, con índices de vulnerabilidad algo superiores a la media pero tendencia de mejora ligada al empleo logístico y de servicios. El parque residencial se compone mayoritariamente de promociones protegidas y bloques lineales levantados entre finales de los años cincuenta y mediados de los setenta (Gran San Blas, poblado dirigido y UVA de Canillejas), junto con tejidos posteriores en Las Rosas y entornos de Canillejas mejor conectados. La demanda 2024-2026 combina comprador de primera vivienda de 30-45 años con ingresos de 2.000-3.000 € mensuales y presupuesto ajustado, con inversor minorista que busca rentabilidad en alquiler en zonas bien comunicadas. La consolidación del corredor logístico del Henares en el eje A-2, la futura transformación de la antigua fábrica Iveco-Pegaso en nodo logístico urbano y el gran desarrollo de Los Cerros en el vecino Vicálvaro refuerzan empleo y conectividad en el este de Madrid, aunque añaden competencia de obra nueva. Con subidas de precios superiores al 20% interanual en 2025-2026 y recorrido de convergencia frente a distritos más caros, San Blas-Canillejas se sitúa en una fase alcista temprana del ciclo, con riesgo creciente de tensión para hogares de renta baja.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Panel de indicadores de distritos y barrios de Madrid 2023 (renta, estructura demográfica y vivienda)",
+        "url": "https://datos.madrid.es/egob/catalogo/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Estudios municipales y divulgativos sobre la historia urbana de Gran San Blas y la UVA de Canillejas",
+        "url": "https://fcoam.eu/guia/F3/F3.146.htm",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Información de mercado residencial y precios recientes en San Blas-Canillejas",
+        "url": "https://idilicorealty.com/mercado-inmobiliario/madrid-capital/san-blas-canillejas",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Análisis del corredor del Henares y proyectos logísticos ligados al eje A-2",
+        "url": "https://www.areaasesores.com/el-corredor-del-henares-eje-a2-consolidado-como-zona-privilegiada-para-el-sector-logistico/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Información oficial sobre el desarrollo urbanístico de Los Cerros en el este de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/aprobado-el-proyecto-de-reparcelacion-de-los-cerros-el-desarrollo-en-el-que-el-ayuntamiento-construira-mas-de-2-000-viviendas-protegidas/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Declaraciones oficiales de la Comunidad de Madrid descartando la declaración de zonas tensionadas en la región",
+        "url": "https://www.nuevaeconomiaforum.org/noticias/la-comunidad-de-madrid-no-declarara-zonas-tensionadas-y-pide-la-derogacion-de-la-ley-de-vivienda",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "21",
+    "slug": "barajas",
+    "nombre": "Barajas",
+    "precioMedio": 5275,
+    "alquilerM2": 21,
+    "rentabilidadBrutaPct": 4.78,
+    "variacionAnual": null,
+    "variacionQuinquenal": null,
+    "transaccionesUltimoAno": null,
+    "ranking": 11,
+    "barrios": [
+      "alameda-de-osuna",
+      "aeropuerto",
+      "casco-historico-de-barajas",
+      "timon",
+      "corralejos"
+    ],
+    "perfil": "Barajas presenta una renta neta media anual de los hogares cercana a 51.000 € y renta disponible por persona en torno a 19.000 € (dato Urban Audit 2020), claramente por encima de la media de Madrid, con unas 48.000 personas y alrededor de un 10% de población extranjera. Se configura como distrito de clases medias y medias-altas, con fuerte peso de hogares familiares y empleo vinculado al aeropuerto, a servicios empresariales y al turismo. El parque residencial combina bloques de los años setenta y ochenta en Alameda de Osuna, tipologías en altura con zonas comunes en Corralejos-Campo de las Naciones y caserío más tradicional en el casco histórico, a los que se suman el Ensanche de Barajas y nuevas promociones de vivienda protegida y de alquiler asequible impulsadas por la EMVS. La demanda 2024-2026 está dominada por parejas y familias con hijos de 30-50 años que buscan residir cerca del aeropuerto y de los accesos M-40 y A-2, con presupuestos por encima de la media de la capital y preferencia por pisos de tres dormitorios. Los catalizadores 2026-2028 son muy relevantes: ampliación y modernización de Barajas con más de 4.000 millones de inversión en T4/T4S y en un nuevo procesador para T1-T3, el desarrollo de La Solana de Valdebebas con casi 1.400 viviendas y gran parque como nexo entre Ciudad Aeroportuaria, Valdebebas y La Moraleja, y nuevas promociones municipales en el distrito. Con precios ya en el entorno de 4.900 €/m² en 2026 y oferta interna limitada, Barajas se sitúa en una fase de ciclo maduro, con potencial de revalorización selectiva en localizaciones prime y riesgo de encarecimiento adicional ligado al aeropuerto.",
+    "zonaTensionada": false,
+    "ultimaActualizacion": "2026-05",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "perfil",
+        "fuente": "Panel de indicadores de distritos y barrios de Madrid 2023 (renta, estructura demográfica y vivienda)",
+        "url": "https://datos.madrid.es/egob/catalogo/300087-0-indicadores-distritos",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Descripción urbana y tipologías residenciales del distrito de Barajas",
+        "url": "https://lifeinthemove.com/viviendas/barajas/",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Información sobre promociones residenciales y vivienda pública en el Ensanche de Barajas",
+        "url": "https://www.emvs.es/Proyectos/40Promociones/Paginas/Barajas2.aspx",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Datos recientes de precios de vivienda y stock residencial en Barajas",
+        "url": "https://idilicorealty.com/mercado-inmobiliario/madrid-capital/barajas",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Información sobre el desarrollo urbanístico La Solana de Valdebebas",
+        "url": "https://www.madridiario.es/aprobado-proyecto-la-solana-parque-valdebebas-ampliado-mirador-1400-viviendas",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "perfil",
+        "fuente": "Planes de ampliación y modernización del Aeropuerto Adolfo Suárez Madrid-Barajas 2027-2031",
+        "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/2025/09/2025_09_18-02-np-modernizacion-madrid-barajas.html",
+        "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "zonaTensionada",
+        "fuente": "Declaraciones oficiales de la Comunidad de Madrid descartando la declaración de zonas tensionadas en la región",
+        "url": "https://www.nuevaeconomiaforum.org/noticias/la-comunidad-de-madrid-no-declarara-zonas-tensionadas-y-pide-la-derogacion-de-la-ley-de-vivienda",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  }
 ]

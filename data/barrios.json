@@ -1,41 +1,2491 @@
 [
-  { "slug": "goya", "nombre": "Goya", "distrito": "salamanca", "precioMedio": 8500, "variacionAnual": -1.1, "descripcion": "Uno de los barrios más exclusivos de Madrid, con calles comerciales premium y arquitectura señorial del siglo XX. Los precios reflejan su alta demanda y escasa oferta." },
-  { "slug": "recoletos", "nombre": "Recoletos", "distrito": "salamanca", "precioMedio": 9200, "variacionAnual": -0.5, "descripcion": "El barrio más caro de Madrid, con el Paseo de la Castellana y el Paseo de Recoletos como ejes. Residencias de lujo y embajadas marcan el tono de la zona." },
-  { "slug": "lista", "nombre": "Lista", "distrito": "salamanca", "precioMedio": 8100, "variacionAnual": -0.9, "descripcion": "Barrio residencial tranquilo dentro del exclusivo distrito de Salamanca. Muy solicitado por familias que buscan calidad de vida sin renunciar a la centralidad." },
-  { "slug": "guindalera", "nombre": "Guindalera", "distrito": "salamanca", "precioMedio": 6800, "variacionAnual": 1.2, "descripcion": "La parte más asequible de Salamanca, con un ambiente más de barrio. Buena conectividad y en proceso de revalorización sostenida." },
-  { "slug": "el-viso", "nombre": "El Viso", "distrito": "chamartin", "precioMedio": 7200, "variacionAnual": 0.9, "descripcion": "Enclave residencial con chalets y casas unifamiliares en pleno Madrid. Muy valorado por su carácter tranquilo y sus calles arboladas." },
-  { "slug": "prosperidad", "nombre": "Prosperidad", "distrito": "chamartin", "precioMedio": 5800, "variacionAnual": 2.1, "descripcion": "Barrio consolidado con buena oferta de transporte y servicios. Ha vivido una transformación notable con la renovación de su parque de viviendas." },
-  { "slug": "ciudad-jardin", "nombre": "Ciudad Jardín", "distrito": "chamartin", "precioMedio": 6100, "variacionAnual": 1.8, "descripcion": "Nombre evocador que se corresponde con la realidad: zonas verdes, casas con jardín y un ritmo de vida más pausado a pocos minutos del centro." },
-  { "slug": "almagro", "nombre": "Almagro", "distrito": "chamberi", "precioMedio": 7400, "variacionAnual": 2.3, "descripcion": "Barrio emblemático de Chamberí, con el Paseo de la Castellana como límite. Arquitectura modernista y residencias de alto standing." },
-  { "slug": "rios-rosas", "nombre": "Ríos Rosas", "distrito": "chamberi", "precioMedio": 5900, "variacionAnual": 3.1, "descripcion": "Bien comunicado y con una oferta cultural destacada. Precio más accesible dentro de Chamberí, con una comunidad diversa y activa." },
-  { "slug": "vallehermoso", "nombre": "Vallehermoso", "distrito": "chamberi", "precioMedio": 5700, "variacionAnual": 3.4, "descripcion": "Barrio con carácter propio, mercado local y ambiente de barrio clásico madrileño. Muy solicitado por jóvenes profesionales." },
-  { "slug": "gaztambide", "nombre": "Gaztambide", "distrito": "chamberi", "precioMedio": 6000, "variacionAnual": 2.7, "descripcion": "Lindando con Argüelles, combina tranquilidad residencial con buena oferta gastronómica y de ocio. Zona de alto valor patrimonial." },
-  { "slug": "ibiza", "nombre": "Ibiza", "distrito": "retiro", "precioMedio": 6200, "variacionAnual": 1.8, "descripcion": "Junto al Parque del Retiro, ofrece una de las mejores calidades de vida del centro. Gran demanda inversora por su ubicación privilegiada." },
-  { "slug": "jeronimos", "nombre": "Jerónimos", "distrito": "retiro", "precioMedio": 6800, "variacionAnual": 1.5, "descripcion": "El barrio más exclusivo de Retiro, con el Museo del Prado y el Jardín Botánico como vecinos. Turismo y residencia de alto poder adquisitivo." },
-  { "slug": "estrella", "nombre": "Estrella", "distrito": "retiro", "precioMedio": 5400, "variacionAnual": 2.5, "descripcion": "Barrio residencial tranquilo y bien comunicado, con precios más moderados dentro del distrito Retiro. Buena oferta de zonas verdes." },
-  { "slug": "adelfas", "nombre": "Adelfas", "distrito": "retiro", "precioMedio": 5100, "variacionAnual": 2.8, "descripcion": "En proceso de transformación urbanística, con nuevas promociones que conviven con el tejido residencial clásico. Interesante para inversores." },
-  { "slug": "sol", "nombre": "Sol", "distrito": "centro", "precioMedio": 5600, "variacionAnual": 2.9, "descripcion": "El corazón geográfico de Madrid y de España. Alta densidad turística que mantiene los precios elevados pese a la menor oferta residencial de calidad." },
-  { "slug": "malasana", "nombre": "Malasaña", "distrito": "centro", "precioMedio": 5800, "variacionAnual": 6.1, "descripcion": "El barrio más de moda de Madrid. La gentrificación ha disparado los precios en la última década, aunque mantiene su esencia bohemia y creativa." },
-  { "slug": "chueca", "nombre": "Chueca", "distrito": "centro", "precioMedio": 6100, "variacionAnual": 8.3, "descripcion": "El barrio que más sube en Madrid este año. Muy demandado, con una comunidad activa y oferta comercial y gastronómica de primer nivel." },
-  { "slug": "la-latina", "nombre": "La Latina", "distrito": "centro", "precioMedio": 4800, "variacionAnual": 4.2, "descripcion": "Barrio histórico con gran tradición popular. La cercanía al Madrid de los Austrias lo hace muy atractivo para compradores que buscan autenticidad." },
-  { "slug": "lavapies", "nombre": "Lavapiés", "distrito": "centro", "precioMedio": 4200, "variacionAnual": 5.7, "descripcion": "El barrio más multicultural de Madrid. En plena transformación, atrae a artistas y jóvenes profesionales. Interesante potencial de revalorización." },
-  { "slug": "arguelles", "nombre": "Argüelles", "distrito": "moncloa-aravaca", "precioMedio": 5800, "variacionAnual": 2.1, "descripcion": "Zona universitaria y residencial con excelente acceso al transporte. La influencia de la Complutense y la Ciudad Universitaria mantiene la demanda activa." },
-  { "slug": "ciudad-universitaria", "nombre": "Ciudad Universitaria", "distrito": "moncloa-aravaca", "precioMedio": 4200, "variacionAnual": 2.8, "descripcion": "Entorno universitario con oferta de vivienda orientada al alquiler estudiantil. Precio moderado y buena rentabilidad para inversores de largo plazo." },
-  { "slug": "bellas-vistas", "nombre": "Bellas Vistas", "distrito": "tetuan", "precioMedio": 4800, "variacionAnual": 5.1, "descripcion": "Barrio en rápida transformación, muy cercano a Chamberí. La mejora del parque de viviendas y la llegada de comercios modernos impulsan los precios al alza." },
-  { "slug": "cuatro-caminos", "nombre": "Cuatro Caminos", "distrito": "tetuan", "precioMedio": 4500, "variacionAnual": 5.6, "descripcion": "Nudo de comunicaciones con gran densidad comercial. Está viviendo una segunda juventud gracias a la regeneración urbana y la llegada de población joven." },
-  { "slug": "castillejos", "nombre": "Castillejos", "distrito": "tetuan", "precioMedio": 4300, "variacionAnual": 5.4, "descripcion": "Barrio diverso y con mucha actividad. Los precios son todavía accesibles en relación a sus distritos vecinos, lo que lo convierte en una oportunidad de entrada." },
-  { "slug": "legazpi", "nombre": "Legazpi", "distrito": "arganzuela", "precioMedio": 4400, "variacionAnual": 5.2, "descripcion": "La transformación del Matadero Madrid en centro cultural ha relanzado la imagen del barrio. Muy popular entre jóvenes con alta demanda de alquiler." },
-  { "slug": "delicias", "nombre": "Delicias", "distrito": "arganzuela", "precioMedio": 3900, "variacionAnual": 4.6, "descripcion": "Bien comunicado por Atocha. Su arquitectura de principios de siglo XX y sus precios relativamente asequibles lo hacen interesante para rehabilitación." },
-  { "slug": "acacias", "nombre": "Acacias", "distrito": "arganzuela", "precioMedio": 3800, "variacionAnual": 4.9, "descripcion": "Tranquilo y residencial, con buena accesibilidad. Los precios han crecido de forma sostenida gracias a la mejora del entorno y los servicios." },
-  { "slug": "mirasierra", "nombre": "Mirasierra", "distrito": "fuencarral-el-pardo", "precioMedio": 4600, "variacionAnual": 3.2, "descripcion": "Urbanización residencial al norte de Madrid, con grandes zonas verdes y chalés. Muy valorado por familias que buscan espacio y calidad ambiental." },
-  { "slug": "las-tablas", "nombre": "Las Tablas", "distrito": "fuencarral-el-pardo", "precioMedio": 3100, "variacionAnual": 4.1, "descripcion": "Barrio de nueva construcción junto al distrito tecnológico de Madrid. La demanda de empleados del sector tech mantiene los alquileres y precios al alza." },
-  { "slug": "pradolongo", "nombre": "Pradolongo", "distrito": "usera", "precioMedio": 2900, "variacionAnual": 6.4, "descripcion": "Usera vive un proceso de gentrificación acelerado. Pradolongo está en el epicentro: precios todavía bajos, pero con una de las subidas más rápidas de Madrid." },
-  { "slug": "moscardo", "nombre": "Moscardó", "distrito": "usera", "precioMedio": 2700, "variacionAnual": 6.0, "descripcion": "Multicultural y vibrante, con una escena gastronómica asiática única en Madrid. En plena transformación que atrae a compradores de perfil inversor." },
-  { "slug": "buenavista", "nombre": "Buenavista", "distrito": "carabanchel", "precioMedio": 2900, "variacionAnual": 5.5, "descripcion": "El barrio más revalorizado de Carabanchel. La mejora del entorno y la cercanía al centro lo convierten en una de las mejores opciones para compradores con presupuesto ajustado." },
-  { "slug": "comillas", "nombre": "Comillas", "distrito": "carabanchel", "precioMedio": 2500, "variacionAnual": 6.1, "descripcion": "Barrio obrero tradicional en plena renovación. Los precios siguen siendo de los más bajos del sur de Madrid, con un potencial de revalorización significativo." },
-  { "slug": "entrevias", "nombre": "Entrevías", "distrito": "puente-de-vallecas", "precioMedio": 2500, "variacionAnual": 4.8, "descripcion": "Zona popular con fuerte identidad de barrio. La inversión pública en infraestructuras está atrayendo a compradores que apuestan por el largo plazo." },
-  { "slug": "san-diego", "nombre": "San Diego", "distrito": "puente-de-vallecas", "precioMedio": 2300, "variacionAnual": 4.3, "descripcion": "Uno de los barrios más asequibles de Madrid, con precios muy por debajo de la media. Interesante para inversión de alquiler con rentabilidades brutas superiores al 6%." },
-  { "slug": "san-andres", "nombre": "San Andrés", "distrito": "villaverde", "precioMedio": 2300, "variacionAnual": 3.4, "descripcion": "Barrio industrial y residencial en el sur de Madrid. Los precios siguen siendo accesibles, aunque la mejora de comunicaciones puede impulsar la demanda." },
-  { "slug": "aguilas", "nombre": "Águilas", "distrito": "latina", "precioMedio": 2950, "variacionAnual": 4.3, "descripcion": "Barrio de baja densidad con parques y zonas deportivas. Muy valorado por familias que buscan tranquilidad sin alejarse demasiado del centro." },
-  { "slug": "campamento", "nombre": "Campamento", "distrito": "latina", "precioMedio": 2850, "variacionAnual": 3.9, "descripcion": "Con buenas conexiones por metro y en zona de expansión. Los precios moderados y la tranquilidad del entorno lo hacen atractivo para compra de primera vivienda." }
+  {
+    "codigo": "0101",
+    "slug": "palacio",
+    "nombre": "Palacio",
+    "distrito": "centro",
+    "precioMedio": 7562,
+    "alquilerM2": 24,
+    "variacionAnual": 25.07,
+    "descripcion": "Barrio histórico con 24.001 habitantes (2025) y un parque de 13.656 viviendas, la mayoría construidas antes de 1960; abundan pisos de 40-60 m² y la población adulta entre 16-64 años es mayoritaria. El porcentaje de población extranjera es moderado (~9,6 %) y un 34 % del espacio público son zonas verdes. Compradores de renta alta y patrimonialistas buscan edificios rehabilitados cerca del Palacio Real.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0102",
+    "slug": "embajadores",
+    "nombre": "Embajadores",
+    "distrito": "centro",
+    "precioMedio": 6249,
+    "alquilerM2": 24,
+    "variacionAnual": 18.98,
+    "descripcion": "Con 49.533 vecinos en 2025, es el barrio más poblado y diverso del distrito; un 19,7 % son inmigrantes. Predominan viviendas antiguas y pequeñas en Lavapiés, donde viven muchos jóvenes y familias de rentas medias y bajas. La rehabilitación de edificios ha atraído a nuevos residentes y emprendedores, elevando los precios de compraventa.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0103",
+    "slug": "cortes",
+    "nombre": "Cortes",
+    "distrito": "centro",
+    "precioMedio": 8302,
+    "alquilerM2": 24,
+    "variacionAnual": 16.38,
+    "descripcion": "Barrio histórico de 11.146 habitantes (2025) con un parque de viviendas pequeño y envejecido. Se localiza en el triángulo del arte (Huertas) y combina calles estrechas y viviendas de menos de 60 m² con un mercado turístico muy activo. La población es adulta y consolidada, y la oferta inmobiliaria se dirige a inversores y compradores de segunda residencia.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0104",
+    "slug": "justicia",
+    "nombre": "Justicia",
+    "distrito": "centro",
+    "precioMedio": 9704,
+    "alquilerM2": 26,
+    "variacionAnual": 11.92,
+    "descripcion": "Con 18.897 habitantes en 2025, Justicia (Chueca–Salesas) es un barrio gentrificado con alta renta. La mayor parte de sus viviendas datan de principios del siglo XX y están siendo rehabilitadas; predominan pisos de 50–80 m² orientados a profesionales y parejas sin hijos. La población es mayoritariamente adulta y se concentra un comercio de ocio y restauración de alto poder adquisitivo.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0105",
+    "slug": "universidad",
+    "nombre": "Universidad",
+    "distrito": "centro",
+    "precioMedio": 8184,
+    "alquilerM2": 24,
+    "variacionAnual": 14.22,
+    "descripcion": "Con 34.194 residentes (2025), Malasaña–Universidad es un barrio joven y alternativo donde conviven estudiantes y profesionales. El parque de viviendas está formado por pisos de 40–70 m² en edificios de finales del siglo XIX rehabilitados. La oferta de ocio nocturno y cultural atrae a inquilinos temporales y compradores que buscan inversión en alquiler.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0106",
+    "slug": "sol",
+    "nombre": "Sol",
+    "distrito": "centro",
+    "precioMedio": 8309,
+    "alquilerM2": 24,
+    "variacionAnual": -1.04,
+    "descripcion": "El barrio de Sol tiene 8.578 habitantes (2025) y un parque de viviendas muy reducido; gran parte del espacio está destinado a comercio y turismo. Las viviendas, mayoritariamente de menos de 60 m², son escasas y se destinan a apartamentos de lujo o alquiler turístico. La población es adulta y con alto poder adquisitivo.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0201",
+    "slug": "imperial",
+    "nombre": "Imperial",
+    "distrito": "arganzuela",
+    "precioMedio": 6249,
+    "alquilerM2": 23,
+    "variacionAnual": null,
+    "descripcion": "Barrio situado junto al Manzanares y el parque Madrid Río. Predominan viviendas de mediados del siglo XX y nuevas promociones en torno al antiguo Vicente Calderón. Residentes de clase media y familias jóvenes atraídas por la cercanía al centro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0202",
+    "slug": "acacias",
+    "nombre": "Acacias",
+    "distrito": "arganzuela",
+    "precioMedio": 6331,
+    "alquilerM2": 24,
+    "variacionAnual": null,
+    "descripcion": "Zona consolidada a lo largo del Paseo de las Acacias, mezcla de edificios residenciales de varias alturas y comercios tradicionales. Su proximidad a Madrid Río y a la estación de Embajadores atrae a familias y jóvenes profesionales. El parque de viviendas es variado, con pisos de tamaño medio predominantes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0203",
+    "slug": "chopera",
+    "nombre": "Chopera",
+    "distrito": "arganzuela",
+    "precioMedio": 6014,
+    "alquilerM2": 23,
+    "variacionAnual": null,
+    "descripcion": "Barrio residencial con mayoría de viviendas de los años 1960‑1980, situado entre Paseo de la Chopera y el parque Enrique Tierno Galván. El perfil del comprador es familias y residentes de renta media que valoran la proximidad a zonas verdes y al complejo cultural Matadero. Parque de viviendas con presencia de viviendas protegidas y edificios de altura media.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0204",
+    "slug": "legazpi",
+    "nombre": "Legazpi",
+    "distrito": "arganzuela",
+    "precioMedio": 7070,
+    "alquilerM2": 20,
+    "variacionAnual": null,
+    "descripcion": "Antiguo enclave industrial reconvertido en zona residencial y de ocio, alrededor de la plaza de Legazpi y el Matadero. Predominan viviendas rehabilitadas y nuevas promociones, lo que atrae a jóvenes profesionales y parejas. Buen acceso a Madrid Río y M‑30.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0205",
+    "slug": "delicias",
+    "nombre": "Delicias",
+    "distrito": "arganzuela",
+    "precioMedio": 6481,
+    "alquilerM2": 24,
+    "variacionAnual": null,
+    "descripcion": "Barrio densamente poblado con edificios de viviendas de varias alturas y comercios en torno al Paseo de las Delicias. La proximidad a la estación de Atocha y la conexión con múltiples líneas de transporte atraen a inquilinos temporales y trabajadores. El parque de viviendas es variado pero dominan pisos antiguos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0206",
+    "slug": "palos-de-la-frontera",
+    "nombre": "Palos de la Frontera",
+    "distrito": "arganzuela",
+    "precioMedio": 6004,
+    "alquilerM2": 24,
+    "variacionAnual": null,
+    "descripcion": "Pequeño barrio entre Paseo de Santa María de la Cabeza y calle Ferrocarril, de carácter residencial y comercial. Predominan bloques de viviendas de tamaño medio y población trabajadora. La proximidad a la estación de Palos de la Frontera (Línea 3) y a Atocha genera un perfil de comprador inversor y de familias que buscan buena comunicación.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0207",
+    "slug": "atocha",
+    "nombre": "Atocha",
+    "distrito": "arganzuela",
+    "precioMedio": null,
+    "alquilerM2": null,
+    "variacionAnual": null,
+    "descripcion": "Barrio pequeño alrededor de la estación de Puerta de Atocha y del Paseo de las Delicias. Mezcla de edificios residenciales antiguos y oficinas asociadas al nudo ferroviario. El perfil comprador lo componen inversores y profesionales que valoran la cercanía a las estaciones AVE y Cercanías, así como a museos del eje Prado‑Recoletos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0301",
+    "slug": "pacifico",
+    "nombre": "Pacífico",
+    "distrito": "retiro",
+    "precioMedio": 6770,
+    "alquilerM2": 22,
+    "variacionAnual": null,
+    "descripcion": "Pacífico es un barrio consolidado con edad media de 47,1 años y un 9,5 % de población extranjera. Su parque residencial se compone de pisos de tamaño medio en edificios de posguerra y la demanda procede de familias y profesionales que buscan proximidad a Atocha y buenas comunicaciones.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0302",
+    "slug": "adelfas",
+    "nombre": "Adelfas",
+    "distrito": "retiro",
+    "precioMedio": 6373,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Adelfas presenta una edad media de 44,7 años y alrededor del 7,4 % de residentes extranjeros. El barrio cuenta con bloques de vivienda de los años 50‑70 y algunas promociones recientes; la demanda proviene de parejas jóvenes y familias que buscan precios más asequibles que en el centro y buena conexión con la M‑30.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0303",
+    "slug": "estrella",
+    "nombre": "Estrella",
+    "distrito": "retiro",
+    "precioMedio": 7771,
+    "alquilerM2": 20,
+    "variacionAnual": null,
+    "descripcion": "Estrella es un barrio residencial con edad media de 48,2 años y cerca de un 14,2 % de población extranjera. Predominan viviendas construidas en los años 60‑70 de tamaño medio y la demanda procede de familias y personas mayores que valoran su tranquilidad y cercanía al parque de Roma y al eje Doctor Esquerdo.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0304",
+    "slug": "ibiza",
+    "nombre": "Ibiza",
+    "distrito": "retiro",
+    "precioMedio": 10192,
+    "alquilerM2": 23,
+    "variacionAnual": null,
+    "descripcion": "Ibiza, con edad media de 46,2 años y un 7,2 % de población extranjera, se caracteriza por edificios residenciales de tamaño mediano y pequeño construidos a mediados del siglo XX. Su proximidad al Parque del Retiro y a hospitales como el Gregorio Marañón atrae a profesionales sanitarios y familias de ingresos medios‑altos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0305",
+    "slug": "los-jeronimos",
+    "nombre": "Los Jerónimos",
+    "distrito": "retiro",
+    "precioMedio": 9722,
+    "alquilerM2": 24,
+    "variacionAnual": null,
+    "descripcion": "Los Jerónimos es el barrio más exclusivo del distrito; su edad media ronda los 47,4 años y la población extranjera es del 12 %. El parque residencial está formado por edificios históricos y viviendas de lujo cercanas al parque del Retiro y a museos del Prado y Reina Sofía; los compradores son patrimonios altos y extranjeros que buscan localización prime.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0306",
+    "slug": "nino-jesus",
+    "nombre": "Niño Jesús",
+    "distrito": "retiro",
+    "precioMedio": 8543,
+    "alquilerM2": 23,
+    "variacionAnual": null,
+    "descripcion": "Niño Jesús es un barrio residencial con edad media de 45,9 años y una de las proporciones más altas de residentes extranjeros del distrito (15,6 %). Con viviendas de tamaño medio y algunas cooperativas, es apreciado por familias con niños por su cercanía al parque del Retiro y al hospital infantil.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0401",
+    "slug": "recoletos",
+    "nombre": "Recoletos",
+    "distrito": "salamanca",
+    "precioMedio": 11229,
+    "alquilerM2": 25,
+    "variacionAnual": -9.81,
+    "descripcion": "Área céntrica con alto nivel de renta; población de 15 846 habitantes con edad media de 45,5 años y 18,2 % de residentes extranjeros. Viviendas señoriales y rehabilitadas atraen a ejecutivos y compradores internacionales.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0402",
+    "slug": "goya",
+    "nombre": "Goya",
+    "distrito": "salamanca",
+    "precioMedio": 11445,
+    "alquilerM2": 24,
+    "variacionAnual": 17.6,
+    "descripcion": "Barrio denso de casi 29 945 habitantes, edad media de 45,7 años y 15,1 % de población extranjera. Edificios de mediados del siglo XX y comercios atraen a familias de clase media y profesionales.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0403",
+    "slug": "fuente-del-berro",
+    "nombre": "Fuente del Berro",
+    "distrito": "salamanca",
+    "precioMedio": 8769,
+    "alquilerM2": 23,
+    "variacionAnual": 25.97,
+    "descripcion": "Barrio residencial junto al parque Quinta del Berro con 21 249 habitantes. Edad media de 46,2 años y 13 % de población extranjera; viviendas de tamaño medio y ambiente familiar.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0404",
+    "slug": "guindalera",
+    "nombre": "Guindalera",
+    "distrito": "salamanca",
+    "precioMedio": 7613,
+    "alquilerM2": 23,
+    "variacionAnual": 20.74,
+    "descripcion": "Zona residencial con 42 306 habitantes y edad media de 46 años; 11,5 % de residentes extranjeros. Viviendas de primera mitad del siglo XX, familias jóvenes y rentas medias forman la base social.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0405",
+    "slug": "lista",
+    "nombre": "Lista",
+    "distrito": "salamanca",
+    "precioMedio": 11263,
+    "alquilerM2": 25,
+    "variacionAnual": 14.25,
+    "descripcion": "Barrio de 21 211 habitantes con edad media de 45,3 años y 15,1 % de extranjeros. Predominan pisos de los años 50 70 con pequeños comercios y servicios; atrae a profesionales jóvenes y familias con buen nivel adquisitivo.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0406",
+    "slug": "castellana",
+    "nombre": "Castellana",
+    "distrito": "salamanca",
+    "precioMedio": 12102,
+    "alquilerM2": 26,
+    "variacionAnual": 7.63,
+    "descripcion": "Barrio exclusivo en torno al Paseo de la Castellana con 17 297 habitantes, edad media de 44,6 años y 18 % de población extranjera. Alta concentración de oficinas y viviendas modernas atrae a directivos y expatriados.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0501",
+    "slug": "el-viso",
+    "nombre": "El Viso",
+    "distrito": "chamartin",
+    "precioMedio": 10217,
+    "alquilerM2": 24,
+    "variacionAnual": 14.2,
+    "descripcion": "Zona residencial de alto poder adquisitivo con unas 17.400 personas y unas 2.010 de origen extranjero (≈11,5 %). Predominan chalets y viviendas unifamiliares construidas en los años 1940‑60, ocupadas por familias con alto nivel socioeconómico. El parque de vivienda es limitado y muy demandado por compradores nacionales e internacionales.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0502",
+    "slug": "prosperidad",
+    "nombre": "Prosperidad",
+    "distrito": "chamartin",
+    "precioMedio": 7444,
+    "alquilerM2": 23,
+    "variacionAnual": 18.1,
+    "descripcion": "Barrio denso y heterogéneo con unas 36.940 personas y 4.002 extranjeros (≈10,8 %). Predominan edificios de viviendas colectivas de los años 1950‑70 con locales comerciales en planta baja, ocupados por familias de clase media y profesionales jóvenes. Su parque residencial ofrece pisos de tamaño medio y precios relativamente más asequibles dentro del distrito.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0503",
+    "slug": "ciudad-jardin",
+    "nombre": "Ciudad Jardín",
+    "distrito": "chamartin",
+    "precioMedio": 7825,
+    "alquilerM2": 23,
+    "variacionAnual": 10.3,
+    "descripcion": "Barrio residencial de 18.893 habitantes con 2.331 extranjeros (≈12,3 %). Se caracteriza por bloques de viviendas de tamaño medio y algunas casas ajardinadas, junto a colegios y equipamientos. Es apreciado por familias que buscan tranquilidad y proximidad a calles como López de Hoyos y Padre Claret.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0504",
+    "slug": "hispanoamerica",
+    "nombre": "Hispanoamérica",
+    "distrito": "chamartin",
+    "precioMedio": 8478,
+    "alquilerM2": 23,
+    "variacionAnual": 17.4,
+    "descripcion": "Área de alto nivel socioeconómico con 32.042 habitantes y 2.511 extranjeros (≈7,8 %). Se extiende en torno al Paseo de la Castellana y el estadio Santiago Bernabéu; predominan torres de viviendas de los años 1960‑80 y oficinas. Los compradores son ejecutivos y familias con alto poder adquisitivo.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0505",
+    "slug": "nueva-espana",
+    "nombre": "Nueva España",
+    "distrito": "chamartin",
+    "precioMedio": 8611,
+    "alquilerM2": 23,
+    "variacionAnual": 18.5,
+    "descripcion": "Barrio mixto de 25.015 habitantes con 2.396 extranjeros (≈9,6 %). Presenta bloques de viviendas y oficinas próximos a Plaza de Castilla y al complejo financiero Cuatro Torres. Los compradores son familias y profesionales que buscan proximidad a centros de negocios y buenas comunicaciones.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0506",
+    "slug": "castilla",
+    "nombre": "Castilla",
+    "distrito": "chamartin",
+    "precioMedio": 7634,
+    "alquilerM2": 22,
+    "variacionAnual": 10.9,
+    "descripcion": "El barrio más septentrional de Chamartín cuenta con 17.228 habitantes y 1.623 extranjeros (≈9,4 %). Se compone de bloques residenciales de diversas épocas junto a oficinas y comercios cercanos a la estación de Chamartín y el intercambiador de Plaza de Castilla. La población es diversa, con profesionales jóvenes que valoran la conectividad.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0601",
+    "slug": "bellas-vistas",
+    "nombre": "Bellas Vistas",
+    "distrito": "tetuan",
+    "precioMedio": 5987,
+    "alquilerM2": 23,
+    "variacionAnual": 25.77,
+    "descripcion": "Barrio popular con viviendas mayoritariamente anteriores a 1960 y apartamentos de pequeño tamaño. La población es diversa, predominan familias jóvenes e inmigrantes y muchos residentes son inquilinos. El parque de viviendas es antiguo y la modernización avanza lentamente.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0602",
+    "slug": "cuatro-caminos",
+    "nombre": "Cuatro Caminos",
+    "distrito": "tetuan",
+    "precioMedio": 7492,
+    "alquilerM2": 22,
+    "variacionAnual": 3.25,
+    "descripcion": "Zona mixta de oficinas y vivienda junto al distrito financiero de AZCA. Predominan edificios de los años setenta y ochenta y apartamentos de tamaño medio ocupados por profesionales jóvenes. La demanda se centra en viviendas de gama media-alta cercanas a la Castellana.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0603",
+    "slug": "castillejos",
+    "nombre": "Castillejos",
+    "distrito": "tetuan",
+    "precioMedio": 7130,
+    "alquilerM2": 22,
+    "variacionAnual": 12.56,
+    "descripcion": "Barrio pegado al Paseo de la Castellana con viviendas de los años sesenta y setenta y bloques más recientes cerca de Cuzco. La población es de clase media-alta y abundan compradores que buscan proximidad a oficinas y buena comunicación. La oferta de vivienda es relativamente limitada.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0604",
+    "slug": "almenara",
+    "nombre": "Almenara",
+    "distrito": "tetuan",
+    "precioMedio": 5662,
+    "alquilerM2": 23,
+    "variacionAnual": 38.58,
+    "descripcion": "La Ventilla‑Almenara es una zona tradicionalmente obrera con viviendas de los años sesenta y parque de viviendas público y privado. La población es diversa con familias y migrantes y la densidad es alta. En los últimos años se desarrolla un plan integral para mejorar parques y accesibilidad.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0605",
+    "slug": "valdeacederas",
+    "nombre": "Valdeacederas",
+    "distrito": "tetuan",
+    "precioMedio": 5908,
+    "alquilerM2": 22,
+    "variacionAnual": 16.16,
+    "descripcion": "Barrio residencial al noroeste del distrito con viviendas de media altura de los años cincuenta y sesenta y algunas promociones recientes. La población es de clase trabajadora y familias jóvenes y hay una elevada proporción de alquileres. La zona combina pequeños comercios con zonas verdes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0606",
+    "slug": "berruguete",
+    "nombre": "Berruguete",
+    "distrito": "tetuan",
+    "precioMedio": 5861,
+    "alquilerM2": 21,
+    "variacionAnual": 23.46,
+    "descripcion": "Zona residencial tranquila con edificios de baja altura de las décadas de 1950 y 1960 y un tejido comercial tradicional. La población es mayoritariamente local con muchas familias que llevan años en el barrio. La oferta de vivienda es variada, con pisos antiguos y algunos proyectos de rehabilitación.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0701",
+    "slug": "gaztambide",
+    "nombre": "Gaztambide",
+    "distrito": "chamberi",
+    "precioMedio": 7797,
+    "alquilerM2": 24,
+    "variacionAnual": 26.54,
+    "descripcion": "Barrio eminentemente residencial con mezcla de clases medias y estudiantes por la proximidad al intercambiador de Moncloa y la Universidad Complutense. Las viviendas son mayoritariamente pisos de mediados del siglo XX en edificios de varias alturas y algunos bloques modernos. Al igual que el conjunto de Chamberí, presenta un envejecimiento poblacional elevado y población inmigrante dedicada a servicios de cuidados.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0702",
+    "slug": "arapiles",
+    "nombre": "Arapiles",
+    "distrito": "chamberi",
+    "precioMedio": 8958,
+    "alquilerM2": 25,
+    "variacionAnual": 14.14,
+    "descripcion": "Zona consolidada con población de clase media y alta, viviendas en edificios clásicos del siglo XIX y XX y calles comerciales. La presencia de centros educativos y de ocio atrae tanto a familias como a jóvenes. Se observa el envejecimiento poblacional característico de Chamberí y una notable presencia de población extranjera dedicada al cuidado de mayores y al servicio doméstico.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0703",
+    "slug": "trafalgar",
+    "nombre": "Trafalgar",
+    "distrito": "chamberi",
+    "precioMedio": 9514,
+    "alquilerM2": 25,
+    "variacionAnual": 8.88,
+    "descripcion": "Barrio céntrico con calles comerciales y edificios tradicionales rehabilitados. Alberga la plaza de Olavide y zonas peatonales que atraen a familias jóvenes y profesionales. Como el resto de Chamberí, combina viviendas señoriales con pisos interiores más económicos y registra población envejecida junto a nuevos residentes extranjeros.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0704",
+    "slug": "almagro",
+    "nombre": "Almagro",
+    "distrito": "chamberi",
+    "precioMedio": 10914,
+    "alquilerM2": 25,
+    "variacionAnual": -1.28,
+    "descripcion": "Área con las viviendas más exclusivas del distrito; abundan palacetes y edificios modernistas ocupados por embajadas y sedes corporativas. La población es de alto poder adquisitivo y existe un parque de viviendas antiguo pero bien conservado. El envejecimiento demográfico y la presencia de personal de servicio extranjero son rasgos comunes de Chamberí.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0705",
+    "slug": "rios-rosas",
+    "nombre": "Ríos Rosas",
+    "distrito": "chamberi",
+    "precioMedio": 9195,
+    "alquilerM2": 23,
+    "variacionAnual": 15.46,
+    "descripcion": "Barrio bien comunicado próximo al centro financiero de AZCA y al Paseo de la Castellana, con viviendas de tamaño medio en edificios de los años 60 y 70. La población es de profesionales de nivel adquisitivo medio–alto y se observa el envejecimiento general del distrito, con presencia de trabajadores extranjeros en el sector servicios. Las zonas verdes como el parque Enrique Herreros mejoran la calidad de vida.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0706",
+    "slug": "vallehermoso",
+    "nombre": "Vallehermoso",
+    "distrito": "chamberi",
+    "precioMedio": 8394,
+    "alquilerM2": 22,
+    "variacionAnual": 14.17,
+    "descripcion": "Barrio residencial con mezcla de edificios de mediados del siglo XX y promociones recientes. La cercanía al complejo deportivo de Vallehermoso y a varios hospitales atrae a familias jóvenes y profesionales. Presenta envejecimiento poblacional y creciente presencia de residentes extranjeros que trabajan en servicios de cuidado, acorde con la tendencia general de Chamberí.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0801",
+    "slug": "el-pardo",
+    "nombre": "El Pardo",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": 5642,
+    "alquilerM2": 20,
+    "variacionAnual": null,
+    "descripcion": "Pequeño núcleo histórico enclavado en el monte de El Pardo con pocas viviendas y un parque residencial compuesto por casas unifamiliares y adosadas. La población es reducida y de renta alta, con compradores vinculados a la Administración y familias que buscan tranquilidad y entorno natural. La oferta es escasa y está condicionada por la protección medioambiental del monte.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0802",
+    "slug": "fuentelarreina",
+    "nombre": "Fuentelarreina",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": 5642,
+    "alquilerM2": 20,
+    "variacionAnual": null,
+    "descripcion": "Barrio residencial de alto poder adquisitivo junto a Puerta de Hierro, con urbanizaciones cerradas y chalets rodeados de pinos. La población se compone de familias acomodadas y profesionales que buscan privacidad y proximidad al club de golf y la Universidad Complutense. La oferta de vivienda es escasa y el parque se mantiene en buen estado.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0803",
+    "slug": "penagrande",
+    "nombre": "Peñagrande",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": 5574,
+    "alquilerM2": 21,
+    "variacionAnual": -5.4,
+    "descripcion": "Área residencial de los años sesenta y setenta con bloques de altura media, viviendas protegidas y una población de clase media y mayores. Tiene buena comunicación por metro (líneas 7 y 9) y autobús, además de proximidad a centros comerciales y sanitarios. El parque de viviendas es antiguo y requiere reformas periódicas.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0804",
+    "slug": "pilar",
+    "nombre": "Pilar",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": 5526,
+    "alquilerM2": 22,
+    "variacionAnual": 8.4,
+    "descripcion": "Barrio densamente poblado desarrollado en los años sesenta en torno al centro comercial La Vaguada. Cuenta con torres de viviendas de protección oficial y un parque residencial de clase media con numerosa población mayor y presencia creciente de familias inmigrantes. Dispone de servicios completos, colegios, comercio y varias líneas de metro y autobús.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0805",
+    "slug": "la-paz",
+    "nombre": "La Paz",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": 5787,
+    "alquilerM2": 18,
+    "variacionAnual": null,
+    "descripcion": "Barrio constituido en torno al hospital universitario La Paz y al complejo de viviendas sociales de los años setenta. Cuenta con bloques de gran altura y población de clase media y familias de trabajadores del hospital. Dispone de centro comercial La Vaguada, acceso al metro (Begoña) y a la estación de Chamartín mediante autobuses.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0806",
+    "slug": "valverde",
+    "nombre": "Valverde",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": 4353,
+    "alquilerM2": 19,
+    "variacionAnual": -5.6,
+    "descripcion": "Barrio heterogéneo que engloba el casco histórico de Fuencarral y urbanizaciones recientes como Tres Olivos. Conviven viviendas unifamiliares antiguas con bloques de pisos de los años noventa y recientes promociones. La población es de clase media y familias jóvenes atraídas por precios moderados y la cercanía a la sierra. El barrio cuenta con estación de Cercanías (C‑4) y rápido acceso por la M‑607.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0807",
+    "slug": "mirasierra",
+    "nombre": "Mirasierra",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": 5642,
+    "alquilerM2": 20,
+    "variacionAnual": null,
+    "descripcion": "Barrio residencial de renta alta con urbanizaciones cerradas, chalets y bloques de lujo rodeados de zonas verdes. La población está formada por familias acomodadas y profesionales que buscan tranquilidad y servicios de calidad. Cuenta con colegios privados, instalaciones deportivas y buena conexión con la M‑40 y la línea 9 de metro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0808",
+    "slug": "el-goloso",
+    "nombre": "El Goloso",
+    "distrito": "fuencarral-el-pardo",
+    "precioMedio": null,
+    "alquilerM2": null,
+    "variacionAnual": null,
+    "descripcion": "Área periférica con presencia dominante de la base militar El Goloso y escasa urbanización residencial. Hay viviendas unifamiliares dispersas y servicios limitados; la mayor parte del suelo está ocupado por instalaciones del Ejército y áreas logísticas. La población es muy reducida y vinculada a la actividad militar y agroindustrial.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0901",
+    "slug": "casa-de-campo",
+    "nombre": "Casa de Campo",
+    "distrito": "moncloa-aravaca",
+    "precioMedio": 6633,
+    "alquilerM2": 24,
+    "variacionAnual": 19.77,
+    "descripcion": "Zona residencial de baja densidad junto al parque Casa de Campo, con viviendas unifamiliares y bloques de media altura. Predomina población de alto poder adquisitivo y familias que valoran el entorno verde y la cercanía al río; la oferta de viviendas es limitada y se compone principalmente de inmuebles de segunda mano.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0902",
+    "slug": "arguelles",
+    "nombre": "Argüelles",
+    "distrito": "moncloa-aravaca",
+    "precioMedio": 9160,
+    "alquilerM2": 24,
+    "variacionAnual": 30.57,
+    "descripcion": "Barrio céntrico lindando con Plaza de España y Moncloa, compuesto por edificios de principios del siglo XX con pisos de 2‑3 dormitorios y locales comerciales. Su población mezcla familias con nivel adquisitivo medio‑alto, jóvenes profesionales y estudiantes universitarios que buscan proximidad a la Universidad Complutense y buenas conexiones de metro y autobús.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0903",
+    "slug": "ciudad-universitaria",
+    "nombre": "Ciudad Universitaria",
+    "distrito": "moncloa-aravaca",
+    "precioMedio": 5726,
+    "alquilerM2": 22,
+    "variacionAnual": 35.1,
+    "descripcion": "Barrio dominado por los campus de la Universidad Complutense y Politécnica, con grandes equipamientos educativos y espacios verdes. La oferta residencial es escasa y se concentra en residencias de estudiantes, apartamentos de los años 70 y algunas viviendas unifamiliares; la población se compone mayoritariamente de estudiantes y personal universitario.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0904",
+    "slug": "valdezarza",
+    "nombre": "Valdezarza",
+    "distrito": "moncloa-aravaca",
+    "precioMedio": 5276,
+    "alquilerM2": 20,
+    "variacionAnual": 25.79,
+    "descripcion": "Barrio residencial en la ladera norte de Moncloa, formado por bloques de viviendas de los años 50 y 60 y urbanizaciones de tamaño medio. Su población está compuesta por familias de ingresos medios y personas mayores; dispone de comercios de proximidad, colegios y zonas ajardinadas, con buena conexión por autobús y acceso a la M‑30.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0905",
+    "slug": "valdemarin",
+    "nombre": "Valdemarín",
+    "distrito": "moncloa-aravaca",
+    "precioMedio": 6340,
+    "alquilerM2": 23,
+    "variacionAnual": 20.63,
+    "descripcion": "Área exclusiva y de baja densidad junto a la autovía A‑6, con chalés aislados, urbanizaciones de lujo y grandes parcelas. Sus residentes son familias de alto poder adquisitivo y expatriados que buscan privacidad, seguridad y proximidad al centro y al monte del Pilar; la oferta de vivienda es muy limitada y de alta gama.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0906",
+    "slug": "el-plantio",
+    "nombre": "El Plantío",
+    "distrito": "moncloa-aravaca",
+    "precioMedio": 7359,
+    "alquilerM2": 23,
+    "variacionAnual": 23.85,
+    "descripcion": "Zona residencial suburbana al oeste del distrito, caracterizada por chalés pareados y pequeñas urbanizaciones rodeadas de pinares. Predominan familias acomodadas y profesionales que valoran la tranquilidad y los servicios educativos cercanos; la oferta de alquiler es reducida y la vivienda en venta suele estar en manos de particulares.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "0907",
+    "slug": "aravaca",
+    "nombre": "Aravaca",
+    "distrito": "moncloa-aravaca",
+    "precioMedio": 6098,
+    "alquilerM2": 18,
+    "variacionAnual": 7.73,
+    "descripcion": "Área residencial heterogénea con bloques de pisos en la zona de la estación y urbanizaciones de chalés y adosados en el entorno de Valdemarín y El Plantío. Vive una población de familias y profesionales de ingresos medios y altos que valoran las buenas comunicaciones por Cercanías y autobús, la oferta educativa y la proximidad a zonas verdes como el Monte del Pilar.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1001",
+    "slug": "los-carmenes",
+    "nombre": "Los Cármenes",
+    "distrito": "latina",
+    "precioMedio": 4116,
+    "alquilerM2": 18,
+    "variacionAnual": 8.09,
+    "descripcion": "Barrio residencial consolidado con unas 7.500 viviendas, en su mayoría bloques de pisos construidos en las décadas de 1960‑1970. La población ronda los 17.600 habitantes, con predominio de edades entre 50 y 65 años y clase media. La oferta inmobiliaria es sobre todo vivienda de segunda mano de 60‑80 m².",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1002",
+    "slug": "puerta-del-angel",
+    "nombre": "Puerta del Ángel",
+    "distrito": "latina",
+    "precioMedio": 4221,
+    "alquilerM2": 21,
+    "variacionAnual": 26.95,
+    "descripcion": "Barrio denso situado junto al río Manzanares con cerca de 20.300 viviendas, muchas de ellas anteriores a 1960. Residen unas 43.000 personas, predominan familias jóvenes de 36‑49 años y profesionales que buscan proximidad al centro. La oferta son pisos medianos en edificios sin ascensor.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1003",
+    "slug": "lucero",
+    "nombre": "Lucero",
+    "distrito": "latina",
+    "precioMedio": 3733,
+    "alquilerM2": 18,
+    "variacionAnual": 24.76,
+    "descripcion": "Área con unas 16.500 viviendas, construidas mayoritariamente en los años 60, y población de unas 36.000 personas con predominio de edades entre 50 y 65 años. Más del 60 % del suelo corresponde a parques como la Cuña Verde y Casa de Campo. Predominan pisos de tamaño medio y se percibe renovación progresiva.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1004",
+    "slug": "aluche",
+    "nombre": "Aluche",
+    "distrito": "latina",
+    "precioMedio": 3788,
+    "alquilerM2": 17,
+    "variacionAnual": 37.04,
+    "descripcion": "El barrio más poblado del distrito con unas 30.400 viviendas y cerca de 66.800 habitantes, buena parte de ellos mayores de 65 años. El parque de viviendas data de los años 60 y 70 y se complementa con zonas verdes extensas como el Parque de Las Cruces. La oferta son pisos amplios y de precio moderado.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1005",
+    "slug": "campamento",
+    "nombre": "Campamento",
+    "distrito": "latina",
+    "precioMedio": 3911,
+    "alquilerM2": 17,
+    "variacionAnual": 26.28,
+    "descripcion": "Barrio periférico con unas 8.600 viviendas y alrededor de 19.400 habitantes, muchos de ellos mayores de 65 años. El entorno cuenta con amplias zonas verdes (68 % del suelo) y viviendas de los años 1960‑1970, aunque conserva áreas militares y suelos en desuso.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1006",
+    "slug": "cuatro-vientos",
+    "nombre": "Cuatro Vientos",
+    "distrito": "latina",
+    "precioMedio": 3911,
+    "alquilerM2": null,
+    "variacionAnual": 26.28,
+    "descripcion": "Pequeño barrio con algo más de 1.300 habitantes y apenas 41 % de suelo urbanizado, rodeado de bases militares y el aeródromo de Cuatro Vientos. La oferta de vivienda es escasa y se compone de pisos antiguos y unifamiliares dispersos; la mayor parte del suelo es verde o de uso aeroportuario.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1007",
+    "slug": "aguilas",
+    "nombre": "Águilas",
+    "distrito": "latina",
+    "precioMedio": 3554,
+    "alquilerM2": 16,
+    "variacionAnual": 26.57,
+    "descripcion": "Barrio residencial con 23.200 viviendas y una población de unas 51.300 personas, con mayoría de residentes mayores de 65 años. Las viviendas son bloques de pisos de los años 60 y 70 con abundantes zonas verdes (54 % del suelo). Es una zona tranquila y de renta media.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1101",
+    "slug": "comillas",
+    "nombre": "Comillas",
+    "distrito": "carabanchel",
+    "precioMedio": 5191,
+    "alquilerM2": 22,
+    "variacionAnual": 33.69,
+    "descripcion": "Comillas alberga unos 23.466 residentes, con solo un 10,6 % de menores y un 22,5 % de mayores de 65 años; el 14,8 % son inmigrantes. El parque de viviendas está compuesto sobre todo por bloques de los años 60‑70 de tamaño medio, con alta densidad y escaso stock nuevo. El comprador típico son familias y pequeños inversores atraídos por la cercanía a Madrid Río.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1102",
+    "slug": "opanel",
+    "nombre": "Opañel",
+    "distrito": "carabanchel",
+    "precioMedio": 3984,
+    "alquilerM2": 20,
+    "variacionAnual": 7.47,
+    "descripcion": "Opañel tiene cerca de 35.513 habitantes y un perfil joven‑adulto: solo el 11,2 % son menores de 15 años y el 19,3 % mayores de 65; la población inmigrante alcanza el 20,1 %. El barrio combina edificios de los 50‑70 con naves industriales reconvertidas y dispone de acceso rápido a la M‑30 y Metro (líneas 6 y 11 en Plaza Elíptica). Los compradores son principalmente familias obreras y pequeños inversores que buscan viviendas asequibles cercanas al centro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1103",
+    "slug": "san-isidro",
+    "nombre": "San Isidro",
+    "distrito": "carabanchel",
+    "precioMedio": 3872,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Con unos 42.184 habitantes, San Isidro es uno de los barrios más poblados del distrito. El 12,2 % de la población es menor de 15 años y el 18,0 % mayor de 65; los inmigrantes representan el 18,5 %. Su parque residencial es heterogéneo, predominan bloques de los 60‑80 y viviendas del IVIMA. La demanda proviene de familias de clase media y trabajadores que buscan proximidad al centro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1104",
+    "slug": "vista-alegre",
+    "nombre": "Vista Alegre",
+    "distrito": "carabanchel",
+    "precioMedio": 3611,
+    "alquilerM2": 21,
+    "variacionAnual": 23.87,
+    "descripcion": "Vista Alegre es el barrio más poblado de Carabanchel (50.153 habitantes) con un 11,9 % de menores y un 21,2 % de mayores de 65 años; el 21,5 % son inmigrantes. Cuenta con la plaza de toros de Vistalegre y abundan viviendas de los años 50‑70 de tamaño medio; las nuevas promociones se concentran en el suroeste. La población es diversa: familias trabajadoras y nueva inmigración latinoamericana.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1105",
+    "slug": "puerta-bonita",
+    "nombre": "Puerta Bonita",
+    "distrito": "carabanchel",
+    "precioMedio": 3655,
+    "alquilerM2": 23,
+    "variacionAnual": 40.56,
+    "descripcion": "Puerta Bonita suma unos 38.781 habitantes; es un barrio relativamente joven con un 13,8 % de menores y solo un 16,3 % de mayores de 65 años, mientras que la inmigración alcanza el 22,3 %, la más alta del distrito. El parque de viviendas mezcla bloques de los años 60‑80 con nuevas promociones, y las calles se articulan alrededor de la plaza de Oporto. La zona atrae a familias jóvenes e inversores por sus precios moderados y buenas comunicaciones.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1106",
+    "slug": "buenavista",
+    "nombre": "Buenavista",
+    "distrito": "carabanchel",
+    "precioMedio": 3456,
+    "alquilerM2": 21,
+    "variacionAnual": 54.43,
+    "descripcion": "Buenavista es el barrio más extenso (51.040 habitantes) y el más joven: un 16,8 % son menores de 15 años y solo un 13,4 % tienen más de 65 años. La inmigración es relativamente baja (10,8 %) y existen numerosos bloques de VPO y viviendas de los años 90 y 2000 con superficies amplias. El público comprador son familias que buscan espacio a precios moderados.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1107",
+    "slug": "abrantes",
+    "nombre": "Abrantes",
+    "distrito": "carabanchel",
+    "precioMedio": 3512,
+    "alquilerM2": 21,
+    "variacionAnual": 11.35,
+    "descripcion": "Abrantes cuenta con 33.269 habitantes. El 14,2 % son menores de 15 años y el 16,8 % mayores de 65, mientras que la inmigración asciende al 18,9 %. El barrio se extiende alrededor del parque Emperatriz María de Austria y combina torres de los años 70 con edificios de protección oficial. La demanda proviene de familias y trabajadores que buscan precios asequibles.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1201",
+    "slug": "orcasitas",
+    "nombre": "Orcasitas",
+    "distrito": "usera",
+    "precioMedio": 3308,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio obrero con mayoría de viviendas de protección oficial de los años 1970. La renta media por persona (≈11.300 €) está por debajo de la media de la ciudad y la población está envejecida (19 % mayores de 65 años) y con baja presencia de inmigrantes (8,3 %). La demanda procede de familias trabajadoras y compradores primerizos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1202",
+    "slug": "orcasur",
+    "nombre": "Orcasur",
+    "distrito": "usera",
+    "precioMedio": 2480,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Zona de vivienda protegida próxima al hospital 12 de Octubre con renta media (≈9.700 €) inferior a la ciudad y presencia notable de inmigración (17,4 %). La población es joven y predominan familias trabajadoras.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1203",
+    "slug": "san-fermin",
+    "nombre": "San Fermín",
+    "distrito": "usera",
+    "precioMedio": 3146,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio situado al sur junto al río Manzanares, con renta media (≈10.100 €) inferior a la media de Madrid y un 17,6 % de población inmigrante. Cuenta con viviendas sociales y nuevas promociones, población joven y familias con bajos ingresos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1204",
+    "slug": "almendrales",
+    "nombre": "Almendrales",
+    "distrito": "usera",
+    "precioMedio": 3990,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio denso y bien comunicado junto a Legazpi y Madrid Río, con renta media (≈10.600 €) inferior a la media de la ciudad y un elevado porcentaje de inmigrantes (25,3 %). La población es joven y la oferta de vivienda es variada pero envejecida.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1205",
+    "slug": "moscardo",
+    "nombre": "Moscardó",
+    "distrito": "usera",
+    "precioMedio": 4101,
+    "alquilerM2": 23,
+    "variacionAnual": null,
+    "descripcion": "Zona residencial consolidada junto a la estación de Usera y al paseo de Santa María de la Cabeza. Ingreso medio por persona (≈10.800 €) bajo respecto a Madrid y con alta proporción de población inmigrante (25,6 %). Buenas comunicaciones y oferta de servicios atraen a inquilinos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1206",
+    "slug": "zofio",
+    "nombre": "Zofío",
+    "distrito": "usera",
+    "precioMedio": 3603,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio de origen industrial con viviendas de los años 1960‑70. La renta media (≈10.000 €) es baja y la proporción de población inmigrante es elevada (24,3 %). Predominan familias jóvenes y trabajadores, con escasa obra nueva.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1207",
+    "slug": "pradolongo",
+    "nombre": "Pradolongo",
+    "distrito": "usera",
+    "precioMedio": 3261,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio al sur del distrito con el gran parque de Pradolongo como pulmón verde. Tiene la renta media más baja del distrito (≈8.400 €) y la mayor proporción de población inmigrante (34,8 %), con un parque de vivienda de protección oficial y familias jóvenes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1301",
+    "slug": "entrevias",
+    "nombre": "Entrevías",
+    "distrito": "puente-de-vallecas",
+    "precioMedio": 2837,
+    "alquilerM2": 22,
+    "variacionAnual": null,
+    "descripcion": "Barrio popular con abundante vivienda protegida. Forma parte de Puente de Vallecas, un distrito con 91.319 habitantes, edad media de 43 años, renta per cápita de 23.577 € y paro del 14,65 %. La zona combina bloques de vivienda social levantados a partir de los años 50 y promociones recientes, con alta presencia de hogares trabajadores e inmigrantes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1302",
+    "slug": "san-diego",
+    "nombre": "San Diego",
+    "distrito": "puente-de-vallecas",
+    "precioMedio": 3328,
+    "alquilerM2": 24,
+    "variacionAnual": 3.15,
+    "descripcion": "Barrio densamente poblado con mezcla de edificios de los años 1960–1980 y bloques más recientes. Como el resto del distrito, San Diego se integra en una zona con 91.319 habitantes, edad media 43 años y renta per cápita de 23.577 €. La población es mayoritariamente trabajadora y el barrio se caracteriza por su oferta comercial de proximidad y buena comunicación por la avenida de la Albufera.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1303",
+    "slug": "palomeras-bajas",
+    "nombre": "Palomeras Bajas",
+    "distrito": "puente-de-vallecas",
+    "precioMedio": 3162,
+    "alquilerM2": 22,
+    "variacionAnual": 51.2,
+    "descripcion": "Barrio residencial con un alto peso de zonas verdes: el 41 % del espacio público son áreas verdes y la mayoría de las viviendas se construyeron entre 1990 y 1999. La población ronda los 40.525 habitantes, predominando edades de 50 a 65 años. Comparte el perfil social del distrito (renta per cápita de 23.577 € y paro 14,65 %) y ofrece viviendas de tamaño medio con numerosos parques y colegios.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1304",
+    "slug": "palomeras-sureste",
+    "nombre": "Palomeras Sureste",
+    "distrito": "puente-de-vallecas",
+    "precioMedio": 3522,
+    "alquilerM2": 22,
+    "variacionAnual": 24.5,
+    "descripcion": "Zona residencial con grandes avenidas y urbanizaciones de los años 1980–2000. Al igual que el distrito, la población tiene 43 años de edad media y renta per cápita de 23.577 €. Se caracteriza por amplias zonas escolares, parques y bloques de 4–7 alturas que atraen a familias de clase media con mayor poder adquisitivo dentro de Puente de Vallecas.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1305",
+    "slug": "portazgo",
+    "nombre": "Portazgo",
+    "distrito": "puente-de-vallecas",
+    "precioMedio": 3316,
+    "alquilerM2": 22,
+    "variacionAnual": 18.18,
+    "descripcion": "Barrio muy bien comunicado por la línea 1 del Metro. En el entorno del Plan Integral de Barrio 'Triángulo del Agua' reside una población joven: el 50,9 % tiene entre 30 y 64 años y el 31,8 % es menor de 30 años; la renta media del sector era de unos 23.345 € y la tasa de desempleo alcanzaba el 14,4 % en 2018. El barrio combina bloques de los años 60 con urbanizaciones más recientes y ofrece abundantes equipamientos y centros educativos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1306",
+    "slug": "numancia",
+    "nombre": "Numancia",
+    "distrito": "puente-de-vallecas",
+    "precioMedio": 3498,
+    "alquilerM2": 23,
+    "variacionAnual": 17.15,
+    "descripcion": "Barrio consolidado junto a la M-30 y el cerro del Tío Pío. Cuenta con un parque de viviendas heterogéneo: bloques de 4 a 7 alturas de las décadas de 1950 a 1980 y algunas promociones más recientes. Comparte el perfil socioeconómico del distrito de Puente de Vallecas (91.319 habitantes, edad media 43 años, renta per cápita 23.577 €, paro 14,65 %). La proximidad a la M-30 y a la Línea 1 del Metro atrae a inquilinos que buscan buena comunicación.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1401",
+    "slug": "pavones",
+    "nombre": "Pavones",
+    "distrito": "moratalaz",
+    "precioMedio": 4421,
+    "alquilerM2": 19,
+    "variacionAnual": 19.81,
+    "descripcion": "Barrio residencial con unos 9.200 habitantes. El 27 % de su población tiene más de 65 años y sólo un 10 % son menores de 15 años, lo que refleja un parque de viviendas de los años 70 ocupado por propietarios envejecidos y familias de ingresos moderados; el 7,5 % son extranjeros. La renta media per cápita (13.960 €) está por debajo de la media de Moratalaz y abundan pisos de 3 dormitorios en bloques de altura media.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1402",
+    "slug": "horcajo",
+    "nombre": "Horcajo",
+    "distrito": "moratalaz",
+    "precioMedio": 4421,
+    "alquilerM2": 19,
+    "variacionAnual": 19.81,
+    "descripcion": "Con apenas 6.400 residentes, Horcajo es el barrio más pequeño del distrito y el más joven (12,8 % de menores de 15 años y solo 12,4 % de mayores de 65 años). Posee el nivel educativo más alto del distrito (44,9 % de adultos con estudios universitarios) y una renta per cápita de 17.103 €, por encima de la media. El parque residencial está formado por bloques de viviendas de los años 80 y algunas promociones recientes cerca de la M‑40.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1403",
+    "slug": "marroquina",
+    "nombre": "Marroquina",
+    "distrito": "moratalaz",
+    "precioMedio": 4918,
+    "alquilerM2": 19,
+    "variacionAnual": 19.81,
+    "descripcion": "Marroquina es el núcleo más poblado del distrito (26.378 habitantes) y uno de los más envejecidos: 29,5 % de su población tiene más de 65 años y solo un 9,4 % son menores de 15. El nivel socioeconómico es relativamente alto (renta per cápita 17.722 € y 38,2 % de universitarios) y el parque de viviendas se compone de bloques de los años 60 y 70 bien conectados por las avenidas de Moratalaz.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1404",
+    "slug": "media-legua",
+    "nombre": "Media Legua",
+    "distrito": "moratalaz",
+    "precioMedio": 4557,
+    "alquilerM2": 19,
+    "variacionAnual": 19.81,
+    "descripcion": "Con 17.787 habitantes, Media Legua combina bloques de viviendas de los 70 con áreas verdes como el parque de La Elipa. La población está envejecida (28,6 % mayores de 65) y la renta per cápita (15.706 €) es media. El barrio atrae a familias que buscan pisos amplios con zonas deportivas cercanas y acceso a la M‑30.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1405",
+    "slug": "fontarron",
+    "nombre": "Fontarrón",
+    "distrito": "moratalaz",
+    "precioMedio": 3767,
+    "alquilerM2": 19,
+    "variacionAnual": 19.81,
+    "descripcion": "Fontarrón, con unos 18.000 habitantes, es el barrio más diverso: un 13,6 % de sus residentes son extranjeros y la renta per cápita (12.452 €) es la más baja del distrito. La población es relativamente joven (12 % menores de 15 años, 22,7 % mayores de 65) y predomina un parque de viviendas sencillas de los 70 que atrae a familias obreras y hogares inmigrantes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1406",
+    "slug": "vinateros",
+    "nombre": "Vinateros",
+    "distrito": "moratalaz",
+    "precioMedio": 4742,
+    "alquilerM2": 19,
+    "variacionAnual": 19.81,
+    "descripcion": "Vinateros, con 17.329 habitantes, cuenta con un parque de viviendas de bloques lineales de los años 60 y 70. El 27 % de su población tiene más de 65 años y un 11,1 % son menores de 15; la renta per cápita se sitúa en 13.897 €. El barrio está bien comunicado por la línea 9 de Metro y concentra comercios locales.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1501",
+    "slug": "ventas",
+    "nombre": "Ventas",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 5306,
+    "alquilerM2": 21,
+    "variacionAnual": 25.23,
+    "descripcion": "Barrio predominantemente residencial de densidad alta con viviendas de los años 1950-1970. La renta neta media de los hogares es moderada (alrededor de 30.442 €) y la población es mayoritariamente de clase trabajadora. Predominan pisos pequeños y medianos y buena conexión por Metro y la M-30.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1502",
+    "slug": "pueblo-nuevo",
+    "nombre": "Pueblo Nuevo",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 4533,
+    "alquilerM2": 21,
+    "variacionAnual": 25.7,
+    "descripcion": "Zona densamente poblada con bloques de viviendas de mediados del siglo XX. Renta neta media de los hogares en torno a 32.028 €, con población mayoritariamente trabajadora y pisos de pequeño y mediano tamaño. Buen acceso a la calle de Alcalá y varias líneas de metro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1503",
+    "slug": "quintana",
+    "nombre": "Quintana",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 5205,
+    "alquilerM2": 19,
+    "variacionAnual": 30.8,
+    "descripcion": "Barrio residencial de densidad media con bloques de viviendas de mediados del siglo XX y renta media de 32.082 €. Las viviendas son mayoritariamente pisos de dos y tres habitaciones y está bien comunicado por la línea 5 de metro a lo largo de la calle de Alcalá.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1504",
+    "slug": "la-concepcion",
+    "nombre": "La Concepción",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 5805,
+    "alquilerM2": 21,
+    "variacionAnual": 32.63,
+    "descripcion": "Área residencial consolidada con bloques de los años 1950-60 y renta media de 37.233 €. Alberga instalaciones municipales como el Centro Deportivo Municipal La Concepción y colegios. Bien comunicada por la M‑30 y la línea 7 de metro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1505",
+    "slug": "san-pascual",
+    "nombre": "San Pascual",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 6453,
+    "alquilerM2": 23,
+    "variacionAnual": 16.25,
+    "descripcion": "Barrio denso con unos 11.960 habitantes (2017) y una alta densidad de 417 personas por hectárea. Predominan bloques de viviendas de los años 1960 con población envejecida y renta media baja (27.760–31.040 €), lo que lo sitúa entre los barrios más vulnerables del distrito.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1506",
+    "slug": "san-juan-bautista",
+    "nombre": "San Juan Bautista",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 6934,
+    "alquilerM2": 21,
+    "variacionAnual": -12.07,
+    "descripcion": "Área residencial de nivel socioeconómico alto (renta media 61.278 €) con viviendas unifamiliares, chalets adosados y algunas promociones modernas. Situada en torno a la calle Arturo Soria, ofrece buenas comunicaciones y servicios deportivos y educativos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1507",
+    "slug": "colina",
+    "nombre": "Colina",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 8729,
+    "alquilerM2": 22,
+    "variacionAnual": 25.43,
+    "descripcion": "Barriada de alto poder adquisitivo con renta media de 56.253 €. Predominan chalets y bloques modernos con escasa densidad y zonas ajardinadas. La cercanía a la M‑30 y la A‑2 proporciona buena accesibilidad y servicios exclusivos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1508",
+    "slug": "atalaya",
+    "nombre": "Atalaya",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 5547,
+    "alquilerM2": 21,
+    "variacionAnual": 23.48,
+    "descripcion": "Pequeño núcleo residencial de chalets adosados y viviendas unifamiliares con renta media muy alta (69.982 €). Goza de baja densidad y proximidad a la A‑2 y M‑30, aunque el entorno carece de comercios. Se caracteriza por viviendas amplias y un perfil de compradores acomodados.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1509",
+    "slug": "costillares",
+    "nombre": "Costillares",
+    "distrito": "ciudad-lineal",
+    "precioMedio": 6170,
+    "alquilerM2": 18,
+    "variacionAnual": 24.25,
+    "descripcion": "Zona septentrional del distrito también conocida como Pinar de Chamartín, con renta media alta (70.459 €). Presenta edificios modernos de gran altura y urbanizaciones de los años 1990‑2000, así como buenas comunicaciones por metro (líneas 1, 4 y ML1) y proximidad a la M‑11.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1601",
+    "slug": "palomas",
+    "nombre": "Palomas",
+    "distrito": "hortaleza",
+    "precioMedio": 5274,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio pequeño de 6.933 habitantes con un parque residencial mixto de urbanizaciones modernas y viviendas unifamiliares. La renta media es alta y la edad media ronda los 41 años. La proximidad a las autopistas M‑40 y A‑2 aísla parte del barrio y condiciona la movilidad.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1602",
+    "slug": "piovera",
+    "nombre": "Piovera",
+    "distrito": "hortaleza",
+    "precioMedio": 5274,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Área residencial de 14.948 habitantes con viviendas unifamiliares de lujo y urbanizaciones exclusivas. Los ingresos familiares superan la media de la ciudad y la edad media es de unos 41,7 años. El barrio linda con el parque Juan Carlos I y tiene acceso rápido a la M‑40 y A‑2.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1603",
+    "slug": "canillas",
+    "nombre": "Canillas",
+    "distrito": "hortaleza",
+    "precioMedio": 4770,
+    "alquilerM2": 21,
+    "variacionAnual": 2.86,
+    "descripcion": "Con 39.708 habitantes y una edad media de 48,2 años, Canillas ofrece viviendas en bloques de los años 1970 y promociones de cooperativas. Es un barrio residencial de clase media con buena dotación de comercios y colegios y acceso a las líneas 4 y 8 de metro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1604",
+    "slug": "pinar-del-rey",
+    "nombre": "Pinar del Rey",
+    "distrito": "hortaleza",
+    "precioMedio": 4579,
+    "alquilerM2": 23,
+    "variacionAnual": -10.62,
+    "descripcion": "El barrio más poblado del distrito con 51.844 residentes y una edad media de 47,6 años. Combina bloques de los años 1960, la UVA de Hortaleza y urbanizaciones más recientes. La renta media es moderada y existe un elevado parque de vivienda social.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1605",
+    "slug": "apostol-santiago",
+    "nombre": "Apóstol Santiago",
+    "distrito": "hortaleza",
+    "precioMedio": 4545,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Zona intermedia del distrito con 15.374 habitantes y una edad media de 45,9 años. Está compuesta por bloques de viviendas de los años 1980 y algunas urbanizaciones cerradas. Cuenta con buenas conexiones mediante las líneas de metro 4 y 8 y servicios educativos y sanitarios cercanos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1606",
+    "slug": "valdefuentes",
+    "nombre": "Valdefuentes",
+    "distrito": "hortaleza",
+    "precioMedio": 6711,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Extenso barrio que incluye los desarrollos de Sanchinarro y Valdebebas, con 66.210 habitantes y la población más joven del distrito (edad media 35,2 años). Presenta grandes avenidas, viviendas recientes de clase media‑alta y proximidad al aeropuerto y a la Ciudad de la Justicia.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1701",
+    "slug": "villaverde-alto-casco-historico-de-villaverde",
+    "nombre": "Villaverde Alto - Casco Histórico de Villaverde",
+    "distrito": "villaverde",
+    "precioMedio": 2804,
+    "alquilerM2": 18.2,
+    "variacionAnual": 18.5,
+    "descripcion": "Barrio consolidado con 18.610 viviendas mayoritariamente de 60‑75 m² construidas en los años 60. La población (47.745 habitantes) tiene una edad media de 50‑65 años y predomina la vivienda de segunda mano que necesita reforma. El comprador típico son familias obreras y pequeños inversores atraídos por la renta alta y la cercanía a Cercanías y a la M‑40.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1702",
+    "slug": "san-cristobal",
+    "nombre": "San Cristóbal",
+    "distrito": "villaverde",
+    "precioMedio": 2305,
+    "alquilerM2": null,
+    "variacionAnual": null,
+    "descripcion": "Barrio obrero con 5.730 viviendas de 40‑60 m² construidas en los años 60 y población joven; el 30 % de su superficie es zona verde. Con 17.325 habitantes, muchos hogares son inmigrantes o familias de ingresos modestos. El mercado es mayoritariamente de pisos antiguos y económicos que atraen a inversores con presupuestos ajustados.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1703",
+    "slug": "butarque",
+    "nombre": "Butarque",
+    "distrito": "villaverde",
+    "precioMedio": 3318,
+    "alquilerM2": 17,
+    "variacionAnual": null,
+    "descripcion": "Área residencial reciente con 8.410 viviendas de 90‑105 m² construidas entre 2000 y 2010. La población (21.200 habitantes) tiene un perfil familiar de 36‑49 años y un nivel socio‑económico medio. El parque de viviendas es moderno, con muchas zonas verdes (31 %) y urbanizaciones cerradas que atraen a compradores que buscan espacios amplios y calidad de vida.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1704",
+    "slug": "los-rosales",
+    "nombre": "Los Rosales",
+    "distrito": "villaverde",
+    "precioMedio": 3014,
+    "alquilerM2": 17.8,
+    "variacionAnual": null,
+    "descripcion": "Barrio consolidado de los años 90 con 14.552 viviendas de 60‑75 m² y un 43 % de zonas verdes. Alberga 38.083 habitantes, en su mayoría de 50‑65 años, y cuenta con urbanizaciones ajardinadas y servicios básicos. Es un mercado de reposición para familias que buscan viviendas con buena relación calidad‑precio dentro del distrito.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1705",
+    "slug": "angeles",
+    "nombre": "Ángeles",
+    "distrito": "villaverde",
+    "precioMedio": 3286,
+    "alquilerM2": null,
+    "variacionAnual": null,
+    "descripcion": "Barrio consolidado con 14.668 viviendas construidas en los años 60 y superficies de 75‑90 m². Tiene 34.707 habitantes, muchos de los cuales superan los 65 años, y dispone de un 39 % de espacios verdes. La zona cuenta con bloques de viviendas de protección oficial y buena comunicación a través de la avenida de Andalucía y la Gran Vía de Villaverde.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1801",
+    "slug": "casco-historico-de-vallecas",
+    "nombre": "Casco Histórico de Vallecas",
+    "distrito": "villa-de-vallecas",
+    "precioMedio": 3281,
+    "alquilerM2": 18,
+    "variacionAnual": 11.6,
+    "descripcion": "Barrio tradicional con unas 14.825 viviendas, sobre todo pisos de 60–75 m² construidos en los años 70. Viven en torno a 35.128 personas y la mayoría tiene entre 36 y 49 años. Aunque cuenta con espacios verdes (≈25 % del suelo), el parque residencial es de segunda mano y de clase media.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1802",
+    "slug": "santa-eugenia",
+    "nombre": "Santa Eugenia",
+    "distrito": "villa-de-vallecas",
+    "precioMedio": 3933,
+    "alquilerM2": null,
+    "variacionAnual": 37.7,
+    "descripcion": "Barrio periférico con unas 9.772 viviendas, principalmente pisos de 75–90 m² de los años setenta. Acoge a unas 24.000 personas; la población ha disminuido un 3 % en la última década y predominan los residentes mayores de 65 años. Dispone de un 36 % de espacios verdes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1803",
+    "slug": "ensanche-de-vallecas",
+    "nombre": "Ensanche de Vallecas",
+    "distrito": "villa-de-vallecas",
+    "precioMedio": 4162,
+    "alquilerM2": 17.9,
+    "variacionAnual": 12,
+    "descripcion": "Área de expansión reciente con 9.902 viviendas, principalmente pisos de 60–75 m² construidos entre 2000 y 2010. En ella viven unas 22.457 personas; la población ha crecido un 48 % en diez años y los residentes tienen mayoritariamente entre 36 y 49 años. El 24 % del espacio público corresponde a zonas verdes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1901",
+    "slug": "casco-historico-de-vicalvaro",
+    "nombre": "Casco Histórico de Vicálvaro",
+    "distrito": "vicalvaro",
+    "precioMedio": 3432,
+    "alquilerM2": 20,
+    "variacionAnual": 4.6,
+    "descripcion": "Área con viviendas antiguas y bloques de baja altura; población diversa con familias consolidadas y personas mayores; parque de vivienda limitado y pocas promociones nuevas.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1902",
+    "slug": "valdebernardo",
+    "nombre": "Valdebernardo",
+    "distrito": "vicalvaro",
+    "precioMedio": 4199,
+    "alquilerM2": 20,
+    "variacionAnual": 4.6,
+    "descripcion": "Barrio residencial planificado en los 90 con amplias avenidas y zonas verdes como el Parque de Valdebernardo; predominan pisos de tamaño medio y familias de clase media; la vivienda se concentra en edificios de entre 20 y 30 años.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1903",
+    "slug": "valderrivas",
+    "nombre": "Valderrivas",
+    "distrito": "vicalvaro",
+    "precioMedio": 4199,
+    "alquilerM2": 20,
+    "variacionAnual": 4.6,
+    "descripcion": "Zona nacida de la reconversión de antiguas canteras y polígonos; se urbanizó a finales de los 90 e inicio de 2000; vivienda tipo piso de tres o más dormitorios orientada a familias jóvenes; dispone de servicios básicos y cercanía a centros comerciales y Metro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "1904",
+    "slug": "el-canaveral",
+    "nombre": "El Cañaveral",
+    "distrito": "vicalvaro",
+    "precioMedio": 4117,
+    "alquilerM2": 20,
+    "variacionAnual": 4.6,
+    "descripcion": "Nuevo desarrollo urbanístico del sureste con bloques de obra nueva y viviendas unifamiliares; concentra parejas jóvenes y familias que buscan precios más accesibles; el parque de vivienda es moderno y en expansión pero aún carece de servicios completos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2001",
+    "slug": "simancas",
+    "nombre": "Simancas",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 4515,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio de 30.910 habitantes (2025) con mayoría de población en edad laboral y un 17,5 % de inmigrantes. La renta per cápita (14.931 €) es inferior a la media de Madrid y el parque de viviendas está formado en su mayor parte por bloques de los años 60 y 70. El comprador típico es una familia trabajadora o inversor que busca viviendas asequibles y bien comunicadas.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2002",
+    "slug": "hellin",
+    "nombre": "Hellín",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 3447,
+    "alquilerM2": 19,
+    "variacionAnual": null,
+    "descripcion": "Con 10.293 residentes y un 16,6 % de inmigrantes, Hellín es uno de los barrios más pequeños del distrito. Su población tiene un peso elevado de mayores (19 % mayores de 65 años) y la renta per cápita es baja (11.453 €). El parque de viviendas está formado por bloques sociales de los años 60 y es buscado por compradores de presupuesto ajustado.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2003",
+    "slug": "amposta",
+    "nombre": "Amposta",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 3462,
+    "alquilerM2": 19,
+    "variacionAnual": null,
+    "descripcion": "Amposta cuenta con 10.440 habitantes, un 23,1 % de inmigrantes y la renta per cápita más baja del distrito (10.374 €). El parque de viviendas procede del Plan de Urgencia Social de los años 60 y concentra familias jóvenes de origen extranjero. La estación de Metro San Blas (línea 7) brinda movilidad hacia el centro.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2004",
+    "slug": "arcos",
+    "nombre": "Arcos",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 3545,
+    "alquilerM2": 19,
+    "variacionAnual": null,
+    "descripcion": "Arcos es el segundo barrio más poblado del distrito (26.681 vecinos) y presenta un 11,9 % de inmigrantes y renta per cápita de 13.771 €. Su parque inmobiliario mezcla edificios de los años 70 con promociones cerca del estadio Cívitas Metropolitano y de la Ciudad del Deporte. La población activa es mayoritaria (70,3 % de 16‑64 años).",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2005",
+    "slug": "rosas",
+    "nombre": "Rosas",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 4491,
+    "alquilerM2": 19,
+    "variacionAnual": null,
+    "descripcion": "Rosas (30.813 habitantes) es uno de los barrios con renta per cápita más alta del distrito (18.732 €) y un porcentaje de inmigrantes muy bajo (4,1 %). Las viviendas son en su mayoría residenciales de los años 90 y 2000, con urbanizaciones cerradas alrededor de la avenida de Guadalajara y de la M‑40. La población activa supone el 71 % y el barrio atrae familias de clase media‑alta.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2006",
+    "slug": "rejas",
+    "nombre": "Rejas",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 4535,
+    "alquilerM2": 19,
+    "variacionAnual": null,
+    "descripcion": "Rejas cuenta con 18.673 habitantes y un 12,3 % de inmigrantes. La renta per cápita es elevada (17.843 €) y predominan las promociones de principios de los 2000 cerca de la A‑2 y del aeropuerto. El barrio alberga el núcleo de Ciudad Pegaso y concentra trabajadores del aeropuerto y de polígonos logísticos.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2007",
+    "slug": "canillejas",
+    "nombre": "Canillejas",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 4056,
+    "alquilerM2": 19,
+    "variacionAnual": null,
+    "descripcion": "Con 30.681 habitantes, Canillejas combina el antiguo núcleo urbano de la villa anexionada a Madrid con bloques residenciales de las décadas de 1980 y 1990. La renta per cápita (14.371 €) es moderada y un 14,4 % de la población es inmigrante. Su estación de Metro (línea 5) y la cercanía a la A‑2 favorecen la movilidad.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2008",
+    "slug": "el-salvador",
+    "nombre": "El Salvador",
+    "distrito": "san-blas-canillejas",
+    "precioMedio": 6521,
+    "alquilerM2": 20,
+    "variacionAnual": null,
+    "descripcion": "El Salvador es el barrio con renta per cápita más alta del distrito (24.590 €) y solo un 6,2 % de inmigrantes. Tiene 11.499 habitantes, de los cuales el 25 % son mayores de 65 años, y su parque residencial está compuesto mayoritariamente por chalés y urbanizaciones de baja densidad. El perfil comprador es de familias de ingresos altos que buscan viviendas unifamiliares.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2101",
+    "slug": "alameda-de-osuna",
+    "nombre": "Alameda de Osuna",
+    "distrito": "barajas",
+    "precioMedio": 5137,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio residencial de alto nivel adquisitivo situado junto al parque de El Capricho. En 2020 vivían 19.820 habitantes con una edad media de 44,7 años y solo un 6,3 % de extranjeros. El parque de viviendas está formado sobre todo por pisos amplios de los años setenta y ochenta y chalets adosados, con demanda de familias de renta media-alta y ejecutivos que buscan zonas verdes.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2102",
+    "slug": "aeropuerto",
+    "nombre": "Aeropuerto",
+    "distrito": "barajas",
+    "precioMedio": 5093,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Zona residencial pequeña situada junto al aeropuerto Adolfo Suárez Madrid-Barajas. Cuenta con unos 1.900 habitantes (2020) y una edad media de 41,5 años, pero destaca por su elevada presencia de inmigrantes (23,1 % de extranjeros). El parque de viviendas se compone de bloques de media altura y casas modestas para trabajadores del aeropuerto y empresas logísticas.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2103",
+    "slug": "casco-historico-de-barajas",
+    "nombre": "Casco Histórico de Barajas",
+    "distrito": "barajas",
+    "precioMedio": 5093,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Centro original del antiguo pueblo de Barajas con viviendas de baja altura y trazado irregular. La población de 7.683 habitantes (2020) tiene una edad media de 43,7 años y un 19,2 % de extranjeros. El parque inmobiliario está compuesto por casas antiguas y pisos pequeños que atraen a familias trabajadoras y migrantes por sus precios más bajos respecto al resto del distrito.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2104",
+    "slug": "timon",
+    "nombre": "Timón",
+    "distrito": "barajas",
+    "precioMedio": 5093,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Área residencial de tipología mixta formada por bloques de los años sesenta y setenta y algunas promociones más recientes. En 2020 contaba con 12.853 habitantes y es el barrio más joven del distrito, con edad media de 37,6 años y un 10,8 % de extranjeros. El parque de viviendas ofrece tamaños medios y precios moderados, atrayendo a familias de clase media y trabajadores del aeropuerto.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "codigo": "2105",
+    "slug": "corralejos",
+    "nombre": "Corralejos",
+    "distrito": "barajas",
+    "precioMedio": 5961,
+    "alquilerM2": 21,
+    "variacionAnual": null,
+    "descripcion": "Barrio de urbanización moderna que incluye la zona empresarial y residencial de Campo de las Naciones. Cuenta con 7.754 habitantes (2020) con edad media de 37,3 años y solo un 6,5 % de extranjeros. El parque de viviendas lo forman principalmente pisos recientes de alta calidad cerca de IFEMA y de parques como Juan Carlos I, por lo que atrae a profesionales y familias con alto nivel de renta.",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "codigo|slug|nombre|distrito",
+        "fuente": "Ayuntamiento de Madrid - Nomenclátor oficial",
+        "url": "https://datos.madrid.es/dataset/300496-0-barrios-madrid",
+        "fechaConsulta": "2026-05-18"
+      }
+    ]
+  }
 ]

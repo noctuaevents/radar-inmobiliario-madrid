@@ -1,0 +1,350 @@
+[
+  {
+    "slug": "casa-de-campo",
+    "nombre": "Casa de Campo",
+    "distrito": "moncloa-aravaca",
+    "precio_m2_actual": 6633,
+    "precio_m2_hace_1_anio": 5538,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 4.34,
+    "variacion_anual_pct": 19.77,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona residencial de baja densidad junto al parque Casa de Campo, con viviendas unifamiliares y bloques de media altura. Predomina población de alto poder adquisitivo y familias que valoran el entorno verde y la cercanía al río; la oferta de viviendas es limitada y se compone principalmente de inmuebles de segunda mano.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Renovación del pavimento de calles como Osa Mayor y Victoria en la Operación Asfalto 2025",
+      "Regeneración ecológica de la Colonia de Santa María con plantación de 228 árboles y 6.644 arbustos",
+      "Reforma energética de colegios públicos Lepanto y Eugenio María Hostos"
+    ],
+    "infraestructuras_previstas": [
+      "Paseo Verde del Suroeste: soterramiento de la A‑5 y creación de 80.000 m² de zonas verdes con carril bici de 3,5 km"
+    ],
+    "oportunidad": "La zona ha experimentado una revalorización anual cercana al 20 % y mantiene un parque de viviendas exclusivo y escaso. La cercanía al parque y la futura transformación del Paseo Verde del Suroeste mejorarán la movilidad y el atractivo del barrio. Las viviendas de segunda mano ofrecen un potencial de revalorización sostenido para inversores patrimoniales.",
+    "riesgos": "Los precios altos reducen la base de compradores y pueden limitar la liquidez de la inversión. El rápido crecimiento reciente podría moderarse si la demanda se frena o suben los tipos de interés. La oferta escasa puede alargar los plazos de venta y aumentar la sensibilidad a cambios regulatorios.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/casa-de-campo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/moncloa-aravaca/2025/07/23/con-la-operacion-asfalto-renovamos-la-pavimentacion-de-15-calles/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Madrid 360",
+        "url": "https://www.madrid360.es/aprobada-la-licitacion-de-la-urbanizacion-en-superficie-del-paseo-verde-del-suroeste/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/29/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevaria-mucho-mas-los-precios",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "arguelles",
+    "nombre": "Argüelles",
+    "distrito": "moncloa-aravaca",
+    "precio_m2_actual": 9160,
+    "precio_m2_hace_1_anio": 7015,
+    "precio_m2_hace_5_anios": 8792,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 3.14,
+    "variacion_anual_pct": 30.57,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio céntrico lindando con Plaza de España y Moncloa, compuesto por edificios de principios del siglo XX con pisos de 2‑3 dormitorios y locales comerciales. Su población mezcla familias con nivel adquisitivo medio‑alto, jóvenes profesionales y estudiantes universitarios que buscan proximidad a la Universidad Complutense y buenas conexiones de metro y autobús.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reforma energética y mejora de instalaciones en los colegios públicos Lepanto y Eugenio María Hostos",
+      "Renovación del pavimento en calles como Trajano y Aviador Franco dentro de la Operación Asfalto 2025"
+    ],
+    "infraestructuras_previstas": [
+      "Soterramiento de la A‑5 y Paseo Verde del Suroeste, que conectará Casa de Campo con Latina y mejorará la movilidad del distrito"
+    ],
+    "oportunidad": "Argüelles registra la subida de precios más alta del distrito y mantiene un mercado con gran rotación de viviendas gracias a la demanda de estudiantes y profesionales. La reforma de colegios y la modernización del viario mejorarán el atractivo del barrio, mientras que su posición central asegura liquidez y potencial revalorización.",
+    "riesgos": "El precio por m² es de los más altos de Moncloa‑Aravaca y podría verse presionado si la demanda de alquiler universitario se reduce o si nuevos desarrollos en barrios limítrofes atraen a compradores. La densidad urbana ocasiona problemas de aparcamiento y ruido que pueden disuadir a familias.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/arguelles",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/moncloa-aravaca/2025/07/23/con-la-operacion-asfalto-renovamos-la-pavimentacion-de-15-calles/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Madrid 360",
+        "url": "https://www.madrid360.es/aprobada-la-licitacion-de-la-urbanizacion-en-superficie-del-paseo-verde-del-suroeste/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/29/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevaria-mucho-mas-los-precios",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "ciudad-universitaria",
+    "nombre": "Ciudad Universitaria",
+    "distrito": "moncloa-aravaca",
+    "precio_m2_actual": 5726,
+    "precio_m2_hace_1_anio": 4238,
+    "precio_m2_hace_5_anios": 3808,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 4.61,
+    "variacion_anual_pct": 35.1,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio dominado por los campus de la Universidad Complutense y Politécnica, con grandes equipamientos educativos y espacios verdes. La oferta residencial es escasa y se concentra en residencias de estudiantes, apartamentos de los años 70 y algunas viviendas unifamiliares; la población se compone mayoritariamente de estudiantes y personal universitario.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Renovación de calzadas y aceras en vías del barrio dentro de la Operación Asfalto 2025",
+      "Actuaciones de mejora energética en colegios públicos del distrito"
+    ],
+    "infraestructuras_previstas": [
+      "Soterramiento de la A‑5 y nuevo Paseo Verde del Suroeste que facilitará el acceso peatonal y ciclista a Casa de Campo"
+    ],
+    "oportunidad": "La fuerte subida de precios en el último año (más del 35 %) evidencia un mercado alcista impulsado por la gran demanda de alquiler universitario. La escasez de oferta residencial y la mejora de accesos prevista con el Paseo Verde del Suroeste ofrecen oportunidades para inversores orientados al alquiler.",
+    "riesgos": "La zona depende en gran medida de la demanda estudiantil, lo que hace los ingresos sensibles a la evolución de la matriculación y a cambios en la oferta de residencias. La falta de vivienda nueva limita la liquidez y podría provocar volatilidad en precios si se produce saturación.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/ciudad-universitaria",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/moncloa-aravaca/2025/07/23/con-la-operacion-asfalto-renovamos-la-pavimentacion-de-15-calles/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Madrid 360",
+        "url": "https://www.madrid360.es/aprobada-la-licitacion-de-la-urbanizacion-en-superficie-del-paseo-verde-del-suroeste/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/29/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevaria-mucho-mas-los-precios",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "valdezarza",
+    "nombre": "Valdezarza",
+    "distrito": "moncloa-aravaca",
+    "precio_m2_actual": 5276,
+    "precio_m2_hace_1_anio": 4194,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 4.55,
+    "variacion_anual_pct": 25.79,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial en la ladera norte de Moncloa, formado por bloques de viviendas de los años 50 y 60 y urbanizaciones de tamaño medio. Su población está compuesta por familias de ingresos medios y personas mayores; dispone de comercios de proximidad, colegios y zonas ajardinadas, con buena conexión por autobús y acceso a la M‑30.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Renovación del firme en calles como Valderrey y Francisco Andrés dentro de la Operación Asfalto 2025"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación del Servicio de Estacionamiento Regulado (SER) con 701 nuevas plazas en Valdezarza"
+    ],
+    "oportunidad": "El barrio ofrece precios más asequibles que el resto del distrito con un crecimiento anual del 26 %. La mejora del pavimento y la ampliación del SER aumentarán la calidad urbana y facilitarán la movilidad de residentes. Es una alternativa atractiva para familias que buscan viviendas amplias a un precio moderado.",
+    "riesgos": "El poder adquisitivo medio puede limitar subidas futuras si los tipos de interés se encarecen. La entrada de la zona SER supondrá coste adicional para visitantes y podría reducir la demanda de alquiler temporal. La falta de datos de largo plazo dificulta estimar la evolución a cinco años.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdezarza",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/moncloa-aravaca/2025/07/23/con-la-operacion-asfalto-renovamos-la-pavimentacion-de-15-calles/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ser-de-moncloa-aravaca-se-amplia-a-una-nueva-zona-del-barrio-de-valdezarza-a-partir-del-1-de-octubre/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/29/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevaria-mucho-mas-los-precios",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "valdemarin",
+    "nombre": "Valdemarín",
+    "distrito": "moncloa-aravaca",
+    "precio_m2_actual": 6340,
+    "precio_m2_hace_1_anio": 5256,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 4.35,
+    "variacion_anual_pct": 20.63,
+    "tendencia": "alcista",
+    "perfil_zona": "Área exclusiva y de baja densidad junto a la autovía A‑6, con chalés aislados, urbanizaciones de lujo y grandes parcelas. Sus residentes son familias de alto poder adquisitivo y expatriados que buscan privacidad, seguridad y proximidad al centro y al monte del Pilar; la oferta de vivienda es muy limitada y de alta gama.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Rehabilitación de calzadas residenciales con materiales sostenibles dentro de la Operación Asfalto 2025",
+      "Mejora energética de colegios públicos Luis Cernuda y Rosario Acuña"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Las viviendas de Valdemarín mantienen una demanda estable entre compradores de alto nivel pese a su precio, con un incremento anual superior al 20 %. La mejora del viario y la rehabilitación de colegios consolidan su atractivo como barrio residencial de lujo cercano a Madrid.",
+    "riesgos": "El mercado es reducido y altamente dependiente de compradores con alto poder adquisitivo, lo que puede generar volatilidad en periodos de incertidumbre económica. La falta de infraestructuras nuevas podría limitar el potencial de revalorización a medio plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdemarin",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/moncloa-aravaca/2025/07/23/con-la-operacion-asfalto-renovamos-la-pavimentacion-de-15-calles/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/29/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevaria-mucho-mas-los-precios",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "el-plantio",
+    "nombre": "El Plantío",
+    "distrito": "moncloa-aravaca",
+    "precio_m2_actual": 7359,
+    "precio_m2_hace_1_anio": 5942,
+    "precio_m2_hace_5_anios": 6878,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.75,
+    "variacion_anual_pct": 23.85,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona residencial suburbana al oeste del distrito, caracterizada por chalés pareados y pequeñas urbanizaciones rodeadas de pinares. Predominan familias acomodadas y profesionales que valoran la tranquilidad y los servicios educativos cercanos; la oferta de alquiler es reducida y la vivienda en venta suele estar en manos de particulares.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Renovación del pavimento en varias calles del barrio a través de la Operación Asfalto 2025",
+      "Reforma y eficiencia energética en los colegios públicos Luis Cernuda y Rosario Acuña"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El Plantío combina revalorización anual significativa y un parque de viviendas de alta calidad, por lo que ofrece buena estabilidad patrimonial. Las mejoras en pavimentación y equipamientos escolares reforzarán el atractivo familiar y aumentarán el valor a medio plazo.",
+    "riesgos": "La oferta de vivienda es muy reducida, lo que limita la liquidez y puede hacer que los tiempos de venta sean largos. Los precios ya son elevados y podrían resentirse si la demanda se concentra en zonas más céntricas del distrito.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/la-florida-el-plantio",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/moncloa-aravaca/2025/07/23/con-la-operacion-asfalto-renovamos-la-pavimentacion-de-15-calles/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/29/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevaria-mucho-mas-los-precios",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "aravaca",
+    "nombre": "Aravaca",
+    "distrito": "moncloa-aravaca",
+    "precio_m2_actual": 6098,
+    "precio_m2_hace_1_anio": 5660,
+    "precio_m2_hace_5_anios": 6685,
+    "precio_m2_alquiler": 18,
+    "rentabilidad_bruta_pct": 3.54,
+    "variacion_anual_pct": 7.73,
+    "tendencia": "alcista",
+    "perfil_zona": "Área residencial heterogénea con bloques de pisos en la zona de la estación y urbanizaciones de chalés y adosados en el entorno de Valdemarín y El Plantío. Vive una población de familias y profesionales de ingresos medios y altos que valoran las buenas comunicaciones por Cercanías y autobús, la oferta educativa y la proximidad a zonas verdes como el Monte del Pilar.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Rehabilitación y mejora del CEIP Aravaca para mejorar eficiencia energética y accesibilidad",
+      "Regeneración de la Colonia de Santa María con nuevas zonas verdes y juegos infantiles"
+    ],
+    "infraestructuras_previstas": [
+      "Soterramiento de la A‑5 y Paseo Verde del Suroeste que reducirá el tráfico y mejorará la conexión con el centro"
+    ],
+    "oportunidad": "Aravaca combina estabilidad de precios con un crecimiento anual moderado y buena rentabilidad por alquiler. La mejora de equipamientos educativos y la creación de nuevas zonas verdes revalorizarán el entorno. Su cercanía al cinturón M‑30 y al transporte público ofrece un equilibrio entre tranquilidad suburbana y conexión con el centro.",
+    "riesgos": "El mercado es muy heterogéneo y las subidas de precios pueden variar según la tipología de vivienda. La oferta de alquiler es limitada y cualquier bajada de la demanda podría afectar la rentabilidad. La proximidad a la A‑6 genera ruido y tráfico que podrían penalizar algunas zonas.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/aravaca",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid – Diario Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-de-madrid-transforma-el-entorno-de-la-colonia-de-santa-maria-con-una-regeneracion-ecologica-y-urbanizacion-sostenible/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Madrid 360",
+        "url": "https://www.madrid360.es/aprobada-la-licitacion-de-la-urbanizacion-en-superficie-del-paseo-verde-del-suroeste/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/29/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevaria-mucho-mas-los-precios",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

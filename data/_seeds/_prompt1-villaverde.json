@@ -1,0 +1,211 @@
+[
+  {
+    "slug": "villaverde-alto-casco-historico-de-villaverde",
+    "nombre": "Villaverde Alto - Casco Histórico de Villaverde",
+    "distrito": "villaverde",
+    "precio_m2_actual": 2804,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 18.2,
+    "rentabilidad_bruta_pct": 7.79,
+    "variacion_anual_pct": 18.5,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio consolidado con 18.610 viviendas mayoritariamente de 60‑75 m² construidas en los años 60. La población (47.745 habitantes) tiene una edad media de 50‑65 años y predomina la vivienda de segunda mano que necesita reforma. El comprador típico son familias obreras y pequeños inversores atraídos por la renta alta y la cercanía a Cercanías y a la M‑40.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Urbanización de la plaza Mayor de Villaverde (Unidad Vieja de Pinto‑Antimonio): proyecto aprobado en abril 2026 para crear una nueva plaza ajardinada con 2.974 m², de los que 927 m² serán zonas verdes, y dos edificios de 30 viviendas"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios siguen siendo inferiores a la media de Madrid y permiten rentabilidades cercanas al 8 %. La mejora de la plaza Mayor y la buena conexión con Cercanías y M‑40 pueden revalorizar el barrio a medio plazo. El mercado ofrece vivienda de segunda mano a precios moderados con demanda estable.",
+    "riesgos": "El parque de viviendas es antiguo y requiere reformas, lo que puede reducir la rentabilidad. La zona presenta cierta saturación de oferta y escaso crecimiento demográfico, limitando la apreciación del valor. La revalorización depende de que las obras públicas se ejecuten según lo previsto.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villaverde/villaverde-alto/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Idealista (informes de alquiler)",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/villaverde/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "variacion_anual_pct",
+        "fuente": "Idealista (informes de alquiler)",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/villaverde/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/aprobado-definitivamente-el-proyecto-que-permitira-ampliar-la-plaza-mayor-de-villaverde-con-una-nueva-zona-verde/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "san-cristobal",
+    "nombre": "San Cristóbal",
+    "distrito": "villaverde",
+    "precio_m2_actual": 2305,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": null,
+    "rentabilidad_bruta_pct": null,
+    "variacion_anual_pct": null,
+    "tendencia": "estable",
+    "perfil_zona": "Barrio obrero con 5.730 viviendas de 40‑60 m² construidas en los años 60 y población joven; el 30 % de su superficie es zona verde. Con 17.325 habitantes, muchos hogares son inmigrantes o familias de ingresos modestos. El mercado es mayoritariamente de pisos antiguos y económicos que atraen a inversores con presupuestos ajustados.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Plan Transforma tu Barrio 2025‑2026: inversión municipal de 1 M€ para rehabilitar unas 500 viviendas con ayudas para instalar ascensores, rampas, reparar fachadas y cubiertas, mejorar eficiencia energética y retirar amianto"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios de venta son muy bajos respecto al resto de Madrid, lo que permite entrar en el mercado con poca inversión. El programa municipal de rehabilitación mejorará edificios y puede revalorizar las viviendas a medio plazo. La población joven asegura una base de demanda de alquiler.",
+    "riesgos": "El barrio afronta problemas socio‑económicos y de convivencia que pueden afectar a la rentabilidad a corto plazo. Las viviendas suelen ser pequeñas y requieren mejoras estructurales, lo que aumenta el coste inicial. La revalorización dependerá del éxito de los programas de rehabilitación y seguridad.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villaverde/san-cristobal/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-acerca-la-rehabilitacion-a-los-vecinos-del-barrio-de-san-cristobal/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "butarque",
+    "nombre": "Butarque",
+    "distrito": "villaverde",
+    "precio_m2_actual": 3318,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 17,
+    "rentabilidad_bruta_pct": 6.15,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Área residencial reciente con 8.410 viviendas de 90‑105 m² construidas entre 2000 y 2010. La población (21.200 habitantes) tiene un perfil familiar de 36‑49 años y un nivel socio‑económico medio. El parque de viviendas es moderno, con muchas zonas verdes (31 %) y urbanizaciones cerradas que atraen a compradores que buscan espacios amplios y calidad de vida.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Nuevo centro de salud de Butarque: la Comunidad de Madrid ha aprobado construir uno de los 11 nuevos centros de atención primaria de la capital en Butarque para atender el crecimiento del barrio"
+    ],
+    "oportunidad": "El barrio cuenta con viviendas modernas y zonas verdes, ideales para familias, y la oferta sigue siendo inferior a la demanda; las rentabilidades superan el 6 %. La construcción de un nuevo centro de salud incrementará la dotación pública y la valoración de la zona. Los precios aún son competitivos frente a otros barrios nuevos de Madrid.",
+    "riesgos": "Al ser un desarrollo reciente, la oferta de viviendas puede crecer y moderar la apreciación. La cercanía a autopistas puede generar ruido y contaminación. La inversión depende de la ejecución efectiva de equipamientos sanitarios; retrasos pueden afectar al atractivo del barrio.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villaverde/butarque/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villaverde/butarque/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2025/06/20/comunidad-madrid-finalizara-2026-obras-decimo-centro-salud-leganes-atendera-15000-vecinos",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "los-rosales",
+    "nombre": "Los Rosales",
+    "distrito": "villaverde",
+    "precio_m2_actual": 3014,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 17.8,
+    "rentabilidad_bruta_pct": 7.09,
+    "variacion_anual_pct": null,
+    "tendencia": "estable",
+    "perfil_zona": "Barrio consolidado de los años 90 con 14.552 viviendas de 60‑75 m² y un 43 % de zonas verdes. Alberga 38.083 habitantes, en su mayoría de 50‑65 años, y cuenta con urbanizaciones ajardinadas y servicios básicos. Es un mercado de reposición para familias que buscan viviendas con buena relación calidad‑precio dentro del distrito.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Reforma del Centro Cultural Los Rosales: proyecto de 2,2 M€ para reparar daños por la inundación de 2023 con renovación de fachada, cubiertas, instalaciones y mejoras de accesibilidad y seguridad, con finalización prevista en 2027"
+    ],
+    "infraestructuras_previstas": [
+      "Reforma del Centro Deportivo Municipal Raúl González: inversión de 3 M€ para renovar piscinas, vestuarios y pista polideportiva, con mejoras en sistemas de depuración, climatización y electricidad"
+    ],
+    "oportunidad": "Los precios se sitúan en la media del distrito pero las rentabilidades cercanas al 7 % siguen atractivas. La modernización del centro cultural y del centro deportivo impulsará la calidad de vida y puede revalorizar los inmuebles. El parque de viviendas es relativamente reciente, lo que reduce los costes de mantenimiento.",
+    "riesgos": "La zona ha sufrido problemas de inundaciones que podrían repetirse, lo que añade riesgo de siniestros y gastos de comunidad. El crecimiento del valor puede ser limitado al tratarse de un área consolidada con escaso suelo disponible. La demanda podría verse afectada si se retrasa la finalización de las obras en los equipamientos públicos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villaverde/los-rosales/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Idealista (informes de alquiler)",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/villaverde/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/avanza-la-reforma-del-centro-cultural-los-rosales-en-villaverde-con-mejoras-en-accesibilidad-seguridad-y-eficiencia/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/luz-verde-a-la-reforma-de-las-piscinas-cubiertas-vestuarios-y-pista-polideportiva-del-cdm-raul-gonzalez-ubicado-en-el-distrito-de-villaverde/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "angeles",
+    "nombre": "Ángeles",
+    "distrito": "villaverde",
+    "precio_m2_actual": 3286,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": null,
+    "rentabilidad_bruta_pct": null,
+    "variacion_anual_pct": null,
+    "tendencia": "estable",
+    "perfil_zona": "Barrio consolidado con 14.668 viviendas construidas en los años 60 y superficies de 75‑90 m². Tiene 34.707 habitantes, muchos de los cuales superan los 65 años, y dispone de un 39 % de espacios verdes. La zona cuenta con bloques de viviendas de protección oficial y buena comunicación a través de la avenida de Andalucía y la Gran Vía de Villaverde.",
+    "demanda_alquiler": null,
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios son competitivos respecto a otras áreas de la M‑30 y el tejido urbano está consolidado. El tamaño medio de las viviendas atrae a familias y hay potencial de revalorización a largo plazo por futuras intervenciones urbanas en el distrito. Su amplia superficie verde y la cercanía a servicios públicos favorecen la calidad de vida.",
+    "riesgos": "La mayoría de edificios datan de los años 60 y podrían necesitar reformas estructurales; los gastos de rehabilitación pueden ser elevados. La población envejecida implica una demanda de compra limitada. No hay grandes proyectos públicos anunciados, por lo que la revalorización puede ser moderada.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Idealista",
+        "url": "https://www.idealista.com/maps/madrid/villaverde/los-angeles/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

@@ -38,7 +38,9 @@ export default async function BarrioPage({ params }: Props) {
   const entidad = barrio ?? distrito
   if (!entidad) notFound()
 
-  const historial = generateMockHistorial(entidad.precioMedio, entidad.variacionAnual)
+  const historial = entidad.precioMedio != null && entidad.variacionAnual != null
+    ? generateMockHistorial(entidad.precioMedio, entidad.variacionAnual)
+    : []
   const distritoParent = barrio ? getDistritoBySlug(barrio.distrito) : null
   const barriosDelDistrito = distrito ? getBarriosByDistrito(slug).slice(0, 6) : []
 
@@ -77,15 +79,14 @@ export default async function BarrioPage({ params }: Props) {
         <div>
           <p className="text-xs text-slate-400 uppercase tracking-wider mb-1">Precio medio</p>
           <p className="text-4xl font-black text-slate-900">
-            {entidad.precioMedio.toLocaleString('es-ES')}
+            {entidad.precioMedio?.toLocaleString('es-ES') ?? '—'}
             <span className="text-lg font-normal text-slate-400 ml-1">€/m²</span>
           </p>
         </div>
         <div>
           <p className="text-xs text-slate-400 uppercase tracking-wider mb-1">Variación anual</p>
           <p className="text-4xl font-black text-emerald-600">
-            {entidad.variacionAnual > 0 ? '+' : ''}
-            {entidad.variacionAnual}%
+            {entidad.variacionAnual != null ? `${entidad.variacionAnual > 0 ? '+' : ''}${entidad.variacionAnual}%` : '—'}
           </p>
         </div>
       </div>
@@ -116,7 +117,7 @@ export default async function BarrioPage({ params }: Props) {
               >
                 <p className="font-semibold text-slate-900 text-sm mb-1">{b.nombre}</p>
                 <p className="text-lg font-bold text-slate-900">
-                  {b.precioMedio.toLocaleString('es-ES')} €
+                  {b.precioMedio != null ? `${b.precioMedio.toLocaleString('es-ES')} €` : '—'}
                 </p>
                 <PriceBadge variacion={b.variacionAnual} className="mt-1" />
               </Link>

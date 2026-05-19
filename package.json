@@ -10,7 +10,16 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "audit:data": "node scripts/audit-data.mjs",
+    "audit:data:write": "node scripts/audit-data.mjs --write",
+    "fix:mojibake": "node scripts/fix-mojibake.mjs",
+    "merge:distritos": "node scripts/merge-distrito-perfiles.mjs",
+    "merge:barrios": "node scripts/merge-barrios-detalle.mjs",
+    "gen:prompt1": "node scripts/generate-prompt1-batches.mjs",
+    "validate:barrios": "node scripts/validate-barrios.mjs",
+    "validate:barrios:write": "node scripts/validate-barrios.mjs --write",
+    "sync:base": "node scripts/sync-base-from-detalle.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.4.1",

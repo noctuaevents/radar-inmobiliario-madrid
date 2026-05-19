@@ -1,0 +1,355 @@
+[
+  {
+    "slug": "el-pardo",
+    "nombre": "El Pardo",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": 5642,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 4.3,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Pequeño núcleo histórico enclavado en el monte de El Pardo con pocas viviendas y un parque residencial compuesto por casas unifamiliares y adosadas. La población es reducida y de renta alta, con compradores vinculados a la Administración y familias que buscan tranquilidad y entorno natural. La oferta es escasa y está condicionada por la protección medioambiental del monte.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Segunda fase de la remodelación del casco histórico de El Pardo: reurbanización de las calles Mira el Río, Doctor Mediavilla, San Antón, Guardia Civil y Sisones para mejorar la accesibilidad peatonal, con pavimentación unitaria, zonas verdes y mobiliario urbano (802 000 €)"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "La escasez de suelo y la protección del entorno provocan una oferta limitada y una evolución alcista del precio. Invertir en El Pardo permite comprar viviendas singulares con valor patrimonial junto al monte, en un barrio exclusivo pero a pocos minutos del centro de Madrid. La demanda solvente busca tranquilidad y proximidad a la naturaleza.",
+    "riesgos": "El mercado es muy pequeño y poco líquido; cualquier variación en la demanda puede afectar a los precios. Las estrictas normas medioambientales limitan la construcción y pueden frenar futuras revalorizaciones. Además, la dependencia del vehículo privado y la falta de servicios locales pueden restar atractivo a determinados compradores.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/el-pardo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/remodelacion-casco-historico-el-pardo/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "fuentelarreina",
+    "nombre": "Fuentelarreina",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": 5642,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 4.3,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial de alto poder adquisitivo junto a Puerta de Hierro, con urbanizaciones cerradas y chalets rodeados de pinos. La población se compone de familias acomodadas y profesionales que buscan privacidad y proximidad al club de golf y la Universidad Complutense. La oferta de vivienda es escasa y el parque se mantiene en buen estado.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Rehabilitación de la pasarela peatonal de Fuentelarreina sobre la M‑30: limpieza y saneado de estribos, pilares y tablero, modernización del pavimento y nueva barandilla, con 360 000 € de presupuesto y un plazo de ejecución de tres meses"
+    ],
+    "oportunidad": "La combinación de viviendas de lujo, entorno natural y proximidad a las principales vías de acceso garantiza la estabilidad de los precios y el atractivo para compradores solventes. La rehabilitación de la pasarela mejorará la accesibilidad a la zona y aportará valor añadido a las urbanizaciones.",
+    "riesgos": "El alto precio reduce el número de potenciales compradores y limita la liquidez del mercado. La dependencia del vehículo privado y la escasez de servicios comerciales pueden restar atractivo a algunos inquilinos. Obras en infraestructuras como la pasarela pueden causar molestias temporales.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/fuentelarreina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/la-pasarela-de-la-urbanizacion-fuentelarreina-sobre-la-m-30-se-renovara-por-completo/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "penagrande",
+    "nombre": "Peñagrande",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": 5574,
+    "precio_m2_hace_1_anio": 5893,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 4.5,
+    "variacion_anual_pct": -5.4,
+    "tendencia": "bajista",
+    "perfil_zona": "Área residencial de los años sesenta y setenta con bloques de altura media, viviendas protegidas y una población de clase media y mayores. Tiene buena comunicación por metro (líneas 7 y 9) y autobús, además de proximidad a centros comerciales y sanitarios. El parque de viviendas es antiguo y requiere reformas periódicas.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reforma de la plaza del Doctor Barraquer y calles Isla de Ons e Isla Tavira: eliminación de la antigua rotonda y jardineras, creación de un espacio abierto con bancos, mesas de ajedrez y ping‑pong, ampliación de alcorques y nuevos juegos infantiles (500 000 €)"
+    ],
+    "infraestructuras_previstas": [
+      "Operación Asfalto 2024 en Peñagrande: fresado y reposición del firme en vías como Doctor Barraquer, Isla de Ons e Isla Tavira para mejorar la seguridad vial"
+    ],
+    "oportunidad": "Los precios moderados y la buena conexión por transporte público permiten obtener rendimientos cercanos al 4,5 %. La remodelación de la plaza y de varias calles mejora el espacio urbano y atrae a familias jóvenes. La proximidad al hospital La Paz y a La Vaguada hace que la demanda de alquiler se mantenga alta.",
+    "riesgos": "El parque de viviendas envejecido obliga a acometer reformas estructurales, lo que puede incrementar costes. La tendencia bajista actual puede prolongarse si la oferta aumenta. Las obras de remodelación pueden generar ruidos y afectar a la calidad de vida de los residentes a corto plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/penagrande",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_hace_1_anio",
+        "fuente": "Fotocasa (tabla de variación anual)",
+        "url": "https://blogprofesional.fotocasa.es/precio-vivienda-madrid-2025/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/remodelacion-plaza-doctor-barraquer/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Operación Asfalto 2024)",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ViasPublicas/Ficheros/OtrasActuaciones/OperacionAsfalto2024.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "pilar",
+    "nombre": "Pilar",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": 5526,
+    "precio_m2_hace_1_anio": 5097,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 4.8,
+    "variacion_anual_pct": 8.4,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio densamente poblado desarrollado en los años sesenta en torno al centro comercial La Vaguada. Cuenta con torres de viviendas de protección oficial y un parque residencial de clase media con numerosa población mayor y presencia creciente de familias inmigrantes. Dispone de servicios completos, colegios, comercio y varias líneas de metro y autobús.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Renaturalización del jardín de Ribadavia: creación de una nueva zona verde de 6 500 m² con pinos, cipreses y ágora, conectando los parques de La Alcazaba y Agustín Rodríguez Sahagún (180 000 €)"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Precios más bajos que otras zonas centrales del distrito y rentabilidades superiores al 4,5 % la convierten en un mercado atractivo para inversores. La creación del jardín de Ribadavia y la estrategia 'Madrid isla de color' revitalizan los espacios públicos y atraen a nuevos residentes. La demanda de alquiler se mantiene elevada por la proximidad a servicios y transporte.",
+    "riesgos": "El elevado número de edificios de los años sesenta requiere rehabilitación energética y estructural. La densidad poblacional provoca tráfico y falta de aparcamiento. La subida de precios puede reducir la accesibilidad para familias y tensionar el mercado de alquiler.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pilar",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_hace_1_anio",
+        "fuente": "Fotocasa (tabla de variación anual)",
+        "url": "https://blogprofesional.fotocasa.es/precio-vivienda-madrid-2025/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-barrio-de-el-pilar-estrena-el-jardin-de-ribadavia-un-espacio-abandonado-que-ha-sido-recuperado-para-el-disfrute-de-los-vecinos/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "la-paz",
+    "nombre": "La Paz",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": 5787,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 18,
+    "rentabilidad_bruta_pct": 3.7,
+    "variacion_anual_pct": null,
+    "tendencia": "estable",
+    "perfil_zona": "Barrio constituido en torno al hospital universitario La Paz y al complejo de viviendas sociales de los años setenta. Cuenta con bloques de gran altura y población de clase media y familias de trabajadores del hospital. Dispone de centro comercial La Vaguada, acceso al metro (Begoña) y a la estación de Chamartín mediante autobuses.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Proyecto Ciudad de la Salud La Paz: transformación integral del hospital en un campus sanitario con 1 140 camas, 49 quirófanos, 692 puestos de hospital de día y un centro de protonterapia, con un presupuesto cercano a 1.000 M€"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "La presencia de uno de los hospitales de referencia de España asegura una demanda constante de vivienda por parte de profesionales y pacientes. La futura Ciudad de la Salud revalorizará la zona y atraerá inversión. Los precios aún son inferiores a barrios céntricos del norte de Madrid.",
+    "riesgos": "La ejecución de la reforma del hospital puede prolongarse varios años y causar obras y ruido. La oferta se concentra en bloques antiguos que necesitan rehabilitación energética. La rentabilidad del alquiler es menor que en otros barrios del distrito debido a precios altos y alquileres moderados.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/la-paz",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2023/10/23/ciudad-salud-mejora-integral-hospital-la-paz",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "valverde",
+    "nombre": "Valverde",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": 4353,
+    "precio_m2_hace_1_anio": 4612,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 5.2,
+    "variacion_anual_pct": -5.6,
+    "tendencia": "bajista",
+    "perfil_zona": "Barrio heterogéneo que engloba el casco histórico de Fuencarral y urbanizaciones recientes como Tres Olivos. Conviven viviendas unifamiliares antiguas con bloques de pisos de los años noventa y recientes promociones. La población es de clase media y familias jóvenes atraídas por precios moderados y la cercanía a la sierra. El barrio cuenta con estación de Cercanías (C‑4) y rápido acceso por la M‑607.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Reordenación del casco histórico de Fuencarral (Valverde): ensanchamiento de aceras y conversión en sentido único de la calle Nuestra Señora de Valverde entre Isla de Java e Islas Columbretes para mejorar la accesibilidad y la seguridad peatonal"
+    ],
+    "infraestructuras_previstas": [
+      "Remodelación del nudo de Fuencarral: proyecto de 2,6 M€ para rediseñar el enlace viario que conectará Madrid Nuevo Norte con la M‑50 y las carreteras M‑607 y M‑603, manteniendo la Ermita de Nuestra Señora de Valverde",
+      "Nueva estación de Cercanías Fuencarral‑Malmea (ADIF): redacción del proyecto de construcción por 2,07 M€ para dar servicio al desarrollo de Madrid Nuevo Norte",
+      "Renovación de la vía entre Fuencarral y Tres Cantos (ADIF): inversión de 12,13 M€ para sustituir traviesas, carril y balasto en más de 8 km de la línea C‑4"
+    ],
+    "oportunidad": "El precio por metro cuadrado es el más bajo del distrito, lo que ofrece margen de revalorización a medio plazo. La puesta en marcha de Madrid Nuevo Norte y la mejora del nudo de Fuencarral incrementarán las conexiones y dotaciones. La rentabilidad bruta supera el 5 % gracias a alquileres relativamente altos y compra barata.",
+    "riesgos": "El casco histórico requiere rehabilitación y presenta déficit de servicios urbanos. La caída actual de los precios puede prolongarse si el mercado no absorbe nueva oferta. Las grandes obras de infraestructuras pueden generar molestias y retrasos, y existe incertidumbre sobre los plazos de Madrid Nuevo Norte.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/tres-olivos---valverde",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_hace_1_anio",
+        "fuente": "Fotocasa (tabla de variación anual)",
+        "url": "https://blogprofesional.fotocasa.es/precio-vivienda-madrid-2025/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Decide Madrid",
+        "url": "https://decide.madrid.es/consultas-publicas/8081",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/remodelacion-nudo-de-fuencarral/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "BOE",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-14180",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "ADIF",
+        "url": "https://www.adif.es/-/adif-invierte-12-millones-en-la-renovacion-de-la-via-fuencarral-tres-cantos",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "mirasierra",
+    "nombre": "Mirasierra",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": 5642,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 4.3,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial de renta alta con urbanizaciones cerradas, chalets y bloques de lujo rodeados de zonas verdes. La población está formada por familias acomodadas y profesionales que buscan tranquilidad y servicios de calidad. Cuenta con colegios privados, instalaciones deportivas y buena conexión con la M‑40 y la línea 9 de metro.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Inauguración del Centro de Mayores Mirasierra: nuevo equipamiento de 2 234 m² con salas de fisioterapia, cafetería, talleres y gimnasio, construido con 6,5 M€ con cargo al Plan de Equipamientos 2019‑2027"
+    ],
+    "infraestructuras_previstas": [
+      "Paseo Mirador de Montecarmelo: proyecto de renaturalización que creará un paseo mirador y zona verde entre Mirasierra y Montecarmelo dentro de la estrategia 'Madrid isla de color'",
+      "Remodelación del nudo de Fuencarral para conectar Madrid Nuevo Norte con M‑607 y M‑603, mejorando accesos desde Mirasierra"
+    ],
+    "oportunidad": "El barrio mantiene precios elevados pero estables y ofrece viviendas de alta calidad, con proyección de revalorización por la cercanía a Madrid Nuevo Norte. La apertura del centro de mayores y las actuaciones de renaturalización mejoran los equipamientos y la calidad de vida. La oferta de alquiler es escasa, lo que sostiene las rentas.",
+    "riesgos": "La entrada en el mercado exige un alto desembolso inicial. La dependencia del coche privado puede desincentivar a algunos compradores jóvenes. Las obras en el nudo de Fuencarral y en Madrid Nuevo Norte pueden incrementar el tráfico y la contaminación durante su ejecución.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/mirasierra",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/almeida-inaugura-el-centro-de-mayores-mirasierra-que-salda-una-deuda-con-el-barrio/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-barrio-de-el-pilar-estrena-el-jardin-de-ribadavia-un-espacio-abandonado-que-ha-sido-recuperado-para-el-disfrute-de-los-vecinos/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/remodelacion-nudo-de-fuencarral/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "el-goloso",
+    "nombre": "El Goloso",
+    "distrito": "fuencarral-el-pardo",
+    "precio_m2_actual": null,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": null,
+    "rentabilidad_bruta_pct": null,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Área periférica con presencia dominante de la base militar El Goloso y escasa urbanización residencial. Hay viviendas unifamiliares dispersas y servicios limitados; la mayor parte del suelo está ocupado por instalaciones del Ejército y áreas logísticas. La población es muy reducida y vinculada a la actividad militar y agroindustrial.",
+    "demanda_alquiler": "baja",
+    "obras_previstas": [
+      "Renovación de la vía de Cercanías entre Fuencarral y Tres Cantos (ADIF): sustitución de traviesas, carril y balasto en más de 8 km de la línea C‑4 para mejorar fiabilidad y reducir mantenimiento"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "La casi inexistencia de mercado residencial puede ofrecer oportunidades de compra en el futuro si se desarrollan proyectos logísticos o de vivienda. La mejora de la línea de Cercanías incrementará la conectividad con el centro de Madrid.",
+    "riesgos": "El suelo está condicionado por usos militares y logísticos que limitan el desarrollo urbano y la disponibilidad de vivienda. La falta de servicios y la escasa demanda hacen que la inversión sea poco líquida y con alto riesgo de estancamiento.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "obras_previstas",
+        "fuente": "ADIF",
+        "url": "https://www.adif.es/-/adif-invierte-12-millones-en-la-renovacion-de-la-via-fuencarral-tres-cantos",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

@@ -1,0 +1,298 @@
+[
+  {
+    "slug": "orcasitas",
+    "nombre": "Orcasitas",
+    "distrito": "usera",
+    "precio_m2_actual": 3308,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 7.62,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio obrero con mayoría de viviendas de protección oficial de los años 1970. La renta media por persona (≈11.300 €) está por debajo de la media de la ciudad y la población está envejecida (19 % mayores de 65 años) y con baja presencia de inmigrantes (8,3 %). La demanda procede de familias trabajadoras y compradores primerizos.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Rehabilitación de zonas verdes y parques de Orcasitas con una inversión de 1,8 M€ del Plan SURES",
+      "Recualificación de áreas interbloque entre Camino Viejo de Villaverde y avenida de Rafaela Ybarra (Plan SURES)",
+      "Reforma y adaptación normativa de los vestuarios del CDM Orcasitas"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Precios de compra aún moderados en comparación con distritos centrales y mejoras en espacios públicos que revalorizan el entorno. La baja presencia de inversores y la estabilidad demográfica permiten encontrar viviendas económicas con potencial de revalorización.",
+    "riesgos": "Parque de viviendas antiguo con necesidades de rehabilitación y posible retraso en la ejecución de obras públicas. El perfil socioeconómico bajo puede limitar la capacidad de absorción de incrementos de precios y la demanda de vivienda queda sujeta a incentivos públicos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/venta/vivienda/madrid-capital-barrios-orcasitas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://sures.madrid.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Salud – Indicadores sociodemográficos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ServiciosSociales/Ficheros/indicadores-usera.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "orcasur",
+    "nombre": "Orcasur",
+    "distrito": "usera",
+    "precio_m2_actual": 2480,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 10.16,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona de vivienda protegida próxima al hospital 12 de Octubre con renta media (≈9.700 €) inferior a la ciudad y presencia notable de inmigración (17,4 %). La población es joven y predominan familias trabajadoras.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Precios de entrada bajos en relación con otras áreas de Madrid y cercanía a equipamientos como el hospital 12 de Octubre. La revalorización a medio plazo se apoya en planes de regeneración urbana del distrito.",
+    "riesgos": "Elevada dependencia de vivienda de protección oficial y escasas intervenciones urbanísticas previstas. El bajo poder adquisitivo local limita la capacidad de absorción de subidas de precios y la zona puede sufrir estancamiento.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/venta/vivienda/madrid-capital-barrios-orcasur",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Salud – Indicadores sociodemográficos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ServiciosSociales/Ficheros/indicadores-usera.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "san-fermin",
+    "nombre": "San Fermín",
+    "distrito": "usera",
+    "precio_m2_actual": 3146,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 8.01,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio situado al sur junto al río Manzanares, con renta media (≈10.100 €) inferior a la media de Madrid y un 17,6 % de población inmigrante. Cuenta con viviendas sociales y nuevas promociones, población joven y familias con bajos ingresos.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Remodelación de tres plazuelas en la calle del Torcal con rampas, pavimentación y mobiliario urbano (250.000 €)",
+      "Intervenciones en seis plazas del barrio de San Fermín para mejorar accesibilidad y zonas verdes"
+    ],
+    "infraestructuras_previstas": [
+      "Construcción de una escuela infantil municipal en la avenida de la Orovilla con calle Silvina (11 aulas, 5,5 M€)"
+    ],
+    "oportunidad": "La ubicación cercana a Madrid Río y los planes municipales de renovación de espacios públicos mejoran el atractivo del barrio. El precio de compra es razonable y las nuevas dotaciones (escuela infantil) pueden atraer a jóvenes familias.",
+    "riesgos": "El barrio parte de una base socioeconómica débil y las mejoras podrían tardar en materializarse. La proximidad a la M‑30 conlleva ruido y contaminación, y el rendimiento depende de la consolidación de proyectos públicos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/venta/vivienda/madrid-capital-barrios-san-fermin",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Salud – Indicadores sociodemográficos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ServiciosSociales/Ficheros/indicadores-usera.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "almendrales",
+    "nombre": "Almendrales",
+    "distrito": "usera",
+    "precio_m2_actual": 3990,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 6.32,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio denso y bien comunicado junto a Legazpi y Madrid Río, con renta media (≈10.600 €) inferior a la media de la ciudad y un elevado porcentaje de inmigrantes (25,3 %). La población es joven y la oferta de vivienda es variada pero envejecida.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Construcción de un centro cultural de 2.400 m² con aulas, gimnasio y auditorio (7,8 M€)"
+    ],
+    "oportunidad": "La cercanía al centro y a Madrid Río genera fuerte demanda de alquiler. La construcción de un nuevo centro cultural y las políticas de regeneración del distrito pueden impulsar la revalorización.",
+    "riesgos": "Precios relativamente altos respecto a otros barrios del distrito y un parque de vivienda envejecido que requiere reformas. La población vulnerable puede generar fluctuaciones en la demanda y presión social frente a subidas de alquiler.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/venta/vivienda/madrid-capital-barrios-almendrales",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Salud – Indicadores sociodemográficos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ServiciosSociales/Ficheros/indicadores-usera.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "moscardo",
+    "nombre": "Moscardó",
+    "distrito": "usera",
+    "precio_m2_actual": 4101,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 6.73,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona residencial consolidada junto a la estación de Usera y al paseo de Santa María de la Cabeza. Ingreso medio por persona (≈10.800 €) bajo respecto a Madrid y con alta proporción de población inmigrante (25,6 %). Buenas comunicaciones y oferta de servicios atraen a inquilinos.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Reforma de la piscina exterior del CDM Moscardó"
+    ],
+    "oportunidad": "Es el barrio con precios de venta más altos del distrito pero con buena conectividad y atractivo para profesionales jóvenes. La reforma de las instalaciones deportivas puede incrementar el valor residencial.",
+    "riesgos": "Elevado precio de entrada y parque de viviendas antiguo con escaso stock de obra nueva. La capacidad de crecimiento puede verse limitada si no se acometen más proyectos de mejora.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/venta/vivienda/madrid-capital-barrios-moscardo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Plan SURES",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/AreasUrbanasYDesarrollo/PlanSures/Comision10_04_2025.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Salud – Indicadores sociodemográficos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ServiciosSociales/Ficheros/indicadores-usera.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "zofio",
+    "nombre": "Zofío",
+    "distrito": "usera",
+    "precio_m2_actual": 3603,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 6.99,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio de origen industrial con viviendas de los años 1960‑70. La renta media (≈10.000 €) es baja y la proporción de población inmigrante es elevada (24,3 %). Predominan familias jóvenes y trabajadores, con escasa obra nueva.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Precios moderados y proximidad al centro hacen que la zona sea atractiva para inversores que buscan rentabilidad por alquiler. El potencial de regeneración urbana es alto si se desarrollan equipamientos juveniles y espacios públicos.",
+    "riesgos": "Falta de proyectos de inversión confirmados y parque de vivienda envejecido. El entorno industrial y el nivel socioeconómico pueden limitar la revalorización a corto plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/venta/vivienda/madrid-capital-barrios-zofio",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Salud – Indicadores sociodemográficos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ServiciosSociales/Ficheros/indicadores-usera.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "pradolongo",
+    "nombre": "Pradolongo",
+    "distrito": "usera",
+    "precio_m2_actual": 3261,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 7.73,
+    "variacion_anual_pct": null,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio al sur del distrito con el gran parque de Pradolongo como pulmón verde. Tiene la renta media más baja del distrito (≈8.400 €) y la mayor proporción de población inmigrante (34,8 %), con un parque de vivienda de protección oficial y familias jóvenes.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Creación de un centro educativo medioambiental en el parque de Pradolongo para actividades de educación ambiental"
+    ],
+    "oportunidad": "Los precios asequibles y la abundancia de zonas verdes pueden atraer a familias y compradores con presupuesto limitado. La construcción del centro educativo medioambiental impulsa la oferta cultural y educativa.",
+    "riesgos": "El barrio sufre elevados índices de vulnerabilidad socioeconómica y la mayor presencia de inmigrantes. La apreciación de precios puede ser lenta y depende del éxito de proyectos públicos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/venta/vivienda/madrid-capital-barrios-pradolongo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Madrid Salud – Indicadores sociodemográficos",
+        "url": "https://www.madrid.es/UnidadesDescentralizadas/ServiciosSociales/Ficheros/indicadores-usera.pdf",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

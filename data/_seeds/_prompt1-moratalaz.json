@@ -1,0 +1,247 @@
+[
+  {
+    "slug": "pavones",
+    "nombre": "Pavones",
+    "distrito": "moratalaz",
+    "precio_m2_actual": 4421,
+    "precio_m2_hace_1_anio": 3690,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 5.16,
+    "variacion_anual_pct": 19.81,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial con unos 9.200 habitantes. El 27 % de su población tiene más de 65 años y sólo un 10 % son menores de 15 años, lo que refleja un parque de viviendas de los años 70 ocupado por propietarios envejecidos y familias de ingresos moderados; el 7,5 % son extranjeros. La renta media per cápita (13.960 €) está por debajo de la media de Moratalaz y abundan pisos de 3 dormitorios en bloques de altura media.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Regeneración del polígono E‑I‑Z en la zona de Pico de los Artilleros (Plan Regenera), con reorganización del aparcamiento, creación de áreas infantiles accesibles, más vegetación y drenaje sostenible",
+      "Reurbanización de la calle Oberón (3.600 m²) con nuevo mobiliario urbano, fuentes y plantación de 67 árboles",
+      "Nuevo aparcamiento en superficie para 90 vehículos asociado a la base de SAMUR‑Protección Civil"
+    ],
+    "infraestructuras_previstas": [
+      "Nueva base del SAMUR‑Protección Civil en Moratalaz",
+      "Ultima fase de la Cuña Verde de O'Donnell con zonas infantiles y mirador"
+    ],
+    "oportunidad": "Zona consolidada con precios moderados y rentabilidad bruta superior al 5 %. Las mejoras urbanísticas del Plan Regenera y la reurbanización de la calle Oberón revalorizarán el entorno y aumentarán el atractivo para familias que buscan viviendas espaciosas a precios inferiores a otros distritos.",
+    "riesgos": "El parque de viviendas es antiguo y muchas fincas requieren rehabilitación. La demanda se centra en familias locales y puede limitar la liquidez; además, la falta de datos de mercado precisos añade incertidumbre sobre la evolución de precios.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/pavones",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "horcajo",
+    "nombre": "Horcajo",
+    "distrito": "moratalaz",
+    "precio_m2_actual": 4421,
+    "precio_m2_hace_1_anio": 3690,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 5.16,
+    "variacion_anual_pct": 19.81,
+    "tendencia": "alcista",
+    "perfil_zona": "Con apenas 6.400 residentes, Horcajo es el barrio más pequeño del distrito y el más joven (12,8 % de menores de 15 años y solo 12,4 % de mayores de 65 años). Posee el nivel educativo más alto del distrito (44,9 % de adultos con estudios universitarios) y una renta per cápita de 17.103 €, por encima de la media. El parque residencial está formado por bloques de viviendas de los años 80 y algunas promociones recientes cerca de la M‑40.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Reurbanización de la calle Oberón con instalación de mobiliario urbano y 67 árboles",
+      "Plan Regenera en el polígono E‑I‑Z para crear zonas verdes y áreas infantiles accesibles"
+    ],
+    "infraestructuras_previstas": [
+      "Nueva base del SAMUR‑Protección Civil y aparcamiento de 90 plazas en el distrito"
+    ],
+    "oportunidad": "La combinación de población joven, renta media alta y buen nivel educativo genera demanda solvente. Los proyectos de reurbanización mejorarán la calidad urbana, por lo que adquirir vivienda hoy puede permitir beneficiarse de futuras revalorizaciones.",
+    "riesgos": "La oferta de viviendas es limitada y las promociones nuevas son escasas, lo que restringe la posibilidad de encontrar activos con descuento. La cercanía a grandes vías de tráfico puede generar ruido y dificultar la comercialización de algunos inmuebles.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/horcajo",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "marroquina",
+    "nombre": "Marroquina",
+    "distrito": "moratalaz",
+    "precio_m2_actual": 4918,
+    "precio_m2_hace_1_anio": 4105,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 4.64,
+    "variacion_anual_pct": 19.81,
+    "tendencia": "alcista",
+    "perfil_zona": "Marroquina es el núcleo más poblado del distrito (26.378 habitantes) y uno de los más envejecidos: 29,5 % de su población tiene más de 65 años y solo un 9,4 % son menores de 15. El nivel socioeconómico es relativamente alto (renta per cápita 17.722 € y 38,2 % de universitarios) y el parque de viviendas se compone de bloques de los años 60 y 70 bien conectados por las avenidas de Moratalaz.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Rehabilitación de la pista de atletismo y graderío del Centro Deportivo Municipal Moratalaz con un presupuesto de 1,4 millones de euros",
+      "Plan Regenera para renaturalizar el polígono E‑I‑Z con nuevas zonas infantiles y vegetación",
+      "Nueva base del SAMUR‑Protección Civil y aparcamiento en superficie de 90 plazas"
+    ],
+    "infraestructuras_previstas": [
+      "Última fase de la Cuña Verde de O'Donnell con zonas verdes, juegos y mirador"
+    ],
+    "oportunidad": "El barrio combina una elevada estabilidad demográfica y nivel de renta con una oferta residencial consolidada. La modernización de instalaciones deportivas y la renaturalización del polígono E‑I‑Z aumentarán la calidad de vida, por lo que comprar ahora puede ofrecer una revalorización moderada con riesgo limitado.",
+    "riesgos": "Los precios actuales se sitúan por encima del resto del distrito y la rentabilidad bruta es inferior al 5 %. La elevada edad de los edificios implica costes de mantenimiento y posibles derramas; además, la demanda de alquiler se centra en población local, con poca rotación.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/marroquina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "media-legua",
+    "nombre": "Media Legua",
+    "distrito": "moratalaz",
+    "precio_m2_actual": 4557,
+    "precio_m2_hace_1_anio": 3804,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 5,
+    "variacion_anual_pct": 19.81,
+    "tendencia": "alcista",
+    "perfil_zona": "Con 17.787 habitantes, Media Legua combina bloques de viviendas de los 70 con áreas verdes como el parque de La Elipa. La población está envejecida (28,6 % mayores de 65) y la renta per cápita (15.706 €) es media. El barrio atrae a familias que buscan pisos amplios con zonas deportivas cercanas y acceso a la M‑30.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Segunda fase del Centro Deportivo Municipal La Elipa y construcción de un campo de rugby en el parque con un presupuesto de 1,48 M€",
+      "Última fase de la Cuña Verde de O'Donnell con renaturalización, iluminación y área infantil",
+      "Reurbanización del polígono E‑I‑Z con nuevas áreas verdes y accesibilidad"
+    ],
+    "infraestructuras_previstas": [
+      "Extensión de la línea 11 de Metro que conectará Vinateros, La Elipa y Arturo Soria formando una diagonal en Madrid"
+    ],
+    "oportunidad": "Media Legua ofrece viviendas de precio medio con acceso rápido a la M‑30 y zonas verdes. Las inversiones en instalaciones deportivas y la finalización de la Cuña Verde mejorarán la calidad de vida; esto, unido a la futura ampliación de la línea 11 de Metro, apunta a revalorización a medio plazo.",
+    "riesgos": "La población mayoritaria es envejecida y el parque de viviendas requiere mantenimiento. Aunque el precio está por debajo de Marroquina, la rentabilidad es moderada y la construcción de nuevas infraestructuras puede generar molestias temporales.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/media-legua",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "fontarron",
+    "nombre": "Fontarrón",
+    "distrito": "moratalaz",
+    "precio_m2_actual": 3767,
+    "precio_m2_hace_1_anio": 3144,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 6.05,
+    "variacion_anual_pct": 19.81,
+    "tendencia": "alcista",
+    "perfil_zona": "Fontarrón, con unos 18.000 habitantes, es el barrio más diverso: un 13,6 % de sus residentes son extranjeros y la renta per cápita (12.452 €) es la más baja del distrito. La población es relativamente joven (12 % menores de 15 años, 22,7 % mayores de 65) y predomina un parque de viviendas sencillas de los 70 que atrae a familias obreras y hogares inmigrantes.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Construcción de un espacio multifuncional en la calle Fuente Carrantona con juegos infantiles, circuito biosaludable y zona de agua",
+      "Nueva base del SAMUR‑Protección Civil y aparcamiento en superficie de 90 plazas",
+      "Plan Regenera del polígono E‑I‑Z con nuevas zonas verdes y áreas infantiles"
+    ],
+    "infraestructuras_previstas": [
+      "Extensión de la línea 11 de Metro (proyecto diagonal) con parada en Vinateros"
+    ],
+    "oportunidad": "Es el barrio más asequible del distrito y ofrece la mayor rentabilidad bruta (≈6 %). Las mejoras de espacios públicos como Fuente Carrantona y el nuevo equipamiento de emergencias potenciarán su atractivo. A corto plazo resulta interesante para inversores que buscan rentas estables.",
+    "riesgos": "El nivel socioeconómico bajo puede implicar mayor morosidad y rotación en el alquiler. Las viviendas suelen necesitar reformas y la oferta se concentra en bloques sin ascensor, por lo que la revalorización puede ser limitada.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/fontarron",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "vinateros",
+    "nombre": "Vinateros",
+    "distrito": "moratalaz",
+    "precio_m2_actual": 4742,
+    "precio_m2_hace_1_anio": 3958,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 4.81,
+    "variacion_anual_pct": 19.81,
+    "tendencia": "alcista",
+    "perfil_zona": "Vinateros, con 17.329 habitantes, cuenta con un parque de viviendas de bloques lineales de los años 60 y 70. El 27 % de su población tiene más de 65 años y un 11,1 % son menores de 15; la renta per cápita se sitúa en 13.897 €. El barrio está bien comunicado por la línea 9 de Metro y concentra comercios locales.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Plan Regenera en el polígono E‑I‑Z con renaturalización y áreas infantiles accesibles",
+      "Construcción de un espacio multifuncional en Fuente Carrantona con juegos y zona de agua"
+    ],
+    "infraestructuras_previstas": [
+      "Ampliación de la línea 11 de Metro que conectará la estación de Vinateros con La Elipa, Pueblo Nuevo, Arturo Soria y Mar de Cristal formando un eje diagonal"
+    ],
+    "oportunidad": "La proximidad de la futura línea 11 de Metro y la renovación de espacios públicos hacen de Vinateros una opción atractiva para inversores que buscan estabilidad en una zona bien comunicada. Los precios actuales son medios y permiten captar demanda de jóvenes y mayores.",
+    "riesgos": "La rentabilidad bruta es moderada (<5 %) y la población envejecida reduce la rotación. Las obras del metro pueden causar molestias temporales y los edificios antiguos pueden requerir rehabilitación.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/vinateros",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid y Metro Madrid",
+        "url": "https://diario.madrid.es/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

@@ -61,8 +61,10 @@ export default async function DistritoPage({ params }: Props) {
   if (!distrito) notFound()
 
   const barrios = getBarriosByDistrito(slug)
-  const historial = generateMockHistorial(distrito.precioMedio, distrito.variacionAnual)
-  const variacion = distrito.variacionAnual
+  const historial = distrito.precioMedio != null && distrito.variacionAnual != null
+    ? generateMockHistorial(distrito.precioMedio, distrito.variacionAnual)
+    : []
+  const variacion = distrito.variacionAnual ?? 0
   const positiva = variacion >= 2
   const negativa = variacion <= -1
   const TrendIcon = positiva ? TrendingUp : negativa ? TrendingDown : Minus
@@ -245,7 +247,7 @@ export default async function DistritoPage({ params }: Props) {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
               {barrios.map((b) => {
-                const subiendo = b.variacionAnual >= 0
+                const subiendo = (b.variacionAnual ?? 0) >= 0
                 return (
                   <Link
                     key={b.slug}
@@ -256,11 +258,11 @@ export default async function DistritoPage({ params }: Props) {
                       {b.nombre}
                     </p>
                     <p className="text-lg font-bold text-slate-900 tabular-nums">
-                      {b.precioMedio.toLocaleString('es-ES')}
+                      {b.precioMedio != null ? b.precioMedio.toLocaleString('es-ES') : '—'}
                       <span className="text-xs font-normal text-slate-400 ml-0.5">€/m²</span>
                     </p>
                     <p className={`text-xs font-semibold tabular-nums mt-1 ${subiendo ? 'text-emerald-600' : 'text-rose-500'}`}>
-                      {subiendo ? '+' : ''}{b.variacionAnual.toFixed(1)}%
+                      {b.variacionAnual != null ? `${subiendo ? '+' : ''}${b.variacionAnual.toFixed(1)}%` : '—'}
                     </p>
                   </Link>
                 )

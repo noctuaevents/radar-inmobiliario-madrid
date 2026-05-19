@@ -1,0 +1,361 @@
+[
+  {
+    "slug": "gaztambide",
+    "nombre": "Gaztambide",
+    "distrito": "chamberi",
+    "precio_m2_actual": 7797,
+    "precio_m2_hace_1_anio": 6162,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 3.69,
+    "variacion_anual_pct": 26.54,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio eminentemente residencial con mezcla de clases medias y estudiantes por la proximidad al intercambiador de Moncloa y la Universidad Complutense. Las viviendas son mayoritariamente pisos de mediados del siglo XX en edificios de varias alturas y algunos bloques modernos. Al igual que el conjunto de Chamberí, presenta un envejecimiento poblacional elevado y población inmigrante dedicada a servicios de cuidados.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Adecuación de la zona infantil de los jardines de la plaza del Conde del Valle de Suchil (inversión de 97.000 €)",
+      "Reformas de aceras y mejora de la accesibilidad en la vía pública del distrito (370.000 €)",
+      "Mejora y adecuación de entornos escolares, con una inversión de 500.000 €"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El fuerte incremento anual del precio sugiere un mercado alcista apoyado por la demanda estudiantil y la proximidad a Moncloa. Las actuaciones municipales para mejorar el espacio público y los entornos escolares pueden revalorizar la zona. La rentabilidad bruta ronda el 3,7 %, por encima de la media del distrito.",
+    "riesgos": "La subida de precios puede reducir la rentabilidad a medio plazo si la demanda se frena. El parque de viviendas es antiguo, lo que obliga a asumir costes de rehabilitación. La escasez de obra nueva limita la oferta y aumenta la competencia por viviendas de calidad.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/segunda-mano/madrid-capital/gaztambide-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/gaztambide-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Diario de Madrid)",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-apuesta-por-el-distrito-de-chamberi-con-mas-presupuesto-inversion-y-nuevos-equipamientos/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/UnidadWeb/Contenidos/Publicaciones/TemaServiciosSociales/PlanMadridConvivenciaSocial/CiudadMadrid/chamberi.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "BOE",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9175",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "arapiles",
+    "nombre": "Arapiles",
+    "distrito": "chamberi",
+    "precio_m2_actual": 8958,
+    "precio_m2_hace_1_anio": 7848,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 25,
+    "rentabilidad_bruta_pct": 3.35,
+    "variacion_anual_pct": 14.14,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona consolidada con población de clase media y alta, viviendas en edificios clásicos del siglo XIX y XX y calles comerciales. La presencia de centros educativos y de ocio atrae tanto a familias como a jóvenes. Se observa el envejecimiento poblacional característico de Chamberí y una notable presencia de población extranjera dedicada al cuidado de mayores y al servicio doméstico.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Intervención en el Centro Cultural Galileo para mejorar la accesibilidad y ampliar la zona de estudio",
+      "Reforma de la residencia de mayores de Santa Engracia (1,2 millones €)",
+      "Reforma de equipamientos y mobiliario de los centros de mayores del distrito"
+    ],
+    "infraestructuras_previstas": [
+      "Apertura de una nueva base del SAMUR-Protección Civil en el distrito"
+    ],
+    "oportunidad": "El barrio combina oferta comercial y cultural con una posición central, lo que mantiene una alta demanda tanto de compra como de alquiler. Las inversiones en el Centro Cultural Galileo y en equipamientos sociales aumentan el atractivo para residentes con nivel adquisitivo medio–alto. La rentabilidad bruta se sitúa alrededor del 3,3 %.",
+    "riesgos": "La escasez de viviendas disponibles y los altos precios pueden limitar la capacidad de revalorización. Muchas viviendas requieren rehabilitación y carecen de ascensor. Las medidas futuras de regulación de alquiler podrían afectar la rentabilidad.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/segunda-mano/madrid-capital/arapiles-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/arapiles-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Diario de Madrid)",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-apuesta-por-el-distrito-de-chamberi-con-mas-presupuesto-inversion-y-nuevos-equipamientos/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/UnidadWeb/Contenidos/Publicaciones/TemaServiciosSociales/PlanMadridConvivenciaSocial/CiudadMadrid/chamberi.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "BOE",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9175",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "trafalgar",
+    "nombre": "Trafalgar",
+    "distrito": "chamberi",
+    "precio_m2_actual": 9514,
+    "precio_m2_hace_1_anio": 8738,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 25,
+    "rentabilidad_bruta_pct": 3.15,
+    "variacion_anual_pct": 8.88,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio céntrico con calles comerciales y edificios tradicionales rehabilitados. Alberga la plaza de Olavide y zonas peatonales que atraen a familias jóvenes y profesionales. Como el resto de Chamberí, combina viviendas señoriales con pisos interiores más económicos y registra población envejecida junto a nuevos residentes extranjeros.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reforma integral de la plaza de Olavide y su entorno",
+      "Mejora de la glorieta de Álvarez de Castro",
+      "Remodelación de la calle de Alonso Cano (1,8 millones €)"
+    ],
+    "infraestructuras_previstas": [
+      "Continuación de los trabajos de reforma del parque de bomberos de Santa Engracia",
+      "Reforma de la comisaría de Policía Municipal en el distrito"
+    ],
+    "oportunidad": "La ubicación céntrica, la presencia de zonas peatonales y la renovación de plazas y calles refuerzan el atractivo para compradores e inquilinos. El barrio ofrece una rentabilidad bruta de algo más del 3 % con potencial de revalorización gracias a las mejoras urbanas. La demanda se mantiene alta por la oferta de ocio y cercanía a zonas de oficinas.",
+    "riesgos": "Los precios ya elevados dejan menor margen de revalorización, y la fuerte subida en los últimos cinco años puede moderarse. La disponibilidad de viviendas es limitada y la competencia por los mejores inmuebles genera sobreoferta. El ruido y la saturación en zonas de ocio pueden restar atractivo a ciertas calles.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/segunda-mano/madrid-capital/trafalgar-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/trafalgar-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Diario de Madrid)",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-apuesta-por-el-distrito-de-chamberi-con-mas-presupuesto-inversion-y-nuevos-equipamientos/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/UnidadWeb/Contenidos/Publicaciones/TemaServiciosSociales/PlanMadridConvivenciaSocial/CiudadMadrid/chamberi.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "BOE",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9175",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "almagro",
+    "nombre": "Almagro",
+    "distrito": "chamberi",
+    "precio_m2_actual": 10914,
+    "precio_m2_hace_1_anio": 11056,
+    "precio_m2_hace_5_anios": 11346,
+    "precio_m2_alquiler": 25,
+    "rentabilidad_bruta_pct": 2.75,
+    "variacion_anual_pct": -1.28,
+    "tendencia": "estable",
+    "perfil_zona": "Área con las viviendas más exclusivas del distrito; abundan palacetes y edificios modernistas ocupados por embajadas y sedes corporativas. La población es de alto poder adquisitivo y existe un parque de viviendas antiguo pero bien conservado. El envejecimiento demográfico y la presencia de personal de servicio extranjero son rasgos comunes de Chamberí.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Remodelación integral de la plaza de Chamberí, con reordenación del espacio y renovación completa de pavimentos y mobiliario",
+      "Creación de una nueva fuente ornamental y plantación de 14 nuevos árboles en la plaza de Chamberí",
+      "Restauración y reubicación del templete de música y de las esculturas del recinto"
+    ],
+    "infraestructuras_previstas": [
+      "Reapertura del frontón Beti Jai como centro de interpretación y equipamiento cultural",
+      "Instalación de nuevo mobiliario urbano e iluminación LED en la plaza de Chamberí",
+      "Adecuación de entornos escolares y apertura de un punto de información en la calle Alonso Cano"
+    ],
+    "oportunidad": "Almagro ofrece estabilidad y seguridad patrimonial; los precios muestran ligera caída, lo que puede abrir oportunidades de compra en un mercado tradicionalmente premium. Las obras de remodelación de la plaza de Chamberí y la recuperación del frontón Beti Jai mejorarán la calidad urbana y consolidan su posición como enclave de alto valor.",
+    "riesgos": "La rentabilidad por alquiler es la más baja del distrito debido a los altos precios de adquisición. Las viviendas de gran superficie y calidad requieren inversión inicial elevada. La demanda es limitada al segmento de lujo y puede reaccionar con lentitud a cambios de ciclo económico.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/segunda-mano/madrid-capital/almagro-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/almagro-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "El Ayuntamiento de Madrid (Diario de Madrid)",
+        "url": "https://www.eldiariodemadrid.es/articulo/madrid/remodelacion-plaza-chamberi-madrid-2025/20251030144320113103.html",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/UnidadWeb/Contenidos/Publicaciones/TemaServiciosSociales/PlanMadridConvivenciaSocial/CiudadMadrid/chamberi.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "BOE",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9175",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "rios-rosas",
+    "nombre": "Ríos Rosas",
+    "distrito": "chamberi",
+    "precio_m2_actual": 9195,
+    "precio_m2_hace_1_anio": 7964,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3,
+    "variacion_anual_pct": 15.46,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio bien comunicado próximo al centro financiero de AZCA y al Paseo de la Castellana, con viviendas de tamaño medio en edificios de los años 60 y 70. La población es de profesionales de nivel adquisitivo medio–alto y se observa el envejecimiento general del distrito, con presencia de trabajadores extranjeros en el sector servicios. Las zonas verdes como el parque Enrique Herreros mejoran la calidad de vida.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación de la calle de Alonso Cano con inversión de 1,8 millones €",
+      "Reforma del parque de bomberos de Santa Engracia (1,8 millones €)",
+      "Reforma de la comisaría de Policía Municipal (600.000 €)"
+    ],
+    "infraestructuras_previstas": [
+      "Mejoras en zonas verdes como el parque José Luis Rodríguez Sampedro y el parque Enrique Herreros",
+      "Adecuación de un local en Alonso Cano como punto de información del distrito",
+      "Renovación de equipamientos y mobiliario de centros de mayores"
+    ],
+    "oportunidad": "Su cercanía a centros de negocios y buenas conexiones de transporte aseguran demanda continua de vivienda. Las reformas en la calle Alonso Cano y en equipamientos de seguridad y emergencias incrementarán el valor del barrio. La rentabilidad bruta ronda el 3 %, con potencial de crecimiento gracias a los proyectos urbanísticos.",
+    "riesgos": "La dependencia de la demanda de profesionales puede hacer más volátil el mercado ante crisis económicas. La oferta residencial es limitada y muchas viviendas necesitan modernización. La subida de precios puede moderarse tras varios años de crecimiento elevado.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/segunda-mano/madrid-capital/rios-rosas-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/rios-rosas-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Diario de Madrid)",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-apuesta-por-el-distrito-de-chamberi-con-mas-presupuesto-inversion-y-nuevos-equipamientos/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/UnidadWeb/Contenidos/Publicaciones/TemaServiciosSociales/PlanMadridConvivenciaSocial/CiudadMadrid/chamberi.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "BOE",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9175",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "vallehermoso",
+    "nombre": "Vallehermoso",
+    "distrito": "chamberi",
+    "precio_m2_actual": 8394,
+    "precio_m2_hace_1_anio": 7352,
+    "precio_m2_hace_5_anios": 5521,
+    "precio_m2_alquiler": 22,
+    "rentabilidad_bruta_pct": 3.15,
+    "variacion_anual_pct": 14.17,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial con mezcla de edificios de mediados del siglo XX y promociones recientes. La cercanía al complejo deportivo de Vallehermoso y a varios hospitales atrae a familias jóvenes y profesionales. Presenta envejecimiento poblacional y creciente presencia de residentes extranjeros que trabajan en servicios de cuidado, acorde con la tendencia general de Chamberí.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Redacción del proyecto para un nuevo centro cultural y la primera biblioteca municipal del distrito en la avenida de Islas Filipinas (250.000 €)",
+      "Renovación de los parques José Luis Rodríguez Sampedro y Enrique Herreros",
+      "Renovación del área infantil del parque Enrique Herreros y de los jardines de la plaza del Conde del Valle de Suchil"
+    ],
+    "infraestructuras_previstas": [
+      "Adecuación de entornos escolares y mejoras en centros educativos del distrito",
+      "Renovación de equipamientos y mobiliario en centros de mayores",
+      "Puesta en marcha de actuaciones de accesibilidad en edificios municipales"
+    ],
+    "oportunidad": "Vallehermoso combina precios algo más contenidos con proyección de crecimiento gracias a la creación de un centro cultural y una biblioteca, así como la renovación de parques. La rentabilidad bruta (≈3,15 %) es competitiva y la demanda de alquiler se mantiene alta por la cercanía a instalaciones deportivas y hospitales.",
+    "riesgos": "El parque de viviendas es heterogéneo, con muchos pisos antiguos que requieren rehabilitación. La variación de precios puede moderarse tras varios años de alzas. La materialización del nuevo centro cultural podría retrasarse, afectando las expectativas de revalorización.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/segunda-mano/madrid-capital/vallehermoso-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/vallehermoso-barrios",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid (Diario de Madrid)",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-apuesta-por-el-distrito-de-chamberi-con-mas-presupuesto-inversion-y-nuevos-equipamientos/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "perfil_zona",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://www.madrid.es/UnidadWeb/Contenidos/Publicaciones/TemaServiciosSociales/PlanMadridConvivenciaSocial/CiudadMadrid/chamberi.pdf",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "BOE",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9175",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

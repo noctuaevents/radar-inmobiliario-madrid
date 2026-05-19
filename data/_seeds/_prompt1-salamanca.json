@@ -1,0 +1,275 @@
+[
+  {
+    "slug": "recoletos",
+    "nombre": "Recoletos",
+    "distrito": "salamanca",
+    "precio_m2_actual": 11229,
+    "precio_m2_hace_1_anio": 12450,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 25,
+    "rentabilidad_bruta_pct": 2.67,
+    "variacion_anual_pct": -9.81,
+    "tendencia": "bajista",
+    "perfil_zona": "Área céntrica con alto nivel de renta; población de 15 846 habitantes con edad media de 45,5 años y 18,2 % de residentes extranjeros. Viviendas señoriales y rehabilitadas atraen a ejecutivos y compradores internacionales.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reforma integral del aparcamiento de Plaza de Colón: concesión para rehabilitar y explotar el aparcamiento subterráneo, con inversión mínima de 6,7 M€ y plazo de 16 meses"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Zona prime con escasez de oferta y fuerte demanda de compradores de alto poder adquisitivo; los precios han bajado respecto al año anterior y ofrecen oportunidades de entrada en un mercado estable a largo plazo. La tasa de alquiler es alta porque el barrio atrae a profesionales con contratos cortos.",
+    "riesgos": "Elevado precio medio y volatilidad en el corto plazo, con variaciones negativas anuales; posibles restricciones urbanísticas y costes de rehabilitación en edificios protegidos. Baja rentabilidad bruta en relación con barrios menos céntricos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/recoletos/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-aprueba-la-concesion-para-la-reforma-del-aparcamiento-de-plaza-de-colon/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.telemadrid.es/noticias/madrid/NO-habra-zonas-tensionadas-en-Madrid-por-la-ley-de-vivienda-0-2528647144--20230915061144.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "goya",
+    "nombre": "Goya",
+    "distrito": "salamanca",
+    "precio_m2_actual": 11445,
+    "precio_m2_hace_1_anio": 9732,
+    "precio_m2_hace_5_anios": 7351,
+    "precio_m2_alquiler": 24,
+    "rentabilidad_bruta_pct": 2.52,
+    "variacion_anual_pct": 17.6,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio denso de casi 29 945 habitantes, edad media de 45,7 años y 15,1 % de población extranjera. Edificios de mediados del siglo XX y comercios atraen a familias de clase media y profesionales.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Rehabilitación integral de la plaza Salvador Dalí y calles Lombía y Fernán González: renovación de pavimentos, jardineras, iluminación y áreas de juegos, plantación de 33 árboles y 4.736 arbustos, con 1,5 M€ y fin en verano de 2026"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Subida de precios anual significativa muestra dinamismo del barrio. La demanda de alquiler es alta por su buena conexión con metro y servicios y su oferta de viviendas amplias. Oportunidad para comprar y reformar pisos de los años 60 con potencial de revalorización.",
+    "riesgos": "Incremento rápido de precios puede generar sobrevaloración; obras urbanas pueden generar molestias temporales. Rentabilidad moderada y normativa municipal sobre pisos turísticos pueden limitar ingresos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/goya/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-inicia-la-rehabilitacion-de-la-plaza-salvador-dali/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.telemadrid.es/noticias/madrid/NO-habra-zonas-tensionadas-en-Madrid-por-la-ley-de-vivienda-0-2528647144--20230915061144.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "fuente-del-berro",
+    "nombre": "Fuente del Berro",
+    "distrito": "salamanca",
+    "precio_m2_actual": 8769,
+    "precio_m2_hace_1_anio": 6961,
+    "precio_m2_hace_5_anios": 7429,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.15,
+    "variacion_anual_pct": 25.97,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial junto al parque Quinta del Berro con 21 249 habitantes. Edad media de 46,2 años y 13 % de población extranjera; viviendas de tamaño medio y ambiente familiar.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Actuaciones de accesibilidad en la colonia Fuente del Berro Fomento Iturbe y entorno de la Quinta del Berro para mejorar pavimento y accesos, asumidas por la Dirección General de Conservación de Carreteras"
+    ],
+    "infraestructuras_previstas": [
+      "Proyecto Parque Ventas: plataforma verde de 16.370 m² sobre la M-30 que conectará Salamanca y Ciudad Lineal, con 1.060 árboles y 48.800 arbustos y final en primavera 2027"
+    ],
+    "oportunidad": "Precio de venta aún por debajo de otros barrios del distrito y fuerte subida anual ofrecen margen de revalorización. Entorno verde y tranquilidad atraen a familias y expatriados que buscan proximidad al centro. Rentabilidad bruta superior a la media del distrito.",
+    "riesgos": "Barrio menos consolidado que el núcleo de Salamanca y con limitada actividad comercial; valores dependen del éxito de las mejoras urbanas. Posibles retrasos en las obras de accesibilidad y del proyecto Parque Ventas.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/fuente-del-berro/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "BOCM",
+        "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/02/10/III-37.PDF",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-convertira-la-m-30-en-un-parque-sobre-ventas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.telemadrid.es/noticias/madrid/NO-habra-zonas-tensionadas-en-Madrid-por-la-ley-de-vivienda-0-2528647144--20230915061144.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "guindalera",
+    "nombre": "Guindalera",
+    "distrito": "salamanca",
+    "precio_m2_actual": 7613,
+    "precio_m2_hace_1_anio": 6305,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 23,
+    "rentabilidad_bruta_pct": 3.63,
+    "variacion_anual_pct": 20.74,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona residencial con 42 306 habitantes y edad media de 46 años; 11,5 % de residentes extranjeros. Viviendas de primera mitad del siglo XX, familias jóvenes y rentas medias forman la base social.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Construcción de edificio municipal multifuncional en calle Francisco Remiro 21 (centro de día, escuela infantil, centro de mayores y ludoteca), 5.500 m² y 9,6 M€ cofinanciados con fondos Next Generation, final a comienzos de 2026",
+      "Urbanización del ámbito Club Santiago: finalizadas las obras en febrero 2026, con 13.500 m² de viario, 470 m² de zonas verdes, 150 aparcamientos y 96 árboles"
+    ],
+    "infraestructuras_previstas": [
+      "Proyecto Parque Ventas: plataforma verde sobre la M-30 que reordenará calles Alejandro González y Marqués de Mondéjar y habilitará una pasarela accesible"
+    ],
+    "oportunidad": "Los precios siguen siendo los más bajos del distrito y el crecimiento anual es fuerte, lo que ofrece potencial de revalorización. Barrio con gran población y proyectos de equipamientos públicos que impulsarán la calidad de vida. La rentabilidad bruta supera el 3 %.",
+    "riesgos": "Transformaciones urbanas y construcción de equipamientos pueden generar molestias y limitaciones temporales. Mercado menos consolidado con riesgo de estancamiento a largo plazo si no se acompaña de mejora económica. Inversión pública sujeta a retrasos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/guindalera/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/un-edificio-municipal-en-francisco-remiro-21-alojara-escuela-infantil-centro-de-mayores-y-otras-dotaciones/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/finalizan-las-obras-de-urbanizacion-del-ambito-club-santiago/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-convertira-la-m-30-en-un-parque-sobre-ventas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.telemadrid.es/noticias/madrid/NO-habra-zonas-tensionadas-en-Madrid-por-la-ley-de-vivienda-0-2528647144--20230915061144.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "lista",
+    "nombre": "Lista",
+    "distrito": "salamanca",
+    "precio_m2_actual": 11263,
+    "precio_m2_hace_1_anio": 9858,
+    "precio_m2_hace_5_anios": 5653,
+    "precio_m2_alquiler": 25,
+    "rentabilidad_bruta_pct": 2.66,
+    "variacion_anual_pct": 14.25,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio de 21 211 habitantes con edad media de 45,3 años y 15,1 % de extranjeros. Predominan pisos de los años 50 70 con pequeños comercios y servicios; atrae a profesionales jóvenes y familias con buen nivel adquisitivo.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Proyecto Parque Ventas: plataforma verde sobre la M-30 con mejoras de accesos peatonales y reordenación viaria en el entorno de las calles Alejandro González y Marqués de Mondéjar"
+    ],
+    "oportunidad": "La revalorización de casi el 14 % anual y la proximidad a las zonas más exclusivas del distrito convierten a Lista en un candidato interesante para inversores que busquen crecimiento a medio plazo. La oferta de alquiler es muy demandada por profesionales que trabajan en el centro.",
+    "riesgos": "Elevado nivel de precios respecto a barrios cercanos y poca oferta de obra nueva; la rentabilidad bruta es moderada. La zona puede verse afectada por las molestias de obras de infraestructuras cercanas y cambios normativos sobre arrendamientos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/lista/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/madrid-convertira-la-m-30-en-un-parque-sobre-ventas/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.telemadrid.es/noticias/madrid/NO-habra-zonas-tensionadas-en-Madrid-por-la-ley-de-vivienda-0-2528647144--20230915061144.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "castellana",
+    "nombre": "Castellana",
+    "distrito": "salamanca",
+    "precio_m2_actual": 12102,
+    "precio_m2_hace_1_anio": 11244,
+    "precio_m2_hace_5_anios": 8665,
+    "precio_m2_alquiler": 26,
+    "rentabilidad_bruta_pct": 2.58,
+    "variacion_anual_pct": 7.63,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio exclusivo en torno al Paseo de la Castellana con 17 297 habitantes, edad media de 44,6 años y 18 % de población extranjera. Alta concentración de oficinas y viviendas modernas atrae a directivos y expatriados.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "El mercado se mantiene alcista gracias a la presencia de empresas y embajadas y a la escasez de viviendas; la demanda de alquiler premium es constante. Compra para reposicionamiento o vivienda de lujo ofrece estabilidad y capitalización a largo plazo.",
+    "riesgos": "Precios muy altos limitan el potencial de rentabilidad; eventuales crisis económicas pueden afectar la demanda de oficinas y pisos de lujo. Las obras de infraestructuras en avenidas cercanas (paseo de la Castellana) podrían generar molestias.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/comprar/vivienda/castellana/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "zona_tensionada",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.telemadrid.es/noticias/madrid/NO-habra-zonas-tensionadas-en-Madrid-por-la-ley-de-vivienda-0-2528647144--20230915061144.html",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

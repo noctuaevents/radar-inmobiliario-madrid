@@ -1,0 +1,303 @@
+[
+  {
+    "slug": "los-carmenes",
+    "nombre": "Los Cármenes",
+    "distrito": "latina",
+    "precio_m2_actual": 4116,
+    "precio_m2_hace_1_anio": 3808,
+    "precio_m2_hace_5_anios": 3184,
+    "precio_m2_alquiler": 18,
+    "rentabilidad_bruta_pct": 5.25,
+    "variacion_anual_pct": 8.09,
+    "tendencia": "estable",
+    "perfil_zona": "Barrio residencial consolidado con unas 7.500 viviendas, en su mayoría bloques de pisos construidos en las décadas de 1960‑1970. La población ronda los 17.600 habitantes, con predominio de edades entre 50 y 65 años y clase media. La oferta inmobiliaria es sobre todo vivienda de segunda mano de 60‑80 m².",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Soterramiento de la autovía A‑5 y creación del Paseo Verde del Suroeste, con túnel y nuevo bulevar peatonal que unirá Lucero, Aluche y Águilas con Campamento (finalización prevista en noviembre de 2026)"
+    ],
+    "infraestructuras_previstas": [
+      "Carriles bus‑VAO y reurbanización de la A‑5 dentro del Paseo Verde del Suroeste"
+    ],
+    "oportunidad": "Zona consolidada junto a la Casa de Campo con precios moderados y una rentabilidad por alquiler en torno al 5 %. La cobertura del tráfico de la A‑5 reducirá ruido y conectará mejor el barrio con el resto de Latina, lo que puede revalorizar las viviendas.",
+    "riesgos": "Parque de viviendas envejecido que exige reformas; el crecimiento anual de precios es moderado y puede estabilizarse tras las obras. La futura mejora viaria podría atraer más oferta y limitar las subidas a medio plazo.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/soterramiento-de-la-a-5-todo-el-trafico-se-desvia-el-lunes-a-la-calzada-en-sentido-entrada-a-madrid-para-construir-el-tunel-de-la-calzada-norte/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "puerta-del-angel",
+    "nombre": "Puerta del Ángel",
+    "distrito": "latina",
+    "precio_m2_actual": 4221,
+    "precio_m2_hace_1_anio": 3325,
+    "precio_m2_hace_5_anios": 2263,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 5.97,
+    "variacion_anual_pct": 26.95,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio denso situado junto al río Manzanares con cerca de 20.300 viviendas, muchas de ellas anteriores a 1960. Residen unas 43.000 personas, predominan familias jóvenes de 36‑49 años y profesionales que buscan proximidad al centro. La oferta son pisos medianos en edificios sin ascensor.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Ampliación de la línea 11 de Metro con nuevas estaciones entre Plaza Elíptica y Conde de Casal, primer tramo de un proyecto de 33 km que conectará Cuatro Vientos con Valdebebas"
+    ],
+    "infraestructuras_previstas": [
+      "Nuevas estaciones Comillas y Madrid Río de la línea 11 de Metro"
+    ],
+    "oportunidad": "Zona cercana al centro y a zonas verdes, con alta demanda de jóvenes y buena rentabilidad. La futura ampliación de la línea 11 mejorará la conexión con el este de Madrid, impulsando la revalorización.",
+    "riesgos": "Precios ya elevados que pueden limitar la rentabilidad a largo plazo; el parque de viviendas es antiguo y requiere mantenimiento. La subida rápida del último año puede moderarse si la demanda se enfría.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2025/12/09/diaz-ayuso-montaje-tuneladora-mayrit-ampliar-linea-11-metro-es-referente-mundial-excavacion-subterranea",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "lucero",
+    "nombre": "Lucero",
+    "distrito": "latina",
+    "precio_m2_actual": 3733,
+    "precio_m2_hace_1_anio": 2992,
+    "precio_m2_hace_5_anios": 3513,
+    "precio_m2_alquiler": 18,
+    "rentabilidad_bruta_pct": 5.79,
+    "variacion_anual_pct": 24.76,
+    "tendencia": "alcista",
+    "perfil_zona": "Área con unas 16.500 viviendas, construidas mayoritariamente en los años 60, y población de unas 36.000 personas con predominio de edades entre 50 y 65 años. Más del 60 % del suelo corresponde a parques como la Cuña Verde y Casa de Campo. Predominan pisos de tamaño medio y se percibe renovación progresiva.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Construcción de la primera Escuela Municipal de Artes Escénicas entre las calles Carlos Fuentes y Hurtumpascual (2.974 m², inversión 5,4 M €, apertura prevista en 2026)",
+      "Soterramiento de la A‑5 y Paseo Verde del Suroeste para unir Lucero con Aluche y Águilas y reducir el tráfico en superficie"
+    ],
+    "infraestructuras_previstas": [
+      "Nuevo bulevar peatonal y carriles bici asociados al Paseo Verde del Suroeste"
+    ],
+    "oportunidad": "Los precios siguen por debajo de otras zonas cercanas al centro y todavía hay recorrido alcista. El barrio dispone de amplias zonas verdes y la apertura de la Escuela de Artes Escénicas y la cobertura de la A‑5 impulsarán la calidad urbanística.",
+    "riesgos": "La población envejecida y el parque de viviendas antiguo pueden mantener la oferta estable. El aumento de precios reciente podría frenarse si la demanda no consolida; además, la ejecución de las obras puede generar molestias temporales.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/latina/2025/01/17/la-primera-escuela-municipal-de-artes-escenicas-esta-en-nuestro-distrito/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/soterramiento-de-la-a-5-todo-el-trafico-se-desvia-el-lunes-a-la-calzada-en-sentido-entrada-a-madrid-para-construir-el-tunel-de-la-calzada-norte/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "aluche",
+    "nombre": "Aluche",
+    "distrito": "latina",
+    "precio_m2_actual": 3788,
+    "precio_m2_hace_1_anio": 2764,
+    "precio_m2_hace_5_anios": 2393,
+    "precio_m2_alquiler": 17,
+    "rentabilidad_bruta_pct": 5.39,
+    "variacion_anual_pct": 37.04,
+    "tendencia": "alcista",
+    "perfil_zona": "El barrio más poblado del distrito con unas 30.400 viviendas y cerca de 66.800 habitantes, buena parte de ellos mayores de 65 años. El parque de viviendas data de los años 60 y 70 y se complementa con zonas verdes extensas como el Parque de Las Cruces. La oferta son pisos amplios y de precio moderado.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Soterramiento de la autovía A‑5 y Paseo Verde del Suroeste, que cubrirá la autovía y conectará Aluche con Lucero y Águilas, eliminando la barrera física",
+      "Tercera fase de rehabilitación integral del Parque de Las Cruces (inversión 1,8 M €, plantación de 70 árboles y creación de nuevas áreas estanciales, con plazo de 10 meses)"
+    ],
+    "infraestructuras_previstas": [
+      "Nuevos carriles bici y remodelación de accesos al parque de Las Cruces"
+    ],
+    "oportunidad": "La fuerte subida anual y los precios aún accesibles ofrecen margen de revalorización. La mejora del parque y la cobertura de la A‑5 añadirán valor urbanístico y aumentarán la calidad de vida, favoreciendo la demanda de compra y alquiler.",
+    "riesgos": "Gran parte del parque de viviendas es antiguo y necesita rehabilitación. La fuerte subida reciente podría no be sostenible y las obras de la A‑5 pueden generar molestias y retrasar transacciones.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/soterramiento-de-la-a-5-todo-el-trafico-se-desvia-el-lunes-a-la-calzada-en-sentido-entrada-a-madrid-para-construir-el-tunel-de-la-calzada-norte/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-ejecuta-la-tercera-fase-de-la-rehabilitacion-integral-del-parque-de-las-cruces-con-una-inversion-de-18-millones-de-euros/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "campamento",
+    "nombre": "Campamento",
+    "distrito": "latina",
+    "precio_m2_actual": 3911,
+    "precio_m2_hace_1_anio": 3097,
+    "precio_m2_hace_5_anios": 2730,
+    "precio_m2_alquiler": 17,
+    "rentabilidad_bruta_pct": 5.22,
+    "variacion_anual_pct": 26.28,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio periférico con unas 8.600 viviendas y alrededor de 19.400 habitantes, muchos de ellos mayores de 65 años. El entorno cuenta con amplias zonas verdes (68 % del suelo) y viviendas de los años 1960‑1970, aunque conserva áreas militares y suelos en desuso.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Operación Campamento: inicio de obras en 2026 para urbanizar los antiguos cuarteles y construir 10.700 viviendas públicas asequibles",
+      "Ampliación de la línea 11 de Metro con nuevos tramos que enlazarán Cuatro Vientos con Plaza Elíptica y Conde de Casal, integrando Campamento en la nueva línea"
+    ],
+    "infraestructuras_previstas": [
+      "Conexión de la línea 11 hasta Valdebebas y el aeropuerto T4 (proyecto de 33 km y 20 estaciones)"
+    ],
+    "oportunidad": "La transformación urbanística con la Operación Campamento ofrece un gran potencial de revalorización y nueva oferta residencial. El proyecto metropolitano de la línea 11 mejorará mucho la accesibilidad al centro y al norte de Madrid, incrementando el atractivo inversor.",
+    "riesgos": "Los plazos de ejecución pueden retrasarse y la entrada de 10.700 viviendas públicas podría presionar los precios a la baja en el corto plazo. La demanda actual es moderada y el barrio depende de la ejecución efectiva de las infraestructuras.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "La Moncloa",
+        "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2026/20260112-transcripcion-pg-viviendas-campamento.aspx",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2025/12/09/diaz-ayuso-montaje-tuneladora-mayrit-ampliar-linea-11-metro-es-referente-mundial-excavacion-subterranea",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "cuatro-vientos",
+    "nombre": "Cuatro Vientos",
+    "distrito": "latina",
+    "precio_m2_actual": 3911,
+    "precio_m2_hace_1_anio": 3097,
+    "precio_m2_hace_5_anios": 2730,
+    "precio_m2_alquiler": null,
+    "rentabilidad_bruta_pct": null,
+    "variacion_anual_pct": 26.28,
+    "tendencia": "alcista",
+    "perfil_zona": "Pequeño barrio con algo más de 1.300 habitantes y apenas 41 % de suelo urbanizado, rodeado de bases militares y el aeródromo de Cuatro Vientos. La oferta de vivienda es escasa y se compone de pisos antiguos y unifamiliares dispersos; la mayor parte del suelo es verde o de uso aeroportuario.",
+    "demanda_alquiler": "baja",
+    "obras_previstas": [
+      "Ampliación de la línea 11 de Metro que conectará Cuatro Vientos con Valdebebas y el aeropuerto T4"
+    ],
+    "infraestructuras_previstas": [
+      "Nueva línea de metro de 33 km con 20 estaciones desde Cuatro Vientos hasta Valdebebas"
+    ],
+    "oportunidad": "El nuevo trazado de la línea 11 y la llegada del metro al aeropuerto mejorarán notablemente la conectividad de un barrio con poca oferta, lo que puede disparar el interés inversor en los pocos inmuebles disponibles.",
+    "riesgos": "Mercado muy pequeño, con escasa liquidez y ausencia de datos fiables de alquiler. La revalorización depende casi exclusivamente de la nueva línea de metro y puede retrasarse si las obras sufren demoras.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Comunidad de Madrid",
+        "url": "https://www.comunidad.madrid/noticias/2025/12/09/diaz-ayuso-montaje-tuneladora-mayrit-ampliar-linea-11-metro-es-referente-mundial-excavacion-subterranea",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "aguilas",
+    "nombre": "Águilas",
+    "distrito": "latina",
+    "precio_m2_actual": 3554,
+    "precio_m2_hace_1_anio": 2808,
+    "precio_m2_hace_5_anios": 2595,
+    "precio_m2_alquiler": 16,
+    "rentabilidad_bruta_pct": 5.4,
+    "variacion_anual_pct": 26.57,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial con 23.200 viviendas y una población de unas 51.300 personas, con mayoría de residentes mayores de 65 años. Las viviendas son bloques de pisos de los años 60 y 70 con abundantes zonas verdes (54 % del suelo). Es una zona tranquila y de renta media.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Soterramiento de la A‑5 y Paseo Verde del Suroeste, que cubrirá la autovía y eliminará la barrera entre Águilas y Campamento",
+      "Tercera fase de rehabilitación del Parque de Las Cruces con nuevas zonas infantiles, área canina y circuito biosaludable"
+    ],
+    "infraestructuras_previstas": [
+      "Carriles bus‑VAO y carriles bici asociados al Paseo Verde del Suroeste"
+    ],
+    "oportunidad": "Los precios se mantienen relativamente moderados y hay margen de subida a medida que las obras del Paseo Verde reduzcan la barrera de la A‑5. La rehabilitación del Parque de Las Cruces y el enfoque en zonas verdes hacen atractiva la zona para familias.",
+    "riesgos": "El perfil envejecido y la ausencia de nuevas promociones pueden limitar la demanda. La subida reciente podría frenarse si no se materializan proyectos de empleo; además, los trabajos de la A‑5 conllevarán molestias temporales.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/soterramiento-de-la-a-5-todo-el-trafico-se-desvia-el-lunes-a-la-calzada-en-sentido-entrada-a-madrid-para-construir-el-tunel-de-la-calzada-norte/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayto Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-ejecuta-la-tercera-fase-de-la-rehabilitacion-integral-del-parque-de-las-cruces-con-una-inversion-de-18-millones-de-euros/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

@@ -1,0 +1,199 @@
+[
+  {
+    "slug": "casco-historico-de-vicalvaro",
+    "nombre": "Casco Histórico de Vicálvaro",
+    "distrito": "vicalvaro",
+    "precio_m2_actual": 3432,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 6.99,
+    "variacion_anual_pct": 4.6,
+    "tendencia": "alcista",
+    "perfil_zona": "Área con viviendas antiguas y bloques de baja altura; población diversa con familias consolidadas y personas mayores; parque de vivienda limitado y pocas promociones nuevas.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Mejora de accesibilidad de las calles Lago Iseo y Canteras de Tilly, con inversión de 953.000 €, que renueva calzadas y aceras y elimina barreras arquitectónicas (2024-2025)"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Demanda de vivienda al alza por su cercanía al centro y precios más bajos que en distritos centrales; las mejoras de accesibilidad y el parque limitado generan potencial de revalorización; inversión interesante para alquiler a trabajadores y estudiantes.",
+    "riesgos": "Limitado suministro de obra nueva puede restringir liquidez; la dependencia de vivienda antigua supone costes de reforma; cambios en normativa de protección del casco histórico pueden limitar futuras actuaciones.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/casco-historico-de-vicalvaro",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/casco-historico-de-vicalvaro",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/obras-lago-iseo-cantera-tilly-vicalvaro-2024/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "valdebernardo",
+    "nombre": "Valdebernardo",
+    "distrito": "vicalvaro",
+    "precio_m2_actual": 4199,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 5.72,
+    "variacion_anual_pct": 4.6,
+    "tendencia": "alcista",
+    "perfil_zona": "Barrio residencial planificado en los 90 con amplias avenidas y zonas verdes como el Parque de Valdebernardo; predominan pisos de tamaño medio y familias de clase media; la vivienda se concentra en edificios de entre 20 y 30 años.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación del Parque Valdebernardo Norte: proyecto de 11.477 m² con 20 árboles, 2.251 arbustos, pérgolas, pistas de patinaje y área de calistenia para hacer el parque más accesible y sostenible (2025)",
+      "Renovación del Centro Cultural de Valdebernardo para ampliar la oferta cultural y mejorar las instalaciones (2025)"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "La remodelación del parque y la renovación del centro cultural mejorarán la calidad de vida y pueden impulsar los precios; la oferta de vivienda de tamaño familiar y la proximidad a la línea 9 de Metro atraen a demandantes que buscan espacios tranquilos y bien conectados.",
+    "riesgos": "El stock residencial es relativamente maduro, por lo que algunas fincas precisan rehabilitación; el crecimiento de precios ya elevado reduce el margen de revalorización; pocas promociones nuevas implican competencia limitada pero elevan la inversión inicial.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdebernardo-valderribas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdebernardo-valderribas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/remodelacion-parque-valdebernardo-norte-2025/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/noticias/debate-distrito-vicalvaro-centros-culturales/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "valderrivas",
+    "nombre": "Valderrivas",
+    "distrito": "vicalvaro",
+    "precio_m2_actual": 4199,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 5.72,
+    "variacion_anual_pct": 4.6,
+    "tendencia": "alcista",
+    "perfil_zona": "Zona nacida de la reconversión de antiguas canteras y polígonos; se urbanizó a finales de los 90 e inicio de 2000; vivienda tipo piso de tres o más dormitorios orientada a familias jóvenes; dispone de servicios básicos y cercanía a centros comerciales y Metro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Renovación del Centro Cultural Fuente de San Pedro-Valderrivas para ampliar la programación cultural y modernizar las instalaciones (2025)",
+      "Mejora de instalaciones deportivas como el IDB Vicalvarada y el CDM Margot Moles que benefician a Valderrivas (2025)"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los planes de mejora del centro cultural y de instalaciones deportivas consolidan el barrio como núcleo residencial atractivo; los precios aún inferiores a los de distritos más céntricos ofrecen margen de crecimiento; buena conexión por carretera y transporte público.",
+    "riesgos": "Escasez de nuevas promociones limita la oferta y puede tensionar la demanda; parte del parque inmobiliario tiene calidades medias y demanda mantenimiento; la revalorización depende de mejoras municipales programadas.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdebernardo-valderribas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/valdebernardo-valderribas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Diario de Madrid",
+        "url": "https://diario.madrid.es/noticias/debate-distrito-vicalvaro-centros-culturales/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "el-canaveral",
+    "nombre": "El Cañaveral",
+    "distrito": "vicalvaro",
+    "precio_m2_actual": 4117,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 5.83,
+    "variacion_anual_pct": 4.6,
+    "tendencia": "alcista",
+    "perfil_zona": "Nuevo desarrollo urbanístico del sureste con bloques de obra nueva y viviendas unifamiliares; concentra parejas jóvenes y familias que buscan precios más accesibles; el parque de vivienda es moderno y en expansión pero aún carece de servicios completos.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Construcción del polideportivo de El Cañaveral en la avenida de Miguel Delibes con Calle Diálogo con presupuesto de 1 millón de euros (2025)",
+      "Construcción del campo de fútbol de El Cañaveral en la calle del Cilantro con un presupuesto de 875.000 euros (2025)",
+      "Inicio de obras del centro cultural con biblioteca, auditorio y ludoteca en El Cañaveral con un presupuesto inicial de 1,5 millones de euros y ejecución principal en 2026-2027"
+    ],
+    "infraestructuras_previstas": [
+      "Construcción del primer centro de salud de El Cañaveral en la parcela municipal de 5.801 m² cedida a la Comunidad de Madrid con obligación de finalizar las obras antes de 2027",
+      "Refuerzo de las líneas de autobús E5 y 159 y creación de una nueva línea de autobús que conectará El Cañaveral con Conde de Casal cuando se inaugure el intercambiador en 2027"
+    ],
+    "oportunidad": "La construcción de un polideportivo, campo de fútbol, centro cultural y centro de salud incrementará los equipamientos; su precio por m² aún razonable frente a otras zonas de Madrid y la previsión de un nuevo eje de transporte en 2027 ofrecen posibilidades de revalorización; apto para inversión en alquiler debido a la alta demanda de jóvenes que buscan obra nueva.",
+    "riesgos": "Dependencia del automóvil y de buses debido a la ausencia de metro o cercanías; retrasos en la construcción de equipamientos e infraestructuras podrían lastrar la demanda; posible sobreoferta de vivienda nueva o competencia de barrios cercanos en el futuro.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/el-canaveral-los-berrocales",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "precio_m2_alquiler",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/el-canaveral-los-berrocales",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "20minutos",
+        "url": "https://www.20minutos.es/noticia/5153378/0/vicalvaro-inversiones-2025-polideportivo-campo-futbol-centro-cultural/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "20minutos",
+        "url": "https://www.20minutos.es/noticia/4681733/0/centro-salud-el-canaveral-parcela-2021/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Nuevo Sureste",
+        "url": "https://nuevosureste.es/2026/03/23/transporte-el-canaveral-bus-refuerzo-y-nueva-linea/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]

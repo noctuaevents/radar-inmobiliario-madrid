@@ -1,0 +1,300 @@
+[
+  {
+    "slug": "simancas",
+    "nombre": "Simancas",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 4515,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 21,
+    "rentabilidad_bruta_pct": 5.58,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Barrio de 30.910 habitantes (2025) con mayoría de población en edad laboral y un 17,5 % de inmigrantes. La renta per cápita (14.931 €) es inferior a la media de Madrid y el parque de viviendas está formado en su mayor parte por bloques de los años 60 y 70. El comprador típico es una familia trabajadora o inversor que busca viviendas asequibles y bien comunicadas.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Reforma integral del Pabellón Antonio Mata con una inversión de 3 M€ para 2026",
+      "Renaturalización de la avenida de Niza y zonas adyacentes con 2 M€",
+      "Adaptación de la casa del conserje del CEIP República de Chile y reconversión del campo de fútbol Lucano a fútbol 11 (Plan Paraíso, ~210 000 € y 1 M€)"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Precio por m² moderado respecto a otros barrios del distrito y rentabilidad bruta atractiva. Buenas conexiones por las líneas 7 y 5 de Metro y mejora de equipamientos deportivos y educativos. La renaturalización de la avenida de Niza puede revalorizar zonas próximas.",
+    "riesgos": "Parque de viviendas antiguo con necesidad de rehabilitación y entorno urbano denso. Alta presencia de viviendas de protección oficial y población inmigrante que puede limitar el crecimiento del valor. El ruido de la A‑2 y la competencia de proyectos como la Nueva Centralidad del Este pueden ralentizar la revalorización.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/simancas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/san-blas-canillejas-aumenta-un-727-sus-inversiones-para-2026/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "hellin",
+    "nombre": "Hellín",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 3447,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 6.61,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Con 10.293 residentes y un 16,6 % de inmigrantes, Hellín es uno de los barrios más pequeños del distrito. Su población tiene un peso elevado de mayores (19 % mayores de 65 años) y la renta per cápita es baja (11.453 €). El parque de viviendas está formado por bloques sociales de los años 60 y es buscado por compradores de presupuesto ajustado.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Los precios son los más bajos del distrito y la rentabilidad bruta supera el 6 %, lo que ofrece oportunidades de inversión a largo plazo. La cercanía a equipamientos deportivos y la mejora global del distrito pueden favorecer una revalorización gradual.",
+    "riesgos": "Falta de proyectos de rehabilitación específicos y envejecimiento del parque inmobiliario. La baja renta del vecindario y la ausencia de grandes infraestructuras limitan el atractivo para compradores con mayor poder adquisitivo. Liquidez reducida a la hora de vender.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/hellin",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "amposta",
+    "nombre": "Amposta",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 3462,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 6.59,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Amposta cuenta con 10.440 habitantes, un 23,1 % de inmigrantes y la renta per cápita más baja del distrito (10.374 €). El parque de viviendas procede del Plan de Urgencia Social de los años 60 y concentra familias jóvenes de origen extranjero. La estación de Metro San Blas (línea 7) brinda movilidad hacia el centro.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Instalación de nuevas escaleras mecánicas en la estación de San Blas (línea 7) a partir de marzo 2025 para mejorar accesibilidad, con inversión de más de 3,5 M€"
+    ],
+    "oportunidad": "Precios aún muy accesibles y rentabilidad bruta elevada, lo que atrae a inversores y familias de renta media. La mejora de accesibilidad en la estación de Metro incrementará el atractivo del barrio. Su proximidad a centros comerciales y a la A‑2 favorece la demanda de alquiler.",
+    "riesgos": "Parque de viviendas muy antiguo y escasez de proyectos de rehabilitación. Alto porcentaje de población inmigrante y renta baja pueden limitar la subida de precios. Competencia de barrios cercanos con servicios más modernos.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/amposta",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/es/nota-de-prensa/2025-02-07/la-comunidad-de-madrid-comienza-en-marzo-la-instalacion-de-15-nuevos-ascensores-en-la-red-de-metro-para-mejorar-su-accesibilidad",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "arcos",
+    "nombre": "Arcos",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 3545,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 6.43,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Arcos es el segundo barrio más poblado del distrito (26.681 vecinos) y presenta un 11,9 % de inmigrantes y renta per cápita de 13.771 €. Su parque inmobiliario mezcla edificios de los años 70 con promociones cerca del estadio Cívitas Metropolitano y de la Ciudad del Deporte. La población activa es mayoritaria (70,3 % de 16‑64 años).",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Remodelación del entorno de la Ciudad del Deporte y Cívitas Metropolitano con presupuesto de 3,7 M€",
+      "Desarrollo de la Nueva Centralidad del Este: 18.000 viviendas, 680.697 m² para actividades económicas y 1,3 M m² de zonas verdes"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Barrio diverso con precios moderados y rentabilidad sólida, beneficiado por la proximidad al estadio del Atlético y la futura Ciudad del Deporte. La Nueva Centralidad del Este y la renaturalización de la avenida de Niza podrían atraer residentes y empresas. Demanda de alquiler impulsada por eventos deportivos y conexiones con la M‑40 y la línea 7.",
+    "riesgos": "La revalorización depende de proyectos de gran envergadura que pueden sufrir retrasos. El tráfico y el ruido asociados al estadio y a la A‑2 pueden restar atractivo. Heterogeneidad en la calidad del parque de viviendas y posible competencia de nuevas promociones en la Centralidad del Este.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/arcos",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/san-blas-canillejas-aumenta-un-727-sus-inversiones-para-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-de-madrid-impulsa-la-nueva-centralidad-del-este-el-nuevo-barrio-de-san-blas-canillejas-con-mas-de-18-000-nuevas-viviendas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "rosas",
+    "nombre": "Rosas",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 4491,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 5.08,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Rosas (30.813 habitantes) es uno de los barrios con renta per cápita más alta del distrito (18.732 €) y un porcentaje de inmigrantes muy bajo (4,1 %). Las viviendas son en su mayoría residenciales de los años 90 y 2000, con urbanizaciones cerradas alrededor de la avenida de Guadalajara y de la M‑40. La población activa supone el 71 % y el barrio atrae familias de clase media‑alta.",
+    "demanda_alquiler": "media",
+    "obras_previstas": [
+      "Puesta en marcha del nuevo Pabellón de las Rosas, con equipamiento por 540.000 € tras una inversión de más de 12 M€",
+      "Desarrollo de la Nueva Centralidad del Este con 18.000 viviendas, campus tecnológico y 1,3 M m² de zonas verdes"
+    ],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Zona residencial consolidada con calidad de vida alta y buenas conexiones (M‑40, Línea 2 y cercanías). La futura Centralidad del Este aportará viviendas protegidas, campus tecnológico y amplias zonas verdes, lo que puede generar revalorización. El nuevo pabellón deportivo mejorará la oferta de servicios.",
+    "riesgos": "El precio elevado limita la rentabilidad y reduce el acceso a compradores jóvenes. El barrio tiene poca oferta de suelo y depende de grandes proyectos como la Centralidad del Este para su crecimiento. El impacto de nuevas urbanizaciones puede aumentar el tráfico y presionar los servicios existentes.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/rosas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/san-blas-canillejas-aumenta-un-727-sus-inversiones-para-2026/",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-de-madrid-impulsa-la-nueva-centralidad-del-este-el-nuevo-barrio-de-san-blas-canillejas-con-mas-de-18-000-nuevas-viviendas/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "rejas",
+    "nombre": "Rejas",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 4535,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 5.03,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Rejas cuenta con 18.673 habitantes y un 12,3 % de inmigrantes. La renta per cápita es elevada (17.843 €) y predominan las promociones de principios de los 2000 cerca de la A‑2 y del aeropuerto. El barrio alberga el núcleo de Ciudad Pegaso y concentra trabajadores del aeropuerto y de polígonos logísticos.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [
+      "Obras de reforma del Centro de Mayores y Centro de Día Ciudad Pegaso con 990.000 € para redistribuir espacios y renovar patios, cubiertas e instalaciones"
+    ],
+    "infraestructuras_previstas": [
+      "Mejoras en el Centro Cultural Pegaso y Auditorio Parque Paraíso con inversiones de 160.000 € y 200.000 € respectivamente"
+    ],
+    "oportunidad": "Buena comunicación con la A‑2, M‑21 y el aeropuerto, lo que genera demanda de alquiler de trabajadores. La renta per cápita superior a la media garantiza cierto poder adquisitivo. Las mejoras en centros cívicos y culturales reforzarán la calidad de vida del barrio.",
+    "riesgos": "Proximidad al aeropuerto y a zonas industriales provoca ruido y contaminación que pueden disuadir a algunos compradores. La oferta de vivienda es heterogénea y depende de la actividad logística; la ausencia de grandes proyectos de regeneración limita la revalorización.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/rejas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "obras_previstas",
+        "fuente": "Ayuntamiento de Madrid",
+        "url": "https://diario.madrid.es/blog/notas-de-prensa/san-blas-canillejas-aumenta-un-727-sus-inversiones-para-2026/",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "canillejas",
+    "nombre": "Canillejas",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 4056,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 19,
+    "rentabilidad_bruta_pct": 5.62,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "Con 30.681 habitantes, Canillejas combina el antiguo núcleo urbano de la villa anexionada a Madrid con bloques residenciales de las décadas de 1980 y 1990. La renta per cápita (14.371 €) es moderada y un 14,4 % de la población es inmigrante. Su estación de Metro (línea 5) y la cercanía a la A‑2 favorecen la movilidad.",
+    "demanda_alquiler": "alta",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [
+      "Instalación de nuevos ascensores en la estación de Canillejas (línea 5) dentro de un proyecto de 15 elevadores en seis estaciones que empezará en marzo 2025 (19 M€)"
+    ],
+    "oportunidad": "Mercado con precios intermedios y alta demanda de alquiler gracias a la buena conexión con el centro, el aeropuerto y los parques empresariales de la A‑2. La instalación de ascensores mejorará la accesibilidad de la estación y atraerá a perfiles de edad avanzada y personas con movilidad reducida.",
+    "riesgos": "Parque de viviendas envejecido en algunas zonas y escasa obra nueva. Población mayor (22,9 % de 65+ años) que puede reducir la dinámica del mercado. La revalorización depende de la rehabilitación de edificios históricos y de proyectos de regeneración limitados.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/canillejas",
+        "fechaConsulta": "2026-05-19"
+      },
+      {
+        "campo": "infraestructuras_previstas",
+        "fuente": "Metro de Madrid",
+        "url": "https://www.metromadrid.es/es/nota-de-prensa/2025-02-07/la-comunidad-de-madrid-comienza-en-marzo-la-instalacion-de-15-nuevos-ascensores-en-la-red-de-metro-para-mejorar-su-accesibilidad",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  },
+  {
+    "slug": "el-salvador",
+    "nombre": "El Salvador",
+    "distrito": "san-blas-canillejas",
+    "precio_m2_actual": 6521,
+    "precio_m2_hace_1_anio": null,
+    "precio_m2_hace_5_anios": null,
+    "precio_m2_alquiler": 20,
+    "rentabilidad_bruta_pct": 3.68,
+    "variacion_anual_pct": null,
+    "tendencia": null,
+    "perfil_zona": "El Salvador es el barrio con renta per cápita más alta del distrito (24.590 €) y solo un 6,2 % de inmigrantes. Tiene 11.499 habitantes, de los cuales el 25 % son mayores de 65 años, y su parque residencial está compuesto mayoritariamente por chalés y urbanizaciones de baja densidad. El perfil comprador es de familias de ingresos altos que buscan viviendas unifamiliares.",
+    "demanda_alquiler": "baja",
+    "obras_previstas": [],
+    "infraestructuras_previstas": [],
+    "oportunidad": "Mercado exclusivo con escasa oferta y alto nivel socioeconómico, lo que protege el valor de las viviendas. La proximidad al aeropuerto y a grandes vías (A‑2, M‑40) permite un acceso rápido a la capital. La baja densidad y la presencia de zonas verdes hacen que la calidad de vida sea elevada.",
+    "riesgos": "Precios muy elevados y baja rentabilidad (≈3,7 %) reducen el interés inversor. La población envejecida y la falta de proyectos de renovación pueden limitar el dinamismo del mercado. Liquidez baja al tratarse de un segmento nicho.",
+    "zona_tensionada": false,
+    "ultima_actualizacion": "2026-05-19",
+    "verified": true,
+    "fuentes": [
+      {
+        "campo": "precio_m2_actual",
+        "fuente": "Fotocasa",
+        "url": "https://www.fotocasa.es/es/indice/precio-vivienda/madrid-capital/el-salvador",
+        "fechaConsulta": "2026-05-19"
+      }
+    ]
+  }
+]
