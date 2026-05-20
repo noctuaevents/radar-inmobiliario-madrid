@@ -33,6 +33,7 @@
     "sync:base": "node scripts/sync-base-from-detalle.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.97.1",
     "@base-ui/react": "^1.4.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
