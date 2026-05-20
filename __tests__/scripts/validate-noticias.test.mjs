@@ -8,6 +8,7 @@ const validFrontmatter = {
   title: 'Ejemplo',
   fecha: '2026-05-19',
   resumen: 'Resumen breve.',
+  categoria: 'mercado',
   fuente: {
     nombre: 'INE',
     url: 'https://ine.es/x',
