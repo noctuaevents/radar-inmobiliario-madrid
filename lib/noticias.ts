@@ -1,7 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
-import type { NoticiaMeta, Noticia } from '@/types/noticias'
+import type { NoticiaMeta, Noticia, NoticiaCategoria } from '@/types/noticias'
 
 const CONTENT_DIR = path.join(process.cwd(), 'content', 'noticias')
 
@@ -26,6 +26,7 @@ function readAll(): NoticiaMeta[] {
         distritos: data.distritos ?? [],
         barrios: data.barrios ?? [],
         tags: data.tags ?? [],
+        categoria: data.categoria ?? 'profesional',
       } as NoticiaMeta
     })
     .sort((a, b) => new Date(b.fecha).getTime() - new Date(a.fecha).getTime())
@@ -49,6 +50,7 @@ export function getNoticiaBySlug(slug: string): Noticia | null {
     distritos: data.distritos ?? [],
     barrios: data.barrios ?? [],
     tags: data.tags ?? [],
+    categoria: data.categoria ?? 'profesional',
   }
   return { meta, content }
 }
@@ -67,8 +69,19 @@ export function getNoticiasByTag(tag: string): NoticiaMeta[] {
   return readAll().filter((n) => n.tags.includes(tag))
 }
 
+export function getNoticiasByCategoria(cat: NoticiaCategoria, limit?: number): NoticiaMeta[] {
+  const filtered = readAll().filter((n) => n.categoria === cat)
+  return limit === undefined ? filtered : filtered.slice(0, limit)
+}
+
 export function getTagsUnicos(): string[] {
   const set = new Set<string>()
   for (const n of readAll()) for (const t of n.tags) set.add(t)
+  return [...set].sort()
+}
+
+export function getCategoriasUnicas(): NoticiaCategoria[] {
+  const set = new Set<NoticiaCategoria>()
+  for (const n of readAll()) set.add(n.categoria)
   return [...set].sort()
 }
