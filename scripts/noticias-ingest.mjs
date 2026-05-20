@@ -84,7 +84,9 @@ function buildSystemPrompt(distritos, barrios) {
   const dl = distritos.map((d) => `- ${d.slug} (${d.nombre})`).join('\n')
   const bl = barrios.map((b) => `- ${b.slug} (${b.nombre})`).join('\n')
   return `Eres redactor del portal Radar Inmobiliario Madrid. Te paso titular y extracto de una fuente externa.
-Devuelve un JSON con: titular (string), resumen (string ≤200 chars), draft (markdown 200-400 palabras en español neutro castellano, tono periodístico-analítico, sin opinión), distritos (array de slugs), barrios (array de slugs), tags (array de strings, kebab-case).
+Devuelve un JSON con: titular (string), resumen (string ≤200 chars), draft (markdown 200-400 palabras en español neutro castellano, tono periodístico-analítico, sin opinión), distritos (array de slugs), barrios (array de slugs), tags (array de strings, kebab-case), categoria (string).
+
+categoria: "mercado" si la noticia refleja o mueve el precio del m² en Madrid (datos de precios, estudios de mercado, tendencias de compraventa, rentabilidad, accesibilidad, alquiler como activo inversor). "profesional" en cualquier otro caso (formación, herramientas del sector, noticias corporativas, normativa profesional, fiscal general no ligada a precio).
 
 Slugs válidos de distritos:
 ${dl}
@@ -124,6 +126,10 @@ function writeCandidateFromDraft(drafted, source, item, inboxDir) {
   const file = path.join(inboxDir, `${slug}.md`)
   if (fs.existsSync(file)) return null
 
+  const categoria = ['mercado', 'profesional'].includes(drafted.categoria)
+    ? drafted.categoria
+    : 'profesional'
+
   const fm = {
     title: drafted.titular ?? item.title,
     fecha,
@@ -136,6 +142,7 @@ function writeCandidateFromDraft(drafted, source, item, inboxDir) {
     distritos: Array.isArray(drafted.distritos) ? drafted.distritos : [],
     barrios: Array.isArray(drafted.barrios) ? drafted.barrios : [],
     tags: Array.isArray(drafted.tags) ? drafted.tags : [],
+    categoria,
   }
   const yaml = [
     `title: ${JSON.stringify(fm.title)}`,
@@ -148,6 +155,7 @@ function writeCandidateFromDraft(drafted, source, item, inboxDir) {
     `distritos: ${JSON.stringify(fm.distritos)}`,
     `barrios: ${JSON.stringify(fm.barrios)}`,
     `tags: ${JSON.stringify(fm.tags)}`,
+    `categoria: "${fm.categoria}"`,
   ].join('\n')
   const body = `---\n${yaml}\n---\n\n${drafted.draft ?? ''}\n`
   fs.writeFileSync(file, body, 'utf-8')
