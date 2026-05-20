@@ -1,26 +1,18 @@
 [
   {
-    "id": "idealista-news",
-    "nombre": "Idealista News",
-    "categoria": "sector",
-    "tipo": "rss",
-    "url": "https://www.idealista.com/news/feed",
-    "habilitada": true
-  },
-  {
     "id": "fotocasa-blog",
     "nombre": "Fotocasa Pro",
     "categoria": "sector",
     "tipo": "rss",
-    "url": "https://www.fotocasa.es/pro/blog/feed/",
+    "url": "https://blogprofesional.fotocasa.es/feed/",
     "habilitada": true
   },
   {
     "id": "cincodias-vivienda",
-    "nombre": "Cinco Días — Vivienda",
+    "nombre": "Cinco Días",
     "categoria": "prensa",
     "tipo": "rss",
-    "url": "https://cincodias.elpais.com/seccion/economia/vivienda/rss",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
     "habilitada": true
   },
   {
@@ -30,5 +22,13 @@
     "tipo": "rss",
     "url": "https://rss.elconfidencial.com/vivienda/",
     "habilitada": true
+  },
+  {
+    "id": "idealista-news",
+    "nombre": "Idealista News",
+    "categoria": "sector",
+    "tipo": "rss",
+    "url": "https://www.idealista.com/news/feed",
+    "habilitada": false
   }
 ]

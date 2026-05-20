@@ -21,7 +21,7 @@
     "validate:barrios:write": "node scripts/validate-barrios.mjs --write",
     "validate:noticias": "node scripts/validate-noticias.mjs",
     "noticias:publish": "node scripts/noticias-publish.mjs",
-    "noticias:ingest": "node scripts/noticias-ingest.mjs",
+    "noticias:ingest": "node --env-file=.env.local scripts/noticias-ingest.mjs",
     "fetch:sources": "node scripts/fetch-sources.mjs",
     "fetch:sources:variacion": "node scripts/fetch-sources.mjs --variacion",
     "update:variacion": "node scripts/update-variacion.mjs --write",
