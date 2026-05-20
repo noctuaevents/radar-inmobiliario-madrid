@@ -19,6 +19,15 @@
     "gen:prompt1": "node scripts/generate-prompt1-batches.mjs",
     "validate:barrios": "node scripts/validate-barrios.mjs",
     "validate:barrios:write": "node scripts/validate-barrios.mjs --write",
+    "validate:noticias": "node scripts/validate-noticias.mjs",
+    "fetch:sources": "node scripts/fetch-sources.mjs",
+    "fetch:sources:variacion": "node scripts/fetch-sources.mjs --variacion",
+    "update:variacion": "node scripts/update-variacion.mjs --write",
+    "update:transacciones": "node scripts/update-transacciones.mjs --write",
+    "update:alquiler": "node scripts/update-alquiler.mjs --write",
+    "convert:sources": "node scripts/convert-sources.mjs",
+    "check:sources": "node scripts/cross-check-sources.mjs --write",
+    "check:coverage": "node scripts/coverage-report.mjs --write",
     "sync:base": "node scripts/sync-base-from-detalle.mjs"
   },
   "dependencies": {
@@ -55,6 +64,7 @@
     "prettier": "^3.8.3",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^4.1.6"
+    "vitest": "^4.1.6",
+    "xlsx": "^0.18.5"
   }
 }
