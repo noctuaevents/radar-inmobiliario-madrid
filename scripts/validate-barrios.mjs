@@ -16,6 +16,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const D = (p) => join(ROOT, p)
 
 const detalle = JSON.parse(readFileSync(D('data/barrios-detalle.json'), 'utf8'))
+let barriosBase = []
+try { barriosBase = JSON.parse(readFileSync(D('data/barrios.json'), 'utf8')) } catch {}
 
 const findings = []
 const issue = (severity, category, barrio, msg) =>
@@ -190,6 +192,73 @@ for (const [distrito, barrios] of Object.entries(porDistrito)) {
       const afectados = barrios.filter((b) => b[key] === Number(moda)).map((b) => b.slug)
       issue('mid', 'uniformidad', distrito,
         `${key}=${moda} idéntico en ${count}/${vals.length} barrios — probable dato de distrito. Afectados: ${afectados.join(', ')}`)
+    }
+  }
+}
+
+// ── 7. SALTO ANÓMALO ENTRE BARRIOS DEL MISMO DISTRITO ────────────────────────
+// Compara precio_m2_actual contra la MEDIANA del distrito. Marca outlier
+// solitario: >40% de desviación cuando ≤2 barrios caen en la misma franja.
+const SALTO_THRESHOLD = 0.40
+function median(arr) {
+  if (arr.length === 0) return null
+  const s = [...arr].sort((a, b) => a - b)
+  const mid = s.length >> 1
+  return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2
+}
+
+for (const [distrito, barriosDist] of Object.entries(porDistrito)) {
+  const vals = barriosDist.map((b) => b.precio_m2_actual).filter(isNum)
+  if (vals.length < 4) continue
+  const med = median(vals)
+  if (!isNum(med) || med === 0) continue
+
+  for (const b of barriosDist) {
+    if (!isNum(b.precio_m2_actual)) continue
+    const desv = (b.precio_m2_actual - med) / med
+    if (Math.abs(desv) < SALTO_THRESHOLD) continue
+    const enFranja = barriosDist.filter((x) =>
+      isNum(x.precio_m2_actual) && Math.sign(x.precio_m2_actual - med) === Math.sign(b.precio_m2_actual - med) &&
+      Math.abs((x.precio_m2_actual - med) / med) >= SALTO_THRESHOLD,
+    ).length
+    if (enFranja > 2) continue
+    issue('mid', 'salto-vecinos', b.slug,
+      `precio_m2_actual ${b.precio_m2_actual} difiere ${(desv * 100).toFixed(0)}% de la mediana del distrito ${distrito} (${med.toFixed(0)}); sólo ${enFranja} barrio(s) en esa franja`)
+  }
+}
+
+// ── 8. ANTIGÜEDAD DE FUENTES ──────────────────────────────────────────────────
+// Si verified:true pero TODAS las fuentes tienen fechaConsulta > 365 días.
+const MAX_EDAD_DIAS = 365
+const refDate = new Date()
+const ageDays = (iso) => {
+  const t = Date.parse(iso ?? '')
+  return Number.isFinite(t) ? Math.floor((refDate.getTime() - t) / 86400000) : Infinity
+}
+for (const b of detalle) {
+  if (b.verified !== true) continue
+  const fuentes = b.fuentes ?? []
+  if (fuentes.length === 0) continue
+  const edades = fuentes.map((f) => ageDays(f.fechaConsulta))
+  const minEdad = Math.min(...edades)
+  if (minEdad > MAX_EDAD_DIAS) {
+    issue('warn', 'fuentes-obsoletas', b.slug,
+      `verified:true pero la fuente más reciente tiene ${minEdad} días (>${MAX_EDAD_DIAS})`)
+  }
+}
+
+// ── 9. UNICIDAD Y REFERENCIA DE SLUGS ─────────────────────────────────────────
+const slugCount = {}
+for (const b of detalle) slugCount[b.slug] = (slugCount[b.slug] ?? 0) + 1
+for (const [slug, n] of Object.entries(slugCount)) {
+  if (n > 1) issue('high', 'slug-duplicado', slug, `slug aparece ${n} veces en barrios-detalle.json`)
+}
+if (barriosBase.length > 0) {
+  const baseSlugs = new Set(barriosBase.map((b) => b.slug))
+  for (const b of detalle) {
+    if (!baseSlugs.has(b.slug)) {
+      issue('high', 'slug-huerfano', b.slug,
+        `slug "${b.slug}" en barrios-detalle pero no existe en barrios.json`)
     }
   }
 }

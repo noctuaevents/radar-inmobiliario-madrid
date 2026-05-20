@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vitest *)",
+      "Bash(node -e \"import\\('./scripts/cross-check-sources.mjs'\\).then\\(m => console.log\\(Object.keys\\(m\\)\\)\\).catch\\(e => console.error\\('ERR:', e.message, e.stack\\)\\)\")",
+      "Bash(npm test *)",
+      "Bash(node scripts/validate-barrios.mjs)",
+      "WebSearch",
+      "WebFetch(domain:www.madrid.es)",
+      "Bash(npm install *)",
+      "Bash(node -e ' *)",
+      "Bash(cp data/_sources/precio-venta-distritos-2026.csv /tmp/precio-user.csv)",
+      "Bash(cp data/_sources/transacciones-distritos-2026.csv /tmp/trans-user.csv)",
+      "Bash(cp data/_sources/alquiler-distritos-2026.csv /tmp/alq-user.csv)"
+    ]
+  }
+}

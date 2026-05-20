@@ -13,6 +13,18 @@ fuente trazable** y `verified: true`.
 4. `slug` siempre en kebab-case sin acentos.
 5. Fechas en ISO (`YYYY-MM-DD` o `YYYY-MM` para granularidad mensual).
 
+### Nota sobre `alquilerM2` / `precio_m2_alquiler`
+
+Estos campos representan **renta de oferta** (precio pedido en portales
+inmobiliarios: Idealista, Fotocasa). No coinciden con el **índice SEIR del
+Ayto.** (rentas declaradas en contratos registrados), que sale típicamente
+20-40% más bajo porque incluye contratos antiguos sin actualizar y se basa
+en transacciones reales, no en anuncios. El cross-check
+([scripts/cross-check-sources.mjs](../scripts/cross-check-sources.mjs))
+reportará discrepancias grandes vs. SEIR — es un desfase **metodológico
+conocido**, no un error de datos. Si en el futuro queremos exponer ambas
+métricas, separar en `alquilerM2_oferta` y `alquilerM2_declarado`.
+
 ```ts
 type Fuente = {
   campo: string          // ej. "precioMedio"
