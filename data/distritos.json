@@ -3,12 +3,12 @@
     "codigo": "01",
     "slug": "centro",
     "nombre": "Centro",
-    "precioMedio": 8052,
-    "alquilerM2": 24.3,
+    "precioMedio": 7566,
+    "alquilerM2": 27,
     "rentabilidadBrutaPct": 3.62,
-    "variacionAnual": 14.25,
+    "variacionAnual": 13.59,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 2731,
     "ranking": 5,
     "barrios": [
       "palacio",
@@ -34,6 +34,30 @@
         "fuente": "Idealista, declaración del consejero de Vivienda de la Comunidad de Madrid sobre no declarar zonas tensionadas en la región",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/centro",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/centro/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/centro/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -41,12 +65,12 @@
     "codigo": "02",
     "slug": "arganzuela",
     "nombre": "Arganzuela",
-    "precioMedio": 6358,
-    "alquilerM2": 23,
+    "precioMedio": 6334,
+    "alquilerM2": 22.1,
     "rentabilidadBrutaPct": 4.34,
-    "variacionAnual": null,
+    "variacionAnual": 20.88,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1978,
     "ranking": 7,
     "barrios": [
       "imperial",
@@ -73,6 +97,30 @@
         "fuente": "Idealista y cobertura de medios sobre la negativa de la Comunidad de Madrid a aplicar la figura de zonas tensionadas de la Ley 12/2023",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/arganzuela",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/arganzuela/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/arganzuela/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -80,12 +128,12 @@
     "codigo": "03",
     "slug": "retiro",
     "nombre": "Retiro",
-    "precioMedio": 8229,
-    "alquilerM2": 22.2,
+    "precioMedio": 7758,
+    "alquilerM2": 24.1,
     "rentabilidadBrutaPct": 3.24,
-    "variacionAnual": null,
+    "variacionAnual": 21.43,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1364,
     "ranking": 4,
     "barrios": [
       "pacifico",
@@ -111,6 +159,30 @@
         "fuente": "Cobertura de Idealista y Europa Press sobre la no aplicación de zonas tensionadas por la Comunidad de Madrid",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/retiro",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/retiro/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/retiro/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -118,12 +190,12 @@
     "codigo": "04",
     "slug": "salamanca",
     "nombre": "Salamanca",
-    "precioMedio": 10404,
-    "alquilerM2": 24.3,
+    "precioMedio": 10189,
+    "alquilerM2": 28.1,
     "rentabilidadBrutaPct": 2.8,
-    "variacionAnual": 12.73,
+    "variacionAnual": 16.15,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 2357,
     "ranking": 1,
     "barrios": [
       "recoletos",
@@ -149,6 +221,30 @@
         "fuente": "Declaraciones de la Comunidad de Madrid y análisis de Idealista sobre la no declaración de zonas tensionadas en la región",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/barrio-de-salamanca",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/salamanca/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/salamanca/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -156,12 +252,12 @@
     "codigo": "05",
     "slug": "chamartin",
     "nombre": "Chamartín",
-    "precioMedio": 8368,
-    "alquilerM2": 23,
+    "precioMedio": 8187,
+    "alquilerM2": 23.3,
     "rentabilidadBrutaPct": 3.3,
-    "variacionAnual": 14.9,
+    "variacionAnual": 13.44,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1914,
     "ranking": 3,
     "barrios": [
       "el-viso",
@@ -187,6 +283,30 @@
         "fuente": "Idealista y declaraciones oficiales del Gobierno regional sobre la no aplicación de zonas tensionadas",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamartin",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/chamartin/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/chamartin/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -194,12 +314,12 @@
     "codigo": "06",
     "slug": "tetuan",
     "nombre": "Tetuán",
-    "precioMedio": 6340,
-    "alquilerM2": 22.2,
+    "precioMedio": 6034,
+    "alquilerM2": 23.2,
     "rentabilidadBrutaPct": 4.2,
-    "variacionAnual": 19.96,
+    "variacionAnual": 11.72,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 3912,
     "ranking": 8,
     "barrios": [
       "bellas-vistas",
@@ -225,6 +345,30 @@
         "fuente": "Idealista y medios nacionales sobre la decisión de la Comunidad de Madrid de no declarar zonas tensionadas",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/tetuan",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/tetuan/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/tetuan/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -232,12 +376,12 @@
     "codigo": "07",
     "slug": "chamberi",
     "nombre": "Chamberí",
-    "precioMedio": 9129,
-    "alquilerM2": 24,
+    "precioMedio": 8992,
+    "alquilerM2": 26.4,
     "rentabilidadBrutaPct": 3.15,
-    "variacionAnual": 12.98,
+    "variacionAnual": 11.16,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1877,
     "ranking": 2,
     "barrios": [
       "gaztambide",
@@ -263,6 +407,30 @@
         "fuente": "Informaciones de Idealista y Europa Press sobre la no declaración de zonas tensionadas en la Comunidad de Madrid",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/chamberi",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/chamberi/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/chamberi/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -270,12 +438,12 @@
     "codigo": "08",
     "slug": "fuencarral-el-pardo",
     "nombre": "Fuencarral-El Pardo",
-    "precioMedio": 5452,
-    "alquilerM2": 20,
+    "precioMedio": 5423,
+    "alquilerM2": 18.3,
     "rentabilidadBrutaPct": 4.4,
-    "variacionAnual": -0.87,
+    "variacionAnual": 17.6,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 2196,
     "ranking": 10,
     "barrios": [
       "el-pardo",
@@ -303,6 +471,30 @@
         "fuente": "Idealista y prensa económica sobre la postura de la Comunidad de Madrid ante la Ley de Vivienda 12/2023",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/fuencarral-el-pardo",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/fuencarral-el-pardo/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/fuencarral-el-pardo/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -310,12 +502,12 @@
     "codigo": "09",
     "slug": "moncloa-aravaca",
     "nombre": "Moncloa-Aravaca",
-    "precioMedio": 6656,
-    "alquilerM2": 22,
+    "precioMedio": 6376,
+    "alquilerM2": 22.5,
     "rentabilidadBrutaPct": 3.97,
-    "variacionAnual": 23.35,
+    "variacionAnual": 13.97,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1257,
     "ranking": 6,
     "barrios": [
       "casa-de-campo",
@@ -342,6 +534,30 @@
         "fuente": "Idealista y medios nacionales sobre la no declaración de zonas tensionadas por la Comunidad de Madrid",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/moncloa-aravaca",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/moncloa-aravaca/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/moncloa-aravaca/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -349,12 +565,12 @@
     "codigo": "10",
     "slug": "latina",
     "nombre": "Latina",
-    "precioMedio": 3891,
-    "alquilerM2": 17.8,
+    "precioMedio": 3916,
+    "alquilerM2": 18.4,
     "rentabilidadBrutaPct": 5.49,
-    "variacionAnual": 25.14,
+    "variacionAnual": 20.99,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 2522,
     "ranking": 17,
     "barrios": [
       "los-carmenes",
@@ -381,6 +597,30 @@
         "fuente": "Idealista y prensa nacional sobre la negativa de la Comunidad a declarar zonas tensionadas en la región",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/latina",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/latina/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/latina/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -388,12 +628,12 @@
     "codigo": "11",
     "slug": "carabanchel",
     "nombre": "Carabanchel",
-    "precioMedio": 3897,
-    "alquilerM2": 21.3,
+    "precioMedio": 3718,
+    "alquilerM2": 18.2,
     "rentabilidadBrutaPct": 6.56,
-    "variacionAnual": 28.56,
+    "variacionAnual": 15.37,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 2693,
     "ranking": 16,
     "barrios": [
       "comillas",
@@ -420,6 +660,30 @@
         "fuente": "Idealista y otros medios sobre la no aplicación de zonas tensionadas por la Comunidad de Madrid",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/carabanchel",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/carabanchel/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/carabanchel/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -427,12 +691,12 @@
     "codigo": "12",
     "slug": "usera",
     "nombre": "Usera",
-    "precioMedio": 3413,
-    "alquilerM2": 21.3,
+    "precioMedio": 3609,
+    "alquilerM2": 20,
     "rentabilidadBrutaPct": 7.49,
-    "variacionAnual": null,
+    "variacionAnual": 20.52,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 975,
     "ranking": 19,
     "barrios": [
       "orcasitas",
@@ -459,6 +723,30 @@
         "fuente": "Idealista y otras fuentes que recogen la negativa de la Comunidad de Madrid a declarar zonas tensionadas a pesar de la Ley 12/2023",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/usera",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/usera/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/usera/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -466,12 +754,12 @@
     "codigo": "13",
     "slug": "puente-de-vallecas",
     "nombre": "Puente de Vallecas",
-    "precioMedio": 3277,
-    "alquilerM2": 22.5,
+    "precioMedio": 3325,
+    "alquilerM2": 19.6,
     "rentabilidadBrutaPct": 8.24,
-    "variacionAnual": 22.84,
+    "variacionAnual": 18.26,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 2977,
     "ranking": 20,
     "barrios": [
       "entrevias",
@@ -497,6 +785,30 @@
         "fuente": "El Diario, Idealista y otros medios que señalan a Puente de Vallecas como distrito tensionado de facto pero sin declaración legal por parte de la Comunidad",
         "url": "https://www.eldiario.es/madrid/somos/mapa-madrid-tensionado-vivienda-alquileres-disparados-16-21-distritos_1_11212118.html",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/puente-de-vallecas",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/puente-de-vallecas/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -504,12 +816,12 @@
     "codigo": "14",
     "slug": "moratalaz",
     "nombre": "Moratalaz",
-    "precioMedio": 4471,
-    "alquilerM2": 19,
+    "precioMedio": 4533,
+    "alquilerM2": 16.8,
     "rentabilidadBrutaPct": 5.1,
-    "variacionAnual": 19.81,
+    "variacionAnual": 26.06,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 738,
     "ranking": 13,
     "barrios": [
       "pavones",
@@ -535,6 +847,30 @@
         "fuente": "Idealista y prensa económica sobre la decisión de la Comunidad de Madrid de no activar zonas tensionadas",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/moratalaz",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/moratalaz/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/moratalaz/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -542,12 +878,12 @@
     "codigo": "15",
     "slug": "ciudad-lineal",
     "nombre": "Ciudad Lineal",
-    "precioMedio": 6076,
-    "alquilerM2": 20.8,
+    "precioMedio": 5096,
+    "alquilerM2": 19.8,
     "rentabilidadBrutaPct": 4.11,
-    "variacionAnual": 21.3,
+    "variacionAnual": 23.47,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 2566,
     "ranking": 9,
     "barrios": [
       "ventas",
@@ -576,6 +912,30 @@
         "fuente": "Idealista y fuentes oficiales que recogen que la Comunidad de Madrid no ha declarado zonas de mercado residencial tensionado",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/ciudad-lineal",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/ciudad-lineal/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/ciudad-lineal/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -583,12 +943,12 @@
     "codigo": "16",
     "slug": "hortaleza",
     "nombre": "Hortaleza",
-    "precioMedio": 5192,
-    "alquilerM2": 21.3,
+    "precioMedio": 5411,
+    "alquilerM2": 19,
     "rentabilidadBrutaPct": 4.92,
-    "variacionAnual": -3.88,
+    "variacionAnual": 14.99,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1649,
     "ranking": 12,
     "barrios": [
       "palomas",
@@ -614,6 +974,30 @@
         "fuente": "Idealista y prensa económica sobre la posición de la Comunidad de Madrid ante las zonas tensionadas",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/hortaleza",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/hortaleza/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/hortaleza/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -621,12 +1005,12 @@
     "codigo": "17",
     "slug": "villaverde",
     "nombre": "Villaverde",
-    "precioMedio": 2945,
-    "alquilerM2": 17.7,
+    "precioMedio": 3002,
+    "alquilerM2": 17.1,
     "rentabilidadBrutaPct": 7.21,
-    "variacionAnual": 18.5,
+    "variacionAnual": 29.64,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 903,
     "ranking": 21,
     "barrios": [
       "villaverde-alto-casco-historico-de-villaverde",
@@ -651,6 +1035,30 @@
         "fuente": "Idealista y prensa regional sobre la decisión de la Comunidad de Madrid de no declarar zonas tensionadas en ningún municipio",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/villaverde",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/villaverde/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/villaverde/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -658,12 +1066,12 @@
     "codigo": "18",
     "slug": "villa-de-vallecas",
     "nombre": "Villa de Vallecas",
-    "precioMedio": 3792,
-    "alquilerM2": 17.9,
+    "precioMedio": 3717,
+    "alquilerM2": 18.1,
     "rentabilidadBrutaPct": 5.66,
-    "variacionAnual": 20.43,
+    "variacionAnual": 11.86,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1326,
     "ranking": 18,
     "barrios": [
       "casco-historico-de-vallecas",
@@ -686,6 +1094,30 @@
         "fuente": "Idealista y medios regionales que recogen la ausencia de zonas tensionadas en la Comunidad de Madrid",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/villa-de-vallecas",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/villa-de-vallecas/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/villa-de-vallecas/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -693,12 +1125,12 @@
     "codigo": "19",
     "slug": "vicalvaro",
     "nombre": "Vicálvaro",
-    "precioMedio": 3987,
-    "alquilerM2": 20,
+    "precioMedio": 3903,
+    "alquilerM2": 17.1,
     "rentabilidadBrutaPct": 6.02,
-    "variacionAnual": 4.6,
+    "variacionAnual": 20.72,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1035,
     "ranking": 15,
     "barrios": [
       "casco-historico-de-vicalvaro",
@@ -722,6 +1154,30 @@
         "fuente": "Idealista y prensa económica sobre la ausencia de zonas tensionadas declaradas en la Comunidad de Madrid",
         "url": "https://www.idealista.com/news/inmobiliario/vivienda/2024/02/28/811388-la-comunidad-madrid-no-declarara-zonas-tensionadas-elevar-precio-alquiler",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/vicalvaro",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/vicalvaro/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/vicalvaro/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -729,12 +1185,12 @@
     "codigo": "20",
     "slug": "san-blas-canillejas",
     "nombre": "San Blas-Canillejas",
-    "precioMedio": 4322,
-    "alquilerM2": 19.4,
+    "precioMedio": 4051,
+    "alquilerM2": 17.2,
     "rentabilidadBrutaPct": 5.39,
-    "variacionAnual": null,
+    "variacionAnual": 32.8,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 1793,
     "ranking": 14,
     "barrios": [
       "simancas",
@@ -786,6 +1242,30 @@
         "fuente": "Declaraciones oficiales de la Comunidad de Madrid descartando la declaración de zonas tensionadas en la región",
         "url": "https://www.nuevaeconomiaforum.org/noticias/la-comunidad-de-madrid-no-declarara-zonas-tensionadas-y-pide-la-derogacion-de-la-ley-de-vivienda",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/san-blas",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/san-blas-canillejas/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/san-blas-canillejas/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   },
@@ -793,12 +1273,12 @@
     "codigo": "21",
     "slug": "barajas",
     "nombre": "Barajas",
-    "precioMedio": 5275,
-    "alquilerM2": 21,
+    "precioMedio": 4901,
+    "alquilerM2": 17,
     "rentabilidadBrutaPct": 4.78,
-    "variacionAnual": null,
+    "variacionAnual": 15.89,
     "variacionQuinquenal": null,
-    "transaccionesUltimoAno": null,
+    "transaccionesUltimoAno": 450,
     "ranking": 11,
     "barrios": [
       "alameda-de-osuna",
@@ -853,6 +1333,30 @@
         "fuente": "Declaraciones oficiales de la Comunidad de Madrid descartando la declaración de zonas tensionadas en la región",
         "url": "https://www.nuevaeconomiaforum.org/noticias/la-comunidad-de-madrid-no-declarara-zonas-tensionadas-y-pide-la-derogacion-de-la-ley-de-vivienda",
         "fechaConsulta": "2026-05-18"
+      },
+      {
+        "campo": "variacionAnual",
+        "fuente": "Fotocasa — variación interanual (oferta)",
+        "url": "https://www.fotocasa.es/indice-precio-vivienda/madrid-capital/barajas",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "transaccionesUltimoAno",
+        "fuente": "Ayuntamiento de Madrid — Estadística del mercado de vivienda (registral)",
+        "url": "C:\\Users\\zarog\\Proyectos\\radar-inmobiliario-madrid\\data\\_sources\\transacciones-distritos-2026.csv",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "alquilerM2",
+        "fuente": "Idealista — Informe precio alquiler por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/madrid-comunidad/madrid-provincia/madrid/barajas/",
+        "fechaConsulta": "2026-05-20"
+      },
+      {
+        "campo": "precioMedio",
+        "fuente": "Idealista — Informe precio venta por distrito",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/madrid-comunidad/madrid-provincia/madrid/barajas/",
+        "fechaConsulta": "2026-05-20"
       }
     ]
   }
