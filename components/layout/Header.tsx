@@ -29,6 +29,10 @@ export function Header() {
             Distritos
           </Link>
 
+          <Link href="/noticias" className="hover:text-emerald-600 transition-colors">
+            Noticias
+          </Link>
+
           <Link href="/comparar" className="hover:text-emerald-600 transition-colors">
             Comparar
           </Link>
@@ -87,6 +91,7 @@ export function Header() {
         <div className="md:hidden border-t border-slate-200 bg-white">
           <nav className="flex flex-col px-4 py-3 gap-3 text-sm text-slate-700">
             <Link href="/distritos" onClick={() => setMobileOpen(false)}>Distritos</Link>
+            <Link href="/noticias" onClick={() => setMobileOpen(false)}>Noticias</Link>
             <Link href="/comparar" onClick={() => setMobileOpen(false)}>Comparar</Link>
             <Link href="/herramientas/rentabilidad" onClick={() => setMobileOpen(false)}>Calculadora</Link>
             {rankings.map((r) => (
