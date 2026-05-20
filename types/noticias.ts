@@ -4,6 +4,8 @@ export interface NoticiaFuente {
   fechaPublicacion: string
 }
 
+export type NoticiaCategoria = 'mercado' | 'profesional'
+
 export interface NoticiaMeta {
   slug: string
   title: string
@@ -13,6 +15,7 @@ export interface NoticiaMeta {
   distritos: string[]
   barrios: string[]
   tags: string[]
+  categoria: NoticiaCategoria
 }
 
 export interface Noticia {
