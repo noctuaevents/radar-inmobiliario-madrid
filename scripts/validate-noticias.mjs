@@ -10,6 +10,7 @@ const ROOT = path.resolve(__dirname, '..')
 const REQUIRED_FIELDS = ['title', 'fecha', 'resumen', 'fuente']
 const REQUIRED_FUENTE_FIELDS = ['nombre', 'url', 'fechaPublicacion']
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
+const VALID_CATEGORIAS = new Set(['mercado', 'profesional'])
 
 export function validateNoticia(file, fm, distritosValidos, barriosValidos) {
   const errors = []
@@ -34,6 +35,10 @@ export function validateNoticia(file, fm, distritosValidos, barriosValidos) {
     if (fm.fuente.fechaPublicacion && !ISO_DATE.test(fm.fuente.fechaPublicacion)) {
       errors.push(`${file}: invalid 'fuente.fechaPublicacion': ${fm.fuente.fechaPublicacion}`)
     }
+  }
+
+  if (!fm.categoria || !VALID_CATEGORIAS.has(fm.categoria)) {
+    errors.push(`${file}: 'categoria' must be "mercado" or "profesional", got: ${fm.categoria ?? '(missing)'}`)
   }
 
   const distritos = Array.isArray(fm.distritos) ? fm.distritos : []

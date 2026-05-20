@@ -34,6 +34,7 @@ fuente:
 distritos: ["salamanca"]
 barrios: []
 tags: ["precios"]
+categoria: "mercado"
 ---
 
 Contenido.
@@ -69,5 +70,30 @@ describe('publishNoticia', () => {
     const res = publishNoticia('dup', { contentDir: tmp, distritosValidos, barriosValidos })
     expect(res.ok).toBe(false)
     expect(res.errors[0]).toMatch(/already exists/i)
+  })
+
+  const BASE_FIELDS = `title: "Una noticia"
+fecha: "2026-05-20"
+resumen: "Resumen."
+fuente:
+  nombre: "INE"
+  url: "https://ine.es/x"
+  fechaPublicacion: "2026-05-19"
+distritos: ["salamanca"]
+barrios: []
+tags: ["precios"]`
+
+  it('rejects missing categoria', () => {
+    writeInbox('no-cat', `---\n${BASE_FIELDS}\n---\n\nContenido.\n`)
+    const res = publishNoticia('no-cat', { contentDir: tmp, distritosValidos, barriosValidos })
+    expect(res.ok).toBe(false)
+    expect(res.errors.some((e) => e.includes('categoria'))).toBe(true)
+  })
+
+  it('rejects invalid categoria value', () => {
+    writeInbox('bad-cat', `---\n${BASE_FIELDS}\ncategoria: "otra"\n---\n\nContenido.\n`)
+    const res = publishNoticia('bad-cat', { contentDir: tmp, distritosValidos, barriosValidos })
+    expect(res.ok).toBe(false)
+    expect(res.errors.some((e) => e.includes('categoria'))).toBe(true)
   })
 })
