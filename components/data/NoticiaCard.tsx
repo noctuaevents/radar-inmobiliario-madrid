@@ -19,7 +19,18 @@ export function NoticiaCard({ noticia }: NoticiaCardProps) {
         <time className="text-xs text-slate-400 tabular-nums" dateTime={noticia.fecha}>
           {fecha}
         </time>
-        <FuenteBadge nombre={noticia.fuente.nombre} url={noticia.fuente.url} />
+        <div className="flex items-center gap-2">
+          <span
+            className={`text-xs px-2 py-0.5 rounded-full font-medium ${
+              noticia.categoria === 'mercado'
+                ? 'bg-indigo-50 text-indigo-700'
+                : 'bg-slate-100 text-slate-500'
+            }`}
+          >
+            {noticia.categoria === 'mercado' ? 'Mercado' : 'Profesional'}
+          </span>
+          <FuenteBadge nombre={noticia.fuente.nombre} url={noticia.fuente.url} />
+        </div>
       </div>
       <Link
         href={`/noticias/${noticia.slug}`}
