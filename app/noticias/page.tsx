@@ -1,15 +1,29 @@
 import type { Metadata } from 'next'
-import { getNoticias } from '@/lib/noticias'
+import { getNoticias, getNoticiasByCategoria } from '@/lib/noticias'
+import type { NoticiaCategoria } from '@/types/noticias'
 import { NoticiaCard } from '@/components/data/NoticiaCard'
 import { FiltroDistritoChips } from '@/components/data/FiltroDistritoChips'
+import { FiltroCategoriaChips } from '@/components/data/FiltroCategoriaChips'
 
 export const metadata: Metadata = {
   title: 'Noticias',
   description: 'Actualidad del mercado inmobiliario de Madrid: precios, normativa y movimientos por distrito.',
 }
 
-export default function NoticiasPage() {
-  const noticias = getNoticias()
+interface Props {
+  searchParams: Promise<{ categoria?: string }>
+}
+
+const VALID_CATEGORIAS: Set<string> = new Set(['mercado', 'profesional'])
+
+export default async function NoticiasPage({ searchParams }: Props) {
+  const { categoria } = await searchParams
+  const categoriaFiltro =
+    categoria && VALID_CATEGORIAS.has(categoria) ? (categoria as NoticiaCategoria) : undefined
+
+  const noticias = categoriaFiltro
+    ? getNoticiasByCategoria(categoriaFiltro)
+    : getNoticias()
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-10">
@@ -21,9 +35,10 @@ export default function NoticiasPage() {
       </header>
 
       <FiltroDistritoChips />
+      <FiltroCategoriaChips selected={categoriaFiltro} />
 
       {noticias.length === 0 ? (
-        <p className="text-slate-400">No hay noticias publicadas todavía.</p>
+        <p className="text-slate-400">No hay noticias para este filtro.</p>
       ) : (
         <div className="grid md:grid-cols-2 gap-5">
           {noticias.map((n) => (
