@@ -9,6 +9,7 @@ import {
 } from '@/lib/data'
 import { PriceBadge } from '@/components/data/PriceBadge'
 import { PriceChart } from '@/components/data/PriceChart'
+import { UltimasNoticias } from '@/components/data/UltimasNoticias'
 import Link from 'next/link'
 
 interface Props {
@@ -125,6 +126,14 @@ export default async function BarrioPage({ params }: Props) {
           </div>
         </div>
       )}
+
+      <section className="mt-10">
+        <UltimasNoticias
+          distritoSlug={barrio ? barrio.distrito : distrito?.slug}
+          barrioSlug={barrio?.slug}
+          limit={5}
+        />
+      </section>
     </div>
   )
 }

@@ -11,6 +11,7 @@ import {
 import { mesAnio } from '@/lib/format'
 import { PriceChart } from '@/components/data/PriceChart'
 import { CalculadoraRentabilidad } from '@/components/herramientas/CalculadoraRentabilidad'
+import { UltimasNoticias } from '@/components/data/UltimasNoticias'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -38,23 +39,6 @@ function clasificacionMercado(variacion: number): string {
   return 'en corrección significativa'
 }
 
-// Placeholder de noticias por distrito — sustituir por datos reales cuando estén disponibles
-function noticiasPlaceholder(nombreDistrito: string) {
-  return [
-    { categoria: 'Mercado',    titulo: `Evolución del precio €/m² en ${nombreDistrito} durante el último trimestre`, fecha: 'Próximamente' },
-    { categoria: 'Urbanismo',  titulo: `Proyectos urbanísticos previstos en ${nombreDistrito} para 2026-2027`,        fecha: 'Próximamente' },
-    { categoria: 'Inversión',  titulo: `Perfil del comprador y oportunidades de inversión en ${nombreDistrito}`,       fecha: 'Próximamente' },
-    { categoria: 'Movilidad',  titulo: `Cambios en transporte público e infraestructuras en ${nombreDistrito}`,        fecha: 'Próximamente' },
-  ]
-}
-
-const CAT_STYLES: Record<string, string> = {
-  Mercado:   'bg-emerald-50 text-emerald-700 border-emerald-100',
-  Urbanismo: 'bg-amber-50 text-amber-700 border-amber-100',
-  Inversión: 'bg-violet-50 text-violet-700 border-violet-100',
-  Movilidad: 'bg-sky-50 text-sky-700 border-sky-100',
-}
-
 export default async function DistritoPage({ params }: Props) {
   const { slug } = await params
   const distrito = getDistritoBySlug(slug)
@@ -78,8 +62,6 @@ export default async function DistritoPage({ params }: Props) {
     : negativa
       ? 'bg-rose-50 border-rose-100'
       : 'bg-slate-50 border-slate-100'
-
-  const noticias = noticiasPlaceholder(distrito.nombre)
 
   return (
     <div className="bg-stone-50 min-h-screen">
@@ -200,32 +182,8 @@ export default async function DistritoPage({ params }: Props) {
 
           {/* Sidebar noticias (1/3) */}
           <aside className="lg:col-span-1">
-            <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden sticky top-6">
-              <div className="px-5 py-4 border-b border-slate-100">
-                <p className="text-xs text-slate-400 uppercase tracking-widest font-semibold">
-                  Noticias del distrito
-                </p>
-                <p className="text-xs text-slate-400 mt-1">
-                  Contenido pendiente de publicación
-                </p>
-              </div>
-              <ul className="divide-y divide-slate-100">
-                {noticias.map((n, i) => (
-                  <li key={i} className="px-5 py-4 opacity-90">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span
-                        className={`inline-flex items-center text-[10px] uppercase tracking-wider font-semibold px-2 py-0.5 rounded-full border ${CAT_STYLES[n.categoria]}`}
-                      >
-                        {n.categoria}
-                      </span>
-                      <span className="text-xs text-slate-300 ml-auto tabular-nums">
-                        {n.fecha}
-                      </span>
-                    </div>
-                    <p className="text-sm text-slate-700 leading-snug">{n.titulo}</p>
-                  </li>
-                ))}
-              </ul>
+            <div className="sticky top-6">
+              <UltimasNoticias distritoSlug={slug} limit={5} />
             </div>
           </aside>
         </div>
