@@ -49,5 +49,13 @@ data/_sources/*.xlsx
 data/_sources/*.xls
 data/_sources/PROBE_RESULTS.md
 
+# Generated quality reports (cross-check, coverage). Re-run scripts to regenerate.
+data/_reports/
+
 # Brainstorming session files
 .superpowers/
+
+# Noticias pipeline
+content/noticias/_inbox/
+!content/noticias/_inbox/.gitkeep
+data/noticias-seen.json

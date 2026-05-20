@@ -34,3 +34,15 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Noticias pipeline
+
+The `/noticias` section is fed by a semi-automated pipeline.
+
+1. `npm run noticias:ingest` — fetches RSS feeds defined in `data/noticias-fuentes.json`, filters by Madrid keywords, drafts each candidate with Claude Haiku 4.5, and writes `.md` files to `content/noticias/_inbox/`. Requires `ANTHROPIC_API_KEY` in `.env.local`.
+2. Review each `.md` in `_inbox/`: edit the draft, refine tags (`distritos[]`, `barrios[]`, `tags[]`), correct auto-detection if needed.
+3. `npm run noticias:publish <slug>` — validates frontmatter against `distritos.json`/`barrios.json` and moves `_inbox/<slug>.md → content/noticias/<slug>.mdx`.
+4. `git add content/noticias/<slug>.mdx && git commit && git push` — Vercel deploys.
+5. `npm run validate:noticias` — validates all published and inbox files.
+
+The inbox folder and `data/noticias-seen.json` are gitignored.
