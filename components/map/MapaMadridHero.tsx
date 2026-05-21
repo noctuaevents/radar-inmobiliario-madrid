@@ -62,7 +62,7 @@ export function MapaMadridHero({
     <div className="relative w-full h-full select-none">
       <ComposableMap
         projection="geoMercator"
-        projectionConfig={{ scale: 90000, center: [-3.7038, 40.458] }}
+        projectionConfig={{ scale: 90000, center: [-3.7038, 40.472] }}
         style={{ width: '100%', height: '100%' }}
       >
         <Geographies geography={GEO_URL}>
