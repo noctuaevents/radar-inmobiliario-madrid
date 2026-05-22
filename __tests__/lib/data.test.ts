@@ -12,11 +12,40 @@ const mockBarrios = [
   { slug: 'pradolongo', nombre: 'Pradolongo', distrito: 'usera', precioMedio: 2900, variacionAnual: 6.4, descripcion: 'Test' },
 ]
 
+const nullMetrica = { valor: null, valorAnterior: null, periodo: null }
+
+const mockIndicadores = [
+  {
+    slug: 'salamanca', nombre: 'Salamanca',
+    infraccionesPenales: { valor: 1200, valorAnterior: 1300, periodo: '2023' },
+    infraccionesPor1000Hab: { valor: 7.2, valorAnterior: 7.8, periodo: '2023' },
+    centrosEducativos: 45, centrosSalud: 12, bibliotecas: 3, instalacionesDeportivas: 8,
+    superficieVerdeHa: 210, superficieVerdePorHab: 14.1,
+    estacionesMetroCercanias: 9, estacionesBicimad: 15,
+    poblacion: { valor: 148000, valorAnterior: 145000, periodo: '2023' },
+    densidadHabKm2: 24000, edadMedia: 43.2,
+    rentaMediaHogar: { valor: 48000, valorAnterior: 45000, periodo: '2021' },
+    verified: true, ultimaActualizacion: '2024-01', fuentes: [],
+  },
+  {
+    slug: 'usera', nombre: 'Usera',
+    infraccionesPenales: nullMetrica, infraccionesPor1000Hab: nullMetrica,
+    centrosEducativos: null, centrosSalud: null, bibliotecas: null, instalacionesDeportivas: null,
+    superficieVerdeHa: null, superficieVerdePorHab: null,
+    estacionesMetroCercanias: null, estacionesBicimad: null,
+    poblacion: nullMetrica, densidadHabKm2: null, edadMedia: null,
+    rentaMediaHogar: nullMetrica,
+    verified: false, ultimaActualizacion: null, fuentes: [],
+  },
+]
+
 vi.mock('fs', () => ({
   default: {
     readFileSync: vi.fn((filePath: string) => {
-      if (String(filePath).includes('distritos')) return JSON.stringify(mockDistritos)
-      if (String(filePath).includes('barrios')) return JSON.stringify(mockBarrios)
+      const p = String(filePath)
+      if (p.includes('distritos-indicadores')) return JSON.stringify(mockIndicadores)
+      if (p.includes('distritos'))             return JSON.stringify(mockDistritos)
+      if (p.includes('barrios'))               return JSON.stringify(mockBarrios)
       return '[]'
     }),
   },
@@ -24,7 +53,8 @@ vi.mock('fs', () => ({
 
 // Import AFTER mocking fs
 const { getDistritos, getDistritoBySlug, getBarrios, getBarriosByDistrito, getBarrioBySlug,
-        getRankingMasCaros, getRankingMasSuben, getRankingMasBaratos, generateMockHistorial } =
+        getRankingMasCaros, getRankingMasSuben, getRankingMasBaratos, generateMockHistorial,
+        getIndicadores, getIndicadoresByDistrito } =
   await import('@/lib/data')
 
 describe('getDistritos', () => {
@@ -100,5 +130,27 @@ describe('generateMockHistorial', () => {
   it('last month price is close to current price', () => {
     const historial = generateMockHistorial(5000, 0)
     expect(historial[11].precio).toBeCloseTo(5000, -2)
+  })
+})
+
+describe('getIndicadores', () => {
+  it('returns all indicators', () => {
+    expect(getIndicadores()).toHaveLength(2)
+  })
+})
+
+describe('getIndicadoresByDistrito', () => {
+  it('returns indicators for matching slug', () => {
+    const ind = getIndicadoresByDistrito('salamanca')
+    expect(ind).toBeDefined()
+    expect(ind?.infraccionesPenales.valor).toBe(1200)
+  })
+  it('returns undefined for unknown slug', () => {
+    expect(getIndicadoresByDistrito('unknown')).toBeUndefined()
+  })
+  it('returns record with all-null metrics for unpopulated district', () => {
+    const ind = getIndicadoresByDistrito('usera')
+    expect(ind?.verified).toBe(false)
+    expect(ind?.centrosEducativos).toBeNull()
   })
 })
