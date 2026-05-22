@@ -175,6 +175,61 @@ type Evento = {
 
 ---
 
+## `distritos-indicadores.json`
+
+Indicadores de contexto urbano, uno por distrito (21 registros). Paralelo a
+`distritos.json` — mismo `slug` como clave de join. Se actualiza por categoría
+con los scripts de la Fase 2; cada script hace dry-run por defecto y escribe
+solo con `--write`.
+
+Métricas derivadas (`infraccionesPor1000Hab`, `superficieVerdePorHab`) se
+calculan en el script de ingesta a partir de los valores base y la población
+del padrón. **No se calculan en runtime.**
+
+`fuentes[].campo` referencia la categoría completa del dataset, no el campo
+individual: `"seguridad"` | `"equipamientos"` | `"verde-movilidad"` | `"demografia"`.
+
+```ts
+type MetricaTemporal = {
+  valor: number | null          // valor más reciente disponible
+  valorAnterior: number | null  // periodo anterior (para MovimientosDestacados)
+  periodo: string | null        // "YYYY" o "YYYY-MM"
+}
+
+type IndicadoresDistrito = {
+  slug: string
+  nombre: string
+
+  // Seguridad — fuente: datos.madrid.es (Anuario / Infracciones penales)
+  infraccionesPenales: MetricaTemporal
+  infraccionesPor1000Hab: MetricaTemporal  // derivado
+
+  // Equipamiento — fuente: datos.madrid.es (catálogos de equipamientos)
+  centrosEducativos: number | null
+  centrosSalud: number | null
+  bibliotecas: number | null
+  instalacionesDeportivas: number | null
+
+  // Verde y movilidad — fuente: datos.madrid.es + Metro de Madrid + EMT BiciMAD
+  superficieVerdeHa: number | null
+  superficieVerdePorHab: number | null      // m²/hab, derivado
+  estacionesMetroCercanias: number | null
+  estacionesBicimad: number | null
+
+  // Demografía y renta — fuente: Padrón Municipal (datos.madrid.es) + INE Atlas Renta
+  poblacion: MetricaTemporal
+  densidadHabKm2: number | null
+  edadMedia: number | null
+  rentaMediaHogar: MetricaTemporal          // €/año por hogar
+
+  verified: boolean
+  ultimaActualizacion: string | null
+  fuentes: Fuente[]
+}
+```
+
+---
+
 ## Workflow recomendado
 
 1. Lanza el **Prompt 0** (seed de barrios oficiales) para llenar
