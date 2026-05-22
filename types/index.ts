@@ -83,3 +83,36 @@ export interface PrecioHistorial {
   mes: string
   precio: number
 }
+
+export interface MetricaTemporal {
+  valor: number | null
+  valorAnterior: number | null
+  periodo: string | null
+}
+
+export interface IndicadoresDistrito {
+  slug: string
+  nombre: string
+
+  infraccionesPenales: MetricaTemporal
+  infraccionesPor1000Hab: MetricaTemporal
+
+  centrosEducativos: number | null
+  centrosSalud: number | null
+  bibliotecas: number | null
+  instalacionesDeportivas: number | null
+
+  superficieVerdeHa: number | null
+  superficieVerdePorHab: number | null
+  estacionesMetroCercanias: number | null
+  estacionesBicimad: number | null
+
+  poblacion: MetricaTemporal
+  densidadHabKm2: number | null
+  edadMedia: number | null
+  rentaMediaHogar: MetricaTemporal
+
+  verified: boolean
+  ultimaActualizacion: string | null
+  fuentes: Fuente[]
+}
