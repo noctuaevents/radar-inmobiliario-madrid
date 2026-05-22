@@ -1,6 +1,6 @@
 import fs from 'fs'
 import path from 'path'
-import type { Distrito, Barrio, PrecioHistorial } from '@/types'
+import type { Distrito, Barrio, PrecioHistorial, IndicadoresDistrito } from '@/types'
 
 const DATA_DIR = path.join(process.cwd(), 'data')
 
@@ -51,4 +51,12 @@ export function generateMockHistorial(
     const factor = Math.pow(1 + variacionMensual, i - 11)
     return { mes, precio: Math.round(precioActual * factor) }
   })
+}
+
+export function getIndicadores(): IndicadoresDistrito[] {
+  return readJSON<IndicadoresDistrito[]>('distritos-indicadores.json')
+}
+
+export function getIndicadoresByDistrito(slug: string): IndicadoresDistrito | undefined {
+  return getIndicadores().find((i) => i.slug === slug)
 }
