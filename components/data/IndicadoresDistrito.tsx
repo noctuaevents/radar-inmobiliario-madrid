@@ -47,10 +47,12 @@ function Tarjeta({
   titulo,
   valoracion,
   detalle,
+  escalaInvertida = false,
 }: {
   titulo: string
   valoracion: Valoracion
   detalle: ReactNode
+  escalaInvertida?: boolean
 }) {
   const [b1, b2, b3] = BARRA[valoracion]
   const [e1, e2, e3] = ETIQUETAS[valoracion]
@@ -69,11 +71,11 @@ function Tarjeta({
       </div>
       <div className="flex justify-between mb-3">
         <span className={`text-[9px] ${e1}`}>
-          {titulo === 'Seguridad' ? 'Alta' : 'Baja'}
+          {escalaInvertida ? 'Alta' : 'Baja'}
         </span>
         <span className={`text-[9px] ${e2}`}>Media</span>
         <span className={`text-[9px] ${e3}`}>
-          {titulo === 'Seguridad' ? 'Baja' : 'Alta'}
+          {escalaInvertida ? 'Baja' : 'Alta'}
         </span>
       </div>
       <div className="border-t border-slate-100 pt-3 space-y-1.5 text-[10px] text-slate-400">
@@ -187,6 +189,7 @@ export function IndicadoresDistrito({ slug }: Props) {
           <Tarjeta
             titulo="Seguridad"
             valoracion={valorar(ind.infraccionesPor1000Hab.valor, todosSeguridad, true)}
+            escalaInvertida
             detalle={
               <>
                 <p><span className="font-semibold text-slate-600">{fmt(ind.infraccionesPor1000Hab.valor)}</span> infracc./1.000 hab.</p>
