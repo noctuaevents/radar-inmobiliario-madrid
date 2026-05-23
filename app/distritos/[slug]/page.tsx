@@ -12,6 +12,7 @@ import { mesAnio } from '@/lib/format'
 import { PriceChart } from '@/components/data/PriceChart'
 import { CalculadoraRentabilidad } from '@/components/herramientas/CalculadoraRentabilidad'
 import { UltimasNoticias } from '@/components/data/UltimasNoticias'
+import { IndicadoresDistrito } from '@/components/data/IndicadoresDistrito'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -172,6 +173,9 @@ export default async function DistritoPage({ params }: Props) {
             </div>
           ))}
         </section>
+
+        {/* Calidad de vida */}
+        <IndicadoresDistrito slug={slug} />
 
         {/* Grid principal: análisis + noticias */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
