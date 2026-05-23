@@ -26,9 +26,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const distrito = getDistritoBySlug(slug)
   const entidad = barrio ?? distrito
   if (!entidad) return {}
+  const precioText = entidad.precioMedio != null ? entidad.precioMedio.toLocaleString('es-ES') : '—'
+  const variacionText = entidad.variacionAnual != null ? `${entidad.variacionAnual > 0 ? '+' : ''}${entidad.variacionAnual}%` : '—'
   return {
-    title: entidad.nombre,
-    description: `Precio del m² en ${entidad.nombre}: ${entidad.precioMedio.toLocaleString('es-ES')} €/m² con variación del ${entidad.variacionAnual > 0 ? '+' : ''}${entidad.variacionAnual}% interanual.`,
+    title: `${entidad.nombre} Madrid: Precio m² 2026`,
+    description: `Precio del m² en ${entidad.nombre}: ${precioText} €/m² con variación del ${variacionText} interanual.`,
   }
 }
 

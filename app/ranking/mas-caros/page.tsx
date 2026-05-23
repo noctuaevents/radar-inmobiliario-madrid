@@ -3,8 +3,8 @@ import { getRankingMasCaros } from '@/lib/data'
 import { RankingTable } from '@/components/data/RankingTable'
 
 export const metadata: Metadata = {
-  title: 'Distritos más caros',
-  description: 'Ranking de los distritos de Madrid con mayor precio por metro cuadrado.',
+  title: 'Distritos más caros de Madrid 2026: Precio m² por zona',
+  description: 'Ranking de los distritos más caros de Madrid por precio medio en €/m². Datos verificados de abril 2026: Salamanca, Chamberí, Retiro...',
 }
 
 export default function MasCarosPage() {

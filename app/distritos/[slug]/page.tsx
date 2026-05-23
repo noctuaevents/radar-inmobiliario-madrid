@@ -25,9 +25,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const distrito = getDistritoBySlug(slug)
   if (!distrito) return {}
+  const precioText = distrito.precioMedio != null ? distrito.precioMedio.toLocaleString('es-ES') : '—'
+  const variacionText = distrito.variacionAnual != null ? `${distrito.variacionAnual > 0 ? '+' : ''}${distrito.variacionAnual}%` : '—'
   return {
-    title: `${distrito.nombre} · Análisis del distrito`,
-    description: `Análisis del mercado inmobiliario en ${distrito.nombre}: ${distrito.precioMedio.toLocaleString('es-ES')} €/m² con variación del ${distrito.variacionAnual > 0 ? '+' : ''}${distrito.variacionAnual}% interanual.`,
+    title: `${distrito.nombre} Madrid: Precio Vivienda y Alquiler 2026`,
+    description: `Análisis del mercado inmobiliario en ${distrito.nombre}: ${precioText} €/m² con variación del ${variacionText} interanual.`,
   }
 }
 
@@ -63,8 +65,39 @@ export default async function DistritoPage({ params }: Props) {
       ? 'bg-rose-50 border-rose-100'
       : 'bg-slate-50 border-slate-100'
 
+  const precioMedioText = distrito.precioMedio != null ? distrito.precioMedio.toLocaleString('es-ES') : '—'
+
+  const placeSchema: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'Place',
+    name: `Distrito ${distrito.nombre}`,
+    description: `Mercado inmobiliario del distrito ${distrito.nombre} de Madrid`,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Madrid',
+      addressCountry: 'ES',
+    },
+    ...(distrito.precioMedio != null
+      ? {
+          additionalProperty: [
+            {
+              '@type': 'PropertyValue',
+              name: 'Precio medio m²',
+              value: distrito.precioMedio,
+              unitCode: 'EUR',
+            },
+          ],
+        }
+      : {}),
+  }
+
   return (
-    <div className="bg-stone-50 min-h-screen">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(placeSchema) }}
+      />
+      <div className="bg-stone-50 min-h-screen">
       <div className="max-w-6xl mx-auto px-4 py-10 md:py-14">
         {/* Breadcrumb */}
         <nav className="text-xs text-slate-400 mb-6 flex items-center gap-1.5">
@@ -119,7 +152,7 @@ export default async function DistritoPage({ params }: Props) {
         {/* KPIs */}
         <section className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
           {[
-            { value: `${distrito.precioMedio.toLocaleString('es-ES')} €`, label: '€/m² medio' },
+            { value: `${precioMedioText} €`, label: '€/m² medio' },
             {
               value: `${variacion > 0 ? '+' : ''}${variacion.toFixed(1)}%`,
               label: 'Variación anual',
@@ -165,7 +198,7 @@ export default async function DistritoPage({ params }: Props) {
               <div className="space-y-3 text-slate-600 leading-relaxed text-sm">
                 <p>
                   El distrito de <strong>{distrito.nombre}</strong> presenta actualmente un precio
-                  medio de <strong className="tabular-nums">{distrito.precioMedio.toLocaleString('es-ES')} €/m²</strong>,
+                  medio de <strong className="tabular-nums">{precioMedioText} €/m²</strong>,
                   situándose en la posición #{distrito.ranking} del ranking de Madrid por precio.
                 </p>
                 {distrito.perfil ? (
@@ -190,12 +223,14 @@ export default async function DistritoPage({ params }: Props) {
 
         {/* Calculadora de rentabilidad */}
         {/* precioInicial: precioMedio (€/m²) × 80 m² = precio total de piso tipo */}
-        <section className="mb-12">
-          <CalculadoraRentabilidad
-            precioInicial={distrito.precioMedio * 80}
-            contexto={distrito.nombre}
-          />
-        </section>
+        {distrito.precioMedio != null && (
+          <section className="mb-12">
+            <CalculadoraRentabilidad
+              precioInicial={distrito.precioMedio * 80}
+              contexto={distrito.nombre}
+            />
+          </section>
+        )}
 
         {/* Barrios del distrito */}
         {barrios.length > 0 && (
@@ -230,5 +265,6 @@ export default async function DistritoPage({ params }: Props) {
         )}
       </div>
     </div>
+    </>
   )
 }

@@ -23,7 +23,7 @@ export default function PrivacidadPage() {
       <h2>Derechos</h2>
       <p>
         El usuario puede ejercer sus derechos de acceso, rectificación, supresión y oposición
-        escribiendo a hola@radar-madrid.es.
+        escribiendo a hola@radarinmobiliario.es.
       </p>
     </div>
   )

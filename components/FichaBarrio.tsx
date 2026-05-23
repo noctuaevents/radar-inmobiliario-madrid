@@ -39,8 +39,8 @@ function formatDate(iso: string) {
 }
 
 export function FichaBarrio({ barrio }: FichaBarrioProps) {
-  const tendencia = TENDENCIA_CONFIG[barrio.tendencia]
-  const demanda   = DEMANDA_CONFIG[barrio.demanda_alquiler]
+  const tendencia = barrio.tendencia ? TENDENCIA_CONFIG[barrio.tendencia] : null
+  const demanda   = barrio.demanda_alquiler ? DEMANDA_CONFIG[barrio.demanda_alquiler] : null
 
   const evolucion = [
     { año: '2021', precio: barrio.precio_m2_hace_5_anios },
@@ -48,7 +48,7 @@ export function FichaBarrio({ barrio }: FichaBarrioProps) {
     { año: '2026', precio: barrio.precio_m2_actual },
   ]
 
-  const variacionPositiva = barrio.variacion_anual_pct >= 0
+  const variacionPositiva = (barrio.variacion_anual_pct ?? 0) >= 0
 
   return (
     <div className="bg-white border border-slate-200 rounded-xl divide-y divide-slate-100 shadow-sm">
@@ -64,12 +64,16 @@ export function FichaBarrio({ barrio }: FichaBarrioProps) {
           </h2>
         </div>
         <div className="flex flex-col items-end gap-2 shrink-0">
-          <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${tendencia.className}`}>
-            {tendencia.label}
-          </span>
-          <span className={`text-xs font-medium px-2.5 py-1 rounded-full ${demanda.className}`}>
-            {demanda.label}
-          </span>
+          {tendencia && (
+            <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${tendencia.className}`}>
+              {tendencia.label}
+            </span>
+          )}
+          {demanda && (
+            <span className={`text-xs font-medium px-2.5 py-1 rounded-full ${demanda.className}`}>
+              {demanda.label}
+            </span>
+          )}
         </div>
       </div>
 
@@ -80,7 +84,7 @@ export function FichaBarrio({ barrio }: FichaBarrioProps) {
             Precio actual
           </p>
           <p className="text-4xl font-bold text-slate-900 tabular-nums tracking-tight">
-            {barrio.precio_m2_actual.toLocaleString('es-ES')}
+            {barrio.precio_m2_actual != null ? barrio.precio_m2_actual.toLocaleString('es-ES') : '—'}
             <span className="text-lg font-normal text-slate-400 ml-1">€/m²</span>
           </p>
         </div>
@@ -89,23 +93,27 @@ export function FichaBarrio({ barrio }: FichaBarrioProps) {
             Var. anual
           </p>
           <p className={`text-xl font-semibold tabular-nums ${variacionPositiva ? 'text-emerald-600' : 'text-red-600'}`}>
-            {variacionPositiva ? '+' : ''}{barrio.variacion_anual_pct.toFixed(1)}%
+            {barrio.variacion_anual_pct != null ? `${variacionPositiva ? '+' : ''}${barrio.variacion_anual_pct.toFixed(1)}%` : '—'}
           </p>
         </div>
-        <p className="mb-1 ml-auto text-xs text-slate-400">
-          Datos: {formatDate(barrio.ultima_actualizacion)}
-        </p>
+        {barrio.ultima_actualizacion && (
+          <p className="mb-1 ml-auto text-xs text-slate-400">
+            Datos: {formatDate(barrio.ultima_actualizacion)}
+          </p>
+        )}
       </div>
 
       {/* ── Perfil de zona ── */}
-      <div className="px-6 py-5">
-        <p className="text-xs text-slate-400 uppercase tracking-widest font-medium mb-2">
-          Perfil de zona
-        </p>
-        <p className="text-sm text-slate-600 leading-relaxed">
-          {barrio.perfil_zona}
-        </p>
-      </div>
+      {barrio.perfil_zona && (
+        <div className="px-6 py-5">
+          <p className="text-xs text-slate-400 uppercase tracking-widest font-medium mb-2">
+            Perfil de zona
+          </p>
+          <p className="text-sm text-slate-600 leading-relaxed">
+            {barrio.perfil_zona}
+          </p>
+        </div>
+      )}
 
       {/* ── Gráfico de evolución ── */}
       <div className="px-6 py-5">
@@ -142,14 +150,16 @@ export function FichaBarrio({ barrio }: FichaBarrioProps) {
               dot={{ r: 4, fill: '#059669', strokeWidth: 0 }}
               activeDot={{ r: 5 }}
             />
-            <ReferenceDot
-              x="2026"
-              y={barrio.precio_m2_actual}
-              r={5}
-              fill="#059669"
-              stroke="#fff"
-              strokeWidth={2}
-            />
+            {barrio.precio_m2_actual != null && (
+              <ReferenceDot
+                x="2026"
+                y={barrio.precio_m2_actual}
+                r={5}
+                fill="#059669"
+                stroke="#fff"
+                strokeWidth={2}
+              />
+            )}
           </LineChart>
         </ResponsiveContainer>
       </div>
@@ -193,24 +203,30 @@ export function FichaBarrio({ barrio }: FichaBarrioProps) {
       </div>
 
       {/* ── Oportunidad y riesgos ── */}
-      <div className="px-6 py-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div className="rounded-lg bg-emerald-50 border border-emerald-100 p-4">
-          <p className="text-xs text-emerald-700 uppercase tracking-widest font-semibold mb-2">
-            Oportunidad
-          </p>
-          <p className="text-sm text-emerald-900 leading-relaxed">
-            {barrio.oportunidad}
-          </p>
+      {(barrio.oportunidad || barrio.riesgos) && (
+        <div className="px-6 py-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {barrio.oportunidad && (
+            <div className="rounded-lg bg-emerald-50 border border-emerald-100 p-4">
+              <p className="text-xs text-emerald-700 uppercase tracking-widest font-semibold mb-2">
+                Oportunidad
+              </p>
+              <p className="text-sm text-emerald-900 leading-relaxed">
+                {barrio.oportunidad}
+              </p>
+            </div>
+          )}
+          {barrio.riesgos && (
+            <div className="rounded-lg bg-amber-50 border border-amber-100 p-4">
+              <p className="text-xs text-amber-700 uppercase tracking-widest font-semibold mb-2">
+                Riesgos
+              </p>
+              <p className="text-sm text-amber-900 leading-relaxed">
+                {barrio.riesgos}
+              </p>
+            </div>
+          )}
         </div>
-        <div className="rounded-lg bg-amber-50 border border-amber-100 p-4">
-          <p className="text-xs text-amber-700 uppercase tracking-widest font-semibold mb-2">
-            Riesgos
-          </p>
-          <p className="text-sm text-amber-900 leading-relaxed">
-            {barrio.riesgos}
-          </p>
-        </div>
-      </div>
+      )}
 
     </div>
   )

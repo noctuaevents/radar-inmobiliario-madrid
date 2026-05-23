@@ -27,6 +27,8 @@ function readAll(): NoticiaMeta[] {
         barrios: data.barrios ?? [],
         tags: data.tags ?? [],
         categoria: data.categoria ?? 'profesional',
+        imagen: data.imagen ?? undefined,
+        metricasDestacadas: data.metricasDestacadas ?? undefined,
       } as NoticiaMeta
     })
     .sort((a, b) => new Date(b.fecha).getTime() - new Date(a.fecha).getTime())
@@ -51,6 +53,8 @@ export function getNoticiaBySlug(slug: string): Noticia | null {
     barrios: data.barrios ?? [],
     tags: data.tags ?? [],
     categoria: data.categoria ?? 'profesional',
+    imagen: data.imagen ?? undefined,
+    metricasDestacadas: data.metricasDestacadas ?? undefined,
   }
   return { meta, content }
 }

@@ -31,5 +31,32 @@ export default async function NoticiaPage({ params }: Props) {
   const { slug } = await params
   const noticia = getNoticiaBySlug(slug)
   if (!noticia) notFound()
-  return <NoticiaArticle noticia={noticia} />
+
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'NewsArticle',
+    headline: noticia.meta.title,
+    datePublished: noticia.meta.fecha,
+    description: noticia.meta.resumen,
+    publisher: {
+      '@type': 'Organization',
+      name: 'Radar Inmobiliario',
+      url: 'https://radarinmobiliario.es',
+    },
+    url: noticia.meta.fuente?.url ?? `https://radarinmobiliario.es/noticias/${slug}`,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `https://radarinmobiliario.es/noticias/${slug}`,
+    },
+  }
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      <NoticiaArticle noticia={noticia} />
+    </>
+  )
 }

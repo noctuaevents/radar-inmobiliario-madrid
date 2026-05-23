@@ -31,7 +31,7 @@ export function ComparadorTabla({ distritos }: Props) {
             <td className="py-3 px-5 text-slate-500 font-medium">Precio €/m²</td>
             {distritos.map((d) => (
               <td key={d.slug} className="py-3 px-5 font-bold text-slate-900 tabular-nums">
-                {d.precioMedio.toLocaleString('es-ES')} €
+                {d.precioMedio != null ? d.precioMedio.toLocaleString('es-ES') : '—'} €
               </td>
             ))}
           </tr>

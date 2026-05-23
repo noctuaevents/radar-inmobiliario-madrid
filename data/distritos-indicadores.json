@@ -1,23 +1,1556 @@
 [
-  { "slug": "centro",               "nombre": "Centro",               "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "arganzuela",           "nombre": "Arganzuela",           "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "retiro",               "nombre": "Retiro",               "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "salamanca",            "nombre": "Salamanca",            "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "chamartin",            "nombre": "Chamartín",            "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "tetuan",               "nombre": "Tetuán",               "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "chamberi",             "nombre": "Chamberí",             "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "fuencarral-el-pardo",  "nombre": "Fuencarral-El Pardo",  "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "moncloa-aravaca",      "nombre": "Moncloa-Aravaca",      "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "latina",               "nombre": "Latina",               "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "carabanchel",          "nombre": "Carabanchel",          "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "usera",                "nombre": "Usera",                "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "puente-de-vallecas",   "nombre": "Puente de Vallecas",   "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "moratalaz",            "nombre": "Moratalaz",            "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "ciudad-lineal",        "nombre": "Ciudad Lineal",        "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "hortaleza",            "nombre": "Hortaleza",            "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "villaverde",           "nombre": "Villaverde",           "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "villa-de-vallecas",    "nombre": "Villa de Vallecas",    "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "vicalvaro",            "nombre": "Vicálvaro",            "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "san-blas-canillejas",  "nombre": "San Blas-Canillejas",  "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] },
-  { "slug": "barajas",              "nombre": "Barajas",              "infraccionesPenales": { "valor": null, "valorAnterior": null, "periodo": null }, "infraccionesPor1000Hab": { "valor": null, "valorAnterior": null, "periodo": null }, "centrosEducativos": null, "centrosSalud": null, "bibliotecas": null, "instalacionesDeportivas": null, "superficieVerdeHa": null, "superficieVerdePorHab": null, "estacionesMetroCercanias": null, "estacionesBicimad": null, "poblacion": { "valor": null, "valorAnterior": null, "periodo": null }, "densidadHabKm2": null, "edadMedia": null, "rentaMediaHogar": { "valor": null, "valorAnterior": null, "periodo": null }, "verified": false, "ultimaActualizacion": null, "fuentes": [] }
+  {
+    "slug": "centro",
+    "nombre": "Centro",
+    "infraccionesPenales": {
+      "valor": 1097,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 7.5,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 111,
+    "centrosSalud": 5,
+    "bibliotecas": 2,
+    "instalacionesDeportivas": 11,
+    "superficieVerdeHa": 14.27,
+    "superficieVerdePorHab": 1,
+    "estacionesMetroCercanias": 30,
+    "estacionesBicimad": 12,
+    "poblacion": {
+      "valor": 145411,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 27803,
+    "edadMedia": 44.02,
+    "rentaMediaHogar": {
+      "valor": 44958,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "arganzuela",
+    "nombre": "Arganzuela",
+    "infraccionesPenales": {
+      "valor": 17,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 99,
+    "centrosSalud": 4,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 21,
+    "superficieVerdeHa": 40.74,
+    "superficieVerdePorHab": 2.6,
+    "estacionesMetroCercanias": 13,
+    "estacionesBicimad": 2,
+    "poblacion": {
+      "valor": 156559,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 23472,
+    "edadMedia": 45.4,
+    "rentaMediaHogar": {
+      "valor": 52857,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "retiro",
+    "nombre": "Retiro",
+    "infraccionesPenales": {
+      "valor": 12,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 88,
+    "centrosSalud": 2,
+    "bibliotecas": 0,
+    "instalacionesDeportivas": 17,
+    "superficieVerdeHa": 114.36,
+    "superficieVerdePorHab": 9.5,
+    "estacionesMetroCercanias": 8,
+    "estacionesBicimad": 4,
+    "poblacion": {
+      "valor": 119757,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 10987,
+    "edadMedia": 47.58,
+    "rentaMediaHogar": {
+      "valor": 64787,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "salamanca",
+    "nombre": "Salamanca",
+    "infraccionesPenales": {
+      "valor": 64,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.4,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 87,
+    "centrosSalud": 8,
+    "bibliotecas": 2,
+    "instalacionesDeportivas": 7,
+    "superficieVerdeHa": 7.42,
+    "superficieVerdePorHab": 0.5,
+    "estacionesMetroCercanias": 19,
+    "estacionesBicimad": 15,
+    "poblacion": {
+      "valor": 149778,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 17275,
+    "edadMedia": 46.23,
+    "rentaMediaHogar": {
+      "valor": 69147,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "chamartin",
+    "nombre": "Chamartín",
+    "infraccionesPenales": {
+      "valor": 148,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 123,
+    "centrosSalud": 2,
+    "bibliotecas": 2,
+    "instalacionesDeportivas": 15,
+    "superficieVerdeHa": 0,
+    "superficieVerdePorHab": 0,
+    "estacionesMetroCercanias": 22,
+    "estacionesBicimad": 9,
+    "poblacion": {
+      "valor": 148111,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 4323,
+    "edadMedia": 45.75,
+    "rentaMediaHogar": {
+      "valor": 79274,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "tetuan",
+    "nombre": "Tetuán",
+    "infraccionesPenales": {
+      "valor": 17,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 85,
+    "centrosSalud": 3,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 10,
+    "superficieVerdeHa": 0,
+    "superficieVerdePorHab": 0,
+    "estacionesMetroCercanias": 13,
+    "estacionesBicimad": 1,
+    "poblacion": {
+      "valor": 166211,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 18027,
+    "edadMedia": 44.08,
+    "rentaMediaHogar": {
+      "valor": 45762,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "chamberi",
+    "nombre": "Chamberí",
+    "infraccionesPenales": {
+      "valor": 48,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.3,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 58,
+    "centrosSalud": 0,
+    "bibliotecas": 0,
+    "instalacionesDeportivas": 2,
+    "superficieVerdeHa": 0,
+    "superficieVerdePorHab": 0,
+    "estacionesMetroCercanias": 21,
+    "estacionesBicimad": 5,
+    "poblacion": {
+      "valor": 141984,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 30338,
+    "edadMedia": 46.29,
+    "rentaMediaHogar": {
+      "valor": 65174,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "fuencarral-el-pardo",
+    "nombre": "Fuencarral-El Pardo",
+    "infraccionesPenales": {
+      "valor": 29,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 122,
+    "centrosSalud": 0,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 48,
+    "superficieVerdeHa": 16.29,
+    "superficieVerdePorHab": 0.6,
+    "estacionesMetroCercanias": 21,
+    "estacionesBicimad": 0,
+    "poblacion": {
+      "valor": 253898,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 1051,
+    "edadMedia": 43.75,
+    "rentaMediaHogar": {
+      "valor": 62385,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "moncloa-aravaca",
+    "nombre": "Moncloa-Aravaca",
+    "infraccionesPenales": {
+      "valor": 21,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.2,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 82,
+    "centrosSalud": 0,
+    "bibliotecas": 0,
+    "instalacionesDeportivas": 21,
+    "superficieVerdeHa": 1557.19,
+    "superficieVerdePorHab": 124.4,
+    "estacionesMetroCercanias": 18,
+    "estacionesBicimad": 3,
+    "poblacion": {
+      "valor": 125223,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 2716,
+    "edadMedia": 44.85,
+    "rentaMediaHogar": {
+      "valor": 71711,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "latina",
+    "nombre": "Latina",
+    "infraccionesPenales": {
+      "valor": 31,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 78,
+    "centrosSalud": 1,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 35,
+    "superficieVerdeHa": 9.9,
+    "superficieVerdePorHab": 0.4,
+    "estacionesMetroCercanias": 14,
+    "estacionesBicimad": 2,
+    "poblacion": {
+      "valor": 250396,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 9557,
+    "edadMedia": 46.55,
+    "rentaMediaHogar": {
+      "valor": 38078,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "carabanchel",
+    "nombre": "Carabanchel",
+    "infraccionesPenales": {
+      "valor": 61,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.2,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 90,
+    "centrosSalud": 0,
+    "bibliotecas": 0,
+    "instalacionesDeportivas": 44,
+    "superficieVerdeHa": 14.48,
+    "superficieVerdePorHab": 0.5,
+    "estacionesMetroCercanias": 16,
+    "estacionesBicimad": 0,
+    "poblacion": {
+      "valor": 274406,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 6340,
+    "edadMedia": 43.55,
+    "rentaMediaHogar": {
+      "valor": 36350,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "usera",
+    "nombre": "Usera",
+    "infraccionesPenales": {
+      "valor": 11,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 51,
+    "centrosSalud": 0,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 43,
+    "superficieVerdeHa": 31.78,
+    "superficieVerdePorHab": 2.1,
+    "estacionesMetroCercanias": 6,
+    "estacionesBicimad": 2,
+    "poblacion": {
+      "valor": 149113,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 19265,
+    "edadMedia": 42.61,
+    "rentaMediaHogar": {
+      "valor": 34651,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "puente-de-vallecas",
+    "nombre": "Puente de Vallecas",
+    "infraccionesPenales": {
+      "valor": 78,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.3,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 77,
+    "centrosSalud": 1,
+    "bibliotecas": 3,
+    "instalacionesDeportivas": 38,
+    "superficieVerdeHa": 58.82,
+    "superficieVerdePorHab": 2.3,
+    "estacionesMetroCercanias": 9,
+    "estacionesBicimad": 2,
+    "poblacion": {
+      "valor": 253048,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 18166,
+    "edadMedia": 43.3,
+    "rentaMediaHogar": {
+      "valor": 32666,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "moratalaz",
+    "nombre": "Moratalaz",
+    "infraccionesPenales": {
+      "valor": 8,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 34,
+    "centrosSalud": 0,
+    "bibliotecas": 0,
+    "instalacionesDeportivas": 27,
+    "superficieVerdeHa": 68.54,
+    "superficieVerdePorHab": 7.2,
+    "estacionesMetroCercanias": 4,
+    "estacionesBicimad": 4,
+    "poblacion": {
+      "valor": 95123,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 9766,
+    "edadMedia": 48.26,
+    "rentaMediaHogar": {
+      "valor": 42823,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "ciudad-lineal",
+    "nombre": "Ciudad Lineal",
+    "infraccionesPenales": {
+      "valor": 25,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 77,
+    "centrosSalud": 1,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 31,
+    "superficieVerdeHa": 2.58,
+    "superficieVerdePorHab": 0.1,
+    "estacionesMetroCercanias": 14,
+    "estacionesBicimad": 0,
+    "poblacion": {
+      "valor": 230035,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 19712,
+    "edadMedia": 46.01,
+    "rentaMediaHogar": {
+      "valor": 46937,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "hortaleza",
+    "nombre": "Hortaleza",
+    "infraccionesPenales": {
+      "valor": 24,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.1,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 83,
+    "centrosSalud": 2,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 64,
+    "superficieVerdeHa": 468.1,
+    "superficieVerdePorHab": 22.8,
+    "estacionesMetroCercanias": 10,
+    "estacionesBicimad": 3,
+    "poblacion": {
+      "valor": 205182,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 7375,
+    "edadMedia": 42.8,
+    "rentaMediaHogar": {
+      "valor": 61472,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "villaverde",
+    "nombre": "Villaverde",
+    "infraccionesPenales": {
+      "valor": 38,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.2,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 52,
+    "centrosSalud": 0,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 32,
+    "superficieVerdeHa": 33.49,
+    "superficieVerdePorHab": 2,
+    "estacionesMetroCercanias": 9,
+    "estacionesBicimad": 0,
+    "poblacion": {
+      "valor": 167952,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 8398,
+    "edadMedia": 42.11,
+    "rentaMediaHogar": {
+      "valor": 35011,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "villa-de-vallecas",
+    "nombre": "Villa de Vallecas",
+    "infraccionesPenales": {
+      "valor": 46,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.4,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 38,
+    "centrosSalud": 0,
+    "bibliotecas": 0,
+    "instalacionesDeportivas": 33,
+    "superficieVerdeHa": 76.13,
+    "superficieVerdePorHab": 6.2,
+    "estacionesMetroCercanias": 6,
+    "estacionesBicimad": 0,
+    "poblacion": {
+      "valor": 122337,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 2363,
+    "edadMedia": 39.96,
+    "rentaMediaHogar": {
+      "valor": 39836,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "vicalvaro",
+    "nombre": "Vicálvaro",
+    "infraccionesPenales": {
+      "valor": 31,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.3,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 26,
+    "centrosSalud": 0,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 9,
+    "superficieVerdeHa": 0,
+    "superficieVerdePorHab": 0,
+    "estacionesMetroCercanias": 5,
+    "estacionesBicimad": 0,
+    "poblacion": {
+      "valor": 89772,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 4185,
+    "edadMedia": 40.92,
+    "rentaMediaHogar": {
+      "valor": 42870,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "san-blas-canillejas",
+    "nombre": "San Blas-Canillejas",
+    "infraccionesPenales": {
+      "valor": 33,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.2,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 63,
+    "centrosSalud": 0,
+    "bibliotecas": 3,
+    "instalacionesDeportivas": 26,
+    "superficieVerdeHa": 39.63,
+    "superficieVerdePorHab": 2.4,
+    "estacionesMetroCercanias": 10,
+    "estacionesBicimad": 2,
+    "poblacion": {
+      "valor": 166583,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 5868,
+    "edadMedia": 43.8,
+    "rentaMediaHogar": {
+      "valor": 44468,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  },
+  {
+    "slug": "barajas",
+    "nombre": "Barajas",
+    "infraccionesPenales": {
+      "valor": 17,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "infraccionesPor1000Hab": {
+      "valor": 0.3,
+      "valorAnterior": null,
+      "periodo": "2026"
+    },
+    "centrosEducativos": 24,
+    "centrosSalud": 0,
+    "bibliotecas": 1,
+    "instalacionesDeportivas": 22,
+    "superficieVerdeHa": 195.67,
+    "superficieVerdePorHab": 39.4,
+    "estacionesMetroCercanias": 8,
+    "estacionesBicimad": 2,
+    "poblacion": {
+      "valor": 49612,
+      "valorAnterior": null,
+      "periodo": "2024"
+    },
+    "densidadHabKm2": 1173,
+    "edadMedia": 43.34,
+    "rentaMediaHogar": {
+      "valor": 58405,
+      "valorAnterior": null,
+      "periodo": "2023"
+    },
+    "verified": false,
+    "ultimaActualizacion": "2026-05",
+    "fuentes": [
+      {
+        "campo": "demografia",
+        "fuente": "Ayuntamiento de Madrid — Padrón Municipal por distrito y barrio (datos.madrid.es, 2024)",
+        "url": "https://datos.madrid.es/dataset/300557-0-poblacion-distrito-barrio/resource/300557-0-poblacion-distrito-barrio-csv/download/300557-0-poblacion-distrito-barrio-csv.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "renta",
+        "fuente": "INE — Atlas de Distribución de Renta de los Hogares (ADRH), op. 30803, 2023",
+        "url": "https://www.ine.es/experimental/atlas/experimental_atlas.htm",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "edad",
+        "fuente": "Ayuntamiento de Madrid — Anuario Estadístico. Edad media por distrito.",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Areas-de-informacion-estadistica/Demografia-y-Poblacion/",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "verde-movilidad",
+        "fuente": "Ayuntamiento de Madrid — Superficie Parques HSyF (datos.madrid.es); CRTM — GeoJSON estaciones Metro y Cercanías (datos.crtm.es); EMT BiciMAD — Estaciones (datos.emtmadrid.es)",
+        "url": "https://datos.madrid.es/dataset/300266-0-arbolado-superficie/resource/300266-0-arbolado-superficie-xlsx/download/300266-0-arbolado-superficie-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "equipamientos",
+        "fuente": "Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid + Ayuntamiento de Madrid",
+        "url": "https://datos.madrid.es/dataset/300614-0-centros-educativos/resource/300614-1-centros-educativos-csv/download/300614-0-centros-educativos.csv",
+        "fechaConsulta": "2026-05-23"
+      },
+      {
+        "campo": "seguridad",
+        "fuente": "Policía Municipal de Madrid — Datos estadísticos actuaciones",
+        "url": "https://datos.madrid.es/dataset/212616-0-policia-estadisticas/resource/212616-0-policia-estadisticas-xlsx/download/212616-0-policia-estadisticas-xlsx.xlsx",
+        "fechaConsulta": "2026-05-23"
+      }
+    ]
+  }
 ]

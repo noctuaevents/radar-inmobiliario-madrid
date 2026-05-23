@@ -2,15 +2,15 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Sobre el proyecto',
-  description: 'Qué es Radar Inmobiliario Madrid y cómo se elaboran los datos.',
+  description: 'Qué es Radar Inmobiliario y cómo se elaboran los datos.',
 }
 
 export default function SobrePage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-10 prose prose-slate">
-      <h1>Sobre Radar Inmobiliario Madrid</h1>
+      <h1>Sobre Radar Inmobiliario</h1>
       <p>
-        Radar Inmobiliario Madrid es un proyecto de inteligencia inmobiliaria independiente que
+        Radar Inmobiliario es un proyecto de inteligencia inmobiliaria independiente que
         analiza los precios del mercado de compraventa en la ciudad de Madrid.
       </p>
       <h2>Metodología</h2>
@@ -22,7 +22,7 @@ export default function SobrePage() {
       <h2>Contacto</h2>
       <p>
         Para consultas, colaboraciones o correcciones, escríbenos a{' '}
-        <a href="mailto:hola@radar-madrid.es">hola@radar-madrid.es</a>.
+        <a href="mailto:hola@radarinmobiliario.es">hola@radarinmobiliario.es</a>.
       </p>
     </div>
   )

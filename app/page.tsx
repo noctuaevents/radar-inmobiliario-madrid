@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getDistritos } from '@/lib/data'
+import { HeroPortada } from '@/components/layout/HeroPortada'
 import { MapaMadridHero } from '@/components/map/MapaMadridHero'
 import { MacroTicker } from '@/components/data/MacroTicker'
 import { DistritoHeatmap } from '@/components/data/DistritoHeatmap'
@@ -11,6 +12,23 @@ import barriosRaw from '@/data/barrios-detalle.json'
 import type { BarrioDetalle } from '@/types/barrio'
 
 const barrios = barriosRaw as BarrioDetalle[]
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Radar Inmobiliario',
+  url: 'https://radarinmobiliario.es',
+  description:
+    'Inteligencia de mercado para el inversor inmobiliario. Precios €/m², rentabilidad y tendencias por distrito y barrio.',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: 'https://radarinmobiliario.es/distritos/{search_term_string}',
+    },
+    'query-input': 'required name=search_term_string',
+  },
+}
 const conPrecioB = barrios.filter((b) => b.precio_m2_actual != null)
 const conVarB = barrios.filter((b) => b.variacion_anual_pct != null)
 
@@ -22,8 +40,8 @@ const masBaratos = [...conPrecioB]
   .slice(0, 5)
 
 export const metadata: Metadata = {
-  title: 'Radar Inmobiliario Madrid — Precios y tendencias por distrito',
-  description: 'Sigue la evolución del mercado inmobiliario en Madrid: precios €/m², variaciones anuales y transacciones en los 21 distritos.',
+  title: 'Radar Inmobiliario — Precio m² por Distrito y Barrio Madrid 2026',
+  description: 'Precios de vivienda y alquiler en Madrid por distrito y barrio. Rankings, comparador y análisis del mercado inmobiliario. Datos verificados abril 2026.',
 }
 
 const PINNED_SPOTLIGHT_SLUG = 'san-blas-canillejas'
@@ -57,8 +75,18 @@ export default function HomePage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+      />
+
+      {/* ── HERO PORTADA ─────────────────────────────────────────────── */}
+      <HeroPortada numDistritos={distritos.length} numBarrios={barrios.length} />
+
       {/* ── TICKER MACRO ─────────────────────────────────────────────── */}
-      <MacroTicker />
+      <div id="contenido">
+        <MacroTicker />
+      </div>
 
       {/* ── SPLIT HERO ───────────────────────────────────────────────── */}
       <section className="bg-stone-50 relative overflow-hidden">

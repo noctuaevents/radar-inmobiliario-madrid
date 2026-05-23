@@ -8,18 +8,25 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://radar-inmobiliario-madrid.vercel.app'
+    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://radarinmobiliario.es'
   ),
   title: {
-    default: 'Radar Inmobiliario Madrid',
-    template: '%s · Radar Inmobiliario Madrid',
+    default: 'Radar Inmobiliario',
+    template: '%s · Radar Inmobiliario',
   },
   description:
-    'Inteligencia inmobiliaria sobre Madrid. Precios por distrito y barrio, rankings y análisis de mercado.',
+    'Inteligencia de mercado para el inversor inmobiliario. Precios €/m², rentabilidad y tendencias por distrito y barrio.',
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
-    siteName: 'Radar Inmobiliario Madrid',
+    siteName: 'Radar Inmobiliario',
     locale: 'es_ES',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    site: '@RadarInmobiliario',
   },
 }
 

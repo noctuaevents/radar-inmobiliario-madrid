@@ -47,7 +47,10 @@ export function filterCandidates(items, distritoSlugs) {
 }
 
 async function fetchSource(source) {
-  const res = await fetch(source.url, { signal: AbortSignal.timeout(30_000) })
+  const res = await fetch(source.url, {
+    signal: AbortSignal.timeout(30_000),
+    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; RadarInmobiliarioMadrid/1.0; +https://radar-inmobiliario-madrid.vercel.app)' },
+  })
   if (!res.ok) throw new Error(`HTTP ${res.status}`)
   const xml = await res.text()
   return parseRssXml(xml)
@@ -97,6 +100,35 @@ ${bl}
 Reglas:
 - Solo incluye distritos/barrios cuyo nombre o slug aparezca explícitamente en la fuente.
 - Si no se mencionan zonas concretas, devuelve arrays vacíos.
+- El draft cita la fuente al final con un párrafo "Fuente: [nombre fuente]".
+- No inventes datos numéricos que no estén en la fuente.`
+}
+
+function buildUrbanismoPrompt(distritos, barrios) {
+  const dl = distritos.map((d) => `- ${d.slug} (${d.nombre})`).join('\n')
+  const bl = barrios.map((b) => `- ${b.slug} (${b.nombre})`).join('\n')
+  return `Eres redactor del portal Radar Inmobiliario Madrid, especializado en obras, urbanismo y políticas de vivienda. Te paso titular y extracto de una fuente sobre Madrid.
+
+Si la noticia NO trata de obras, proyectos inmobiliarios, urbanismo, vivienda pública o políticas de vivienda en Madrid, devuelve exclusivamente: {"skip": true}
+
+Si sí trata de estos temas, devuelve un JSON con: titular (string), resumen (string ≤200 chars), draft (markdown 200-400 palabras en español neutro castellano, tono periodístico-analítico, sin opinión), distritos (array de slugs), barrios (array de slugs), tags (array de strings, kebab-case), categoria (string).
+
+categoria: "mercado" si la noticia refleja o mueve el precio del m² en Madrid (nuevas promociones, precios de suelo, proyectos que aumentan oferta). "profesional" en cualquier otro caso (normativa general, organización municipal, procesos administrativos).
+
+Para los distritos y barrios: infiere la zona a partir de nombres de calles, plazas, colonias o referencias geográficas aunque no se mencionen los slugs exactos. Sé proactivo en la identificación geográfica.
+
+En los tags incluye siempre:
+- Tipo de actuación (uno): "obra-publica", "politica-vivienda", "proyecto-privado" o "normativa-urbanistica"
+- Estado si se menciona (uno): "anunciado", "aprobado", "en-licitacion", "en-ejecucion" o "finalizado"
+- Promotor si se menciona (uno): "ayuntamiento-madrid", "comunidad-de-madrid", "promotora-privada"
+
+Slugs válidos de distritos:
+${dl}
+
+Slugs válidos de barrios:
+${bl}
+
+Reglas:
 - El draft cita la fuente al final con un párrafo "Fuente: [nombre fuente]".
 - No inventes datos numéricos que no estén en la fuente.`
 }
@@ -175,7 +207,8 @@ async function main() {
   const distritos = loadDistritosFull()
   const barrios = loadBarriosFull()
   const distritoSlugs = distritos.map((d) => d.slug)
-  const system = buildSystemPrompt(distritos, barrios)
+  const systemGeneral = buildSystemPrompt(distritos, barrios)
+  const systemUrbanismo = buildUrbanismoPrompt(distritos, barrios)
 
   const seen = loadSeen()
   const inboxDir = path.join(ROOT, 'content', 'noticias', '_inbox')
@@ -189,9 +222,16 @@ async function main() {
     try {
       const items = await fetchSource(source)
       const candidates = filterCandidates(items, distritoSlugs).filter((it) => !seen.has(it.link))
+      const system = source.categoria === 'urbanismo' ? systemUrbanismo : systemGeneral
+      let skipped = 0
       for (const item of candidates) {
         try {
           const drafted = await draftWithClaude(client, system, source, item)
+          if (drafted.skip) {
+            skipped++
+            seen.add(item.link)
+            continue
+          }
           const file = writeCandidateFromDraft(drafted, source, item, inboxDir)
           if (file) totalNuevos++
           seen.add(item.link)
@@ -200,7 +240,8 @@ async function main() {
           console.warn(`  draft failed for ${item.link}: ${e.message}`)
         }
       }
-      console.log(`✓ ${source.nombre}: ${candidates.length} candidato(s)`)
+      const skipInfo = skipped ? ` (${skipped} descartado(s))` : ''
+      console.log(`✓ ${source.nombre}: ${candidates.length} candidato(s)${skipInfo}`)
     } catch (e) {
       totalFallos++
       console.warn(`✗ ${source.nombre}: ${e.message}`)

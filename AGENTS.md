@@ -1,3 +1,14 @@
+<!-- BEGIN:comunicacion -->
+# Comunicación con el propietario
+
+El usuario **no es programador ni experto en inmobiliaria**. En el chat, usa español
+sencillo: evita jerga técnica (slug, MDX, deploy, parser…) y financiera sin explicar.
+Di primero qué significa en la práctica y qué debe hacer él, si algo.
+
+**Excepción:** textos públicos del portal (noticias, artículos, fichas) mantienen tono
+profesional para inversores — ver subagente `@redactor`.
+<!-- END:comunicacion -->
+
 <!-- BEGIN:nextjs-agent-rules -->
 # This is NOT the Next.js you know
 
@@ -57,3 +68,51 @@ Slugs propios que difieren de Idealista: `san-blas-canillejas` → Idealista usa
 npm test   # vitest — 104 tests (mayo 2026)
 ```
 <!-- END:data-layer -->
+
+<!-- BEGIN:noticias-workflow -->
+# Noticias — redacción y publicación
+
+Cuando el usuario pegue noticias en el chat (tabla de Perplexity, lista o texto
+con enlaces), redáctalas como entradas del portal y publícalas. Una por archivo.
+
+## Pasos
+
+1. Por cada noticia, crea un borrador en `content/noticias/_inbox/{slug}.md`.
+   `slug` = `AAAA-MM-DD-titular-en-kebab-case` (fecha de hoy, máx. 90 caracteres).
+2. Valida: `npm run validate:noticias`.
+3. Publica: `npm run noticias:publish {slug}` (mueve `_inbox/{slug}.md` → `{slug}.mdx`).
+4. Avisa al usuario para que haga commit + push (el deploy es automático en Vercel).
+
+Antes de redactar, descarta noticias cuya `fuente.url` ya exista en un `.mdx`
+publicado o en `_inbox` (deduplicación). No inventes datos: cifras, plazos y
+ubicaciones deben venir de la fuente.
+
+## Formato del archivo
+
+Frontmatter YAML obligatorio (ver `types/noticias.ts` y `scripts/validate-noticias.mjs`):
+
+- `title` — titular reescrito, claro, sin clickbait.
+- `fecha` — AAAA-MM-DD, fecha de publicación en el portal (hoy).
+- `resumen` — máx. 200 caracteres, el dato clave.
+- `fuente` — `{ nombre, url, fechaPublicacion }`. `url` http(s) real;
+  `fechaPublicacion` es la fecha real del artículo original.
+- `distritos` / `barrios` — arrays de slugs válidos (`data/distritos.json`,
+  `data/barrios.json`). Infiere la zona por calles, plazas o estaciones. Vacíos
+  si la noticia afecta a toda la ciudad.
+- `tags` — kebab-case. Para obras/urbanismo añade tipo de actuación
+  (`obra-publica` | `politica-vivienda` | `proyecto-privado` | `normativa-urbanistica`),
+  estado (`anunciado` | `aprobado` | `en-licitacion` | `en-ejecucion` | `finalizado`)
+  y promotor (`ayuntamiento-madrid` | `comunidad-de-madrid` | `promotora-privada`).
+  Los tags determinan el color de la tarjeta (ver `lib/noticiasView.ts`).
+- `categoria` — `mercado` (si mueve el precio del m²: precios, oferta, rentabilidad)
+  o `profesional` (obras, urbanismo, transporte, seguridad, normativa).
+
+Cuerpo: markdown 200-400 palabras, español de España, tono periodístico-analítico,
+sin opinión. Termina con un párrafo `Fuente: [nombre del medio].`
+
+## Búsqueda de noticias
+
+El prompt maestro para buscar en Perplexity está en `docs/prompt-perplexity-noticias.md`.
+El script `scripts/noticias-from-perplexity.mjs` (`npm run noticias:redactar`) hace
+la redacción en lote a partir de un JSON; es opcional, para tandas grandes.
+<!-- END:noticias-workflow -->

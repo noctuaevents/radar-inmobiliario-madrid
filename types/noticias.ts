@@ -16,6 +16,13 @@ export interface NoticiaMeta {
   barrios: string[]
   tags: string[]
   categoria: NoticiaCategoria
+  imagen?: string
+  metricasDestacadas?: Array<{
+    label: string
+    valor: string
+    sub?: string
+    accent?: boolean
+  }>
 }
 
 export interface Noticia {

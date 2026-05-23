@@ -34,7 +34,7 @@ export function RankingTable({ distritos, caption }: RankingTableProps) {
                 </Link>
               </td>
               <td className="py-3 px-2 text-right font-bold text-slate-900">
-                {d.precioMedio.toLocaleString('es-ES')}
+                {d.precioMedio != null ? d.precioMedio.toLocaleString('es-ES') : '—'}
               </td>
               <td className="py-3 px-2 text-right">
                 <PriceBadge variacion={d.variacionAnual} />

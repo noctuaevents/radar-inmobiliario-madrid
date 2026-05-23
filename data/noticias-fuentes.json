@@ -30,5 +30,21 @@
     "tipo": "rss",
     "url": "https://www.idealista.com/news/feed",
     "habilitada": false
+  },
+  {
+    "id": "ayuntamiento-madrid",
+    "nombre": "Ayuntamiento de Madrid",
+    "categoria": "urbanismo",
+    "tipo": "rss",
+    "url": "https://www.madrid.es/ContentPublisher/jsp/apl/obtenerRSS.jsp?tipoContenido=Noticia&idCanal=e40362215c483510VgnVCM2000001f4a900aRCRD",
+    "habilitada": true
+  },
+  {
+    "id": "elmundo-madrid",
+    "nombre": "El Mundo — Madrid",
+    "categoria": "urbanismo",
+    "tipo": "rss",
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/madrid.xml",
+    "habilitada": true
   }
 ]

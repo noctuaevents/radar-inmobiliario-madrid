@@ -3,8 +3,8 @@ import { getRankingMasSuben } from '@/lib/data'
 import { RankingTable } from '@/components/data/RankingTable'
 
 export const metadata: Metadata = {
-  title: 'Distritos que más suben',
-  description: 'Ranking de los distritos de Madrid con mayor variación interanual del precio.',
+  title: 'Distritos que más suben en Madrid 2026: Variación anual del precio',
+  description: 'Ranking de los distritos de Madrid con mayor subida de precios inmobiliarios en el último año. Datos de variación anual verificados a mayo 2026.',
 }
 
 export default function MasSubenPage() {

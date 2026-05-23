@@ -2,9 +2,9 @@ import type { Metadata } from 'next'
 import { CalculadoraRentabilidad } from '@/components/herramientas/CalculadoraRentabilidad'
 
 export const metadata: Metadata = {
-  title: 'Calculadora de rentabilidad por alquiler · Radar Inmobiliario Madrid',
+  title: 'Calculadora de rentabilidad por alquiler',
   description:
-    'Calcula la rentabilidad estimada de una inversión inmobiliaria con datos de Madrid 2026.',
+    'Calcula la rentabilidad bruta de cualquier inmueble en Madrid. Introduce precio de compra y alquiler estimado y obtén el rendimiento anual en segundos.',
 }
 
 export default function RentabilidadPage() {

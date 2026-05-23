@@ -3,8 +3,8 @@ import { getRankingMasBaratos } from '@/lib/data'
 import { RankingTable } from '@/components/data/RankingTable'
 
 export const metadata: Metadata = {
-  title: 'Distritos más baratos',
-  description: 'Ranking de los distritos de Madrid con menor precio por metro cuadrado.',
+  title: 'Distritos más baratos de Madrid 2026: Precio m² más bajo',
+  description: 'Ranking de los distritos más económicos de Madrid por precio medio en €/m². Oportunidades de inversión inmobiliaria con datos verificados 2026.',
 }
 
 export default function MasBaratosPage() {

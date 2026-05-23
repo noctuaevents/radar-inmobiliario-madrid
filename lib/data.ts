@@ -30,15 +30,15 @@ export function getBarrioBySlug(slug: string): Barrio | undefined {
 }
 
 export function getRankingMasCaros(): Distrito[] {
-  return [...getDistritos()].sort((a, b) => b.precioMedio - a.precioMedio)
+  return [...getDistritos()].sort((a, b) => (b.precioMedio ?? 0) - (a.precioMedio ?? 0))
 }
 
 export function getRankingMasSuben(): Distrito[] {
-  return [...getDistritos()].sort((a, b) => b.variacionAnual - a.variacionAnual)
+  return [...getDistritos()].sort((a, b) => (b.variacionAnual ?? 0) - (a.variacionAnual ?? 0))
 }
 
 export function getRankingMasBaratos(): Distrito[] {
-  return [...getDistritos()].sort((a, b) => a.precioMedio - b.precioMedio)
+  return [...getDistritos()].sort((a, b) => (a.precioMedio ?? 0) - (b.precioMedio ?? 0))
 }
 
 export function generateMockHistorial(

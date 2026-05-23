@@ -13,8 +13,8 @@ interface MapaMadridProps {
 
 interface TooltipData {
   nombre: string
-  precio: number
-  variacion: number
+  precio: number | null
+  variacion: number | null
   pendiente: boolean
 }
 
@@ -72,7 +72,7 @@ export function MapaMadrid({ distritos }: MapaMadridProps) {
             geographies.map((geo) => {
               const name: string = geo.properties.NOMBRE ?? geo.properties.name ?? ''
               const distrito = findDistrito(name)
-              const color = distrito
+              const color = distrito && distrito.variacionAnual != null
                 ? getVariacionColor(distrito.variacionAnual)
                 : '#e2e8f0'
               const pendiente = distrito ? !distrito.ultimaActualizacion : false
@@ -118,7 +118,7 @@ export function MapaMadrid({ distritos }: MapaMadridProps) {
         >
           <p className="font-bold text-slate-900">{tooltip.nombre}</p>
           <p className="text-slate-600 tabular-nums">
-            {tooltip.precio.toLocaleString('es-ES')} €/m²
+            {tooltip.precio != null ? `${tooltip.precio.toLocaleString('es-ES')} €/m²` : '—'}
           </p>
           {tooltip.variacion != null ? (
             <p
