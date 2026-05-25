@@ -43,11 +43,14 @@ export default async function NoticiaPage({ params }: Props) {
       name: 'Radar Inmobiliario',
       url: 'https://radarinmobiliario.es',
     },
-    url: noticia.meta.fuente?.url ?? `https://radarinmobiliario.es/noticias/${slug}`,
+    url: `https://radarinmobiliario.es/noticias/${slug}`,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': `https://radarinmobiliario.es/noticias/${slug}`,
     },
+    ...(noticia.meta.fuente?.url
+      ? { citation: noticia.meta.fuente.url }
+      : {}),
   }
 
   return (
