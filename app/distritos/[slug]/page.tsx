@@ -104,11 +104,40 @@ export default async function DistritoPage({ params }: Props) {
       : {}),
   }
 
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Inicio',
+        item: 'https://radarinmobiliario.es',
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Distritos',
+        item: 'https://radarinmobiliario.es/distritos',
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: distrito.nombre,
+        item: `https://radarinmobiliario.es/distritos/${slug}`,
+      },
+    ],
+  }
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(placeSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <div className="bg-stone-50 min-h-screen">
       <div className="max-w-6xl mx-auto px-4 py-10 md:py-14">

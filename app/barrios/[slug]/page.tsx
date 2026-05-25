@@ -61,8 +61,56 @@ export default async function BarrioPage({ params }: Props) {
   const distritoParent = barrio ? getDistritoBySlug(barrio.distrito) : null
   const barriosDelDistrito = distrito ? getBarriosByDistrito(slug).slice(0, 6) : []
 
+  const breadcrumbItems: Array<{ '@type': string; position: number; name: string; item: string }> = [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Inicio',
+      item: 'https://radarinmobiliario.es',
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Distritos',
+      item: 'https://radarinmobiliario.es/distritos',
+    },
+  ]
+
+  if (distritoParent) {
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 3,
+      name: distritoParent.nombre,
+      item: `https://radarinmobiliario.es/distritos/${distritoParent.slug}`,
+    })
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 4,
+      name: entidad.nombre,
+      item: `https://radarinmobiliario.es/barrios/${slug}`,
+    })
+  } else {
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 3,
+      name: entidad.nombre,
+      item: `https://radarinmobiliario.es/barrios/${slug}`,
+    })
+  }
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbItems,
+  }
+
   return (
-    <div className="max-w-4xl mx-auto px-4 py-10">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div className="max-w-4xl mx-auto px-4 py-10">
       {/* Breadcrumb */}
       <nav className="text-xs text-slate-400 mb-6 flex items-center gap-1">
         <Link href="/distritos" className="hover:text-emerald-600">
@@ -150,6 +198,7 @@ export default async function BarrioPage({ params }: Props) {
           limit={5}
         />
       </section>
-    </div>
+      </div>
+    </>
   )
 }
