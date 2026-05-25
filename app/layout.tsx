@@ -16,9 +16,6 @@ export const metadata: Metadata = {
   },
   description:
     'Inteligencia de mercado para el inversor inmobiliario. Precios €/m², rentabilidad y tendencias por distrito y barrio.',
-  alternates: {
-    canonical: '/',
-  },
   openGraph: {
     siteName: 'Radar Inmobiliario',
     locale: 'es_ES',
