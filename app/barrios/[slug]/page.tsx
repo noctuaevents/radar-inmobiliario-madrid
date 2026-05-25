@@ -37,10 +37,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title,
       description,
-      url: `https://radarinmobiliario.es/barrios/${slug}`,
+      url: `https://radarinmobiliario.es/${barrio ? 'barrios' : 'distritos'}/${slug}`,
       type: 'website',
     },
     twitter: {
+      card: 'summary_large_image',
       title,
       description,
     },
