@@ -28,9 +28,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!entidad) return {}
   const precioText = entidad.precioMedio != null ? entidad.precioMedio.toLocaleString('es-ES') : '—'
   const variacionText = entidad.variacionAnual != null ? `${entidad.variacionAnual > 0 ? '+' : ''}${entidad.variacionAnual}%` : '—'
+  const tipo = barrio ? 'Barrio' : 'Distrito'
+  const title = `${entidad.nombre} Madrid: Precio m² 2026`
+  const description = `${tipo} ${entidad.nombre}: ${precioText} €/m² con variación del ${variacionText} interanual. Datos reales mayo 2026.`
   return {
-    title: `${entidad.nombre} Madrid: Precio m² 2026`,
-    description: `Precio del m² en ${entidad.nombre}: ${precioText} €/m² con variación del ${variacionText} interanual.`,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      url: `https://radarinmobiliario.es/barrios/${slug}`,
+      type: 'website',
+    },
+    twitter: {
+      title,
+      description,
+    },
   }
 }
 

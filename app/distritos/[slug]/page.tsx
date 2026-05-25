@@ -28,9 +28,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!distrito) return {}
   const precioText = distrito.precioMedio != null ? distrito.precioMedio.toLocaleString('es-ES') : '—'
   const variacionText = distrito.variacionAnual != null ? `${distrito.variacionAnual > 0 ? '+' : ''}${distrito.variacionAnual}%` : '—'
+  const title = `${distrito.nombre} Madrid: Precio Vivienda y Alquiler 2026`
+  const description = `Análisis del mercado inmobiliario en ${distrito.nombre}: ${precioText} €/m² con variación del ${variacionText} interanual.`
   return {
-    title: `${distrito.nombre} Madrid: Precio Vivienda y Alquiler 2026`,
-    description: `Análisis del mercado inmobiliario en ${distrito.nombre}: ${precioText} €/m² con variación del ${variacionText} interanual.`,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      url: `https://radarinmobiliario.es/distritos/${slug}`,
+      type: 'website',
+    },
+    twitter: {
+      title,
+      description,
+    },
   }
 }
 
