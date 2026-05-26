@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
-import { ArrowUpRight, Search } from 'lucide-react'
+import { ArrowUpRight, Info, Search } from 'lucide-react'
 import type { Distrito } from '@/types'
 
 type SortCol =
@@ -151,7 +151,15 @@ export function DistritosTable({ distritos }: DistritosTableProps) {
                 Var 12m
               </Th>
               <Th col="alquilerM2" sort={sort} onSort={handleSort} align="right">
-                Alquiler
+                <span className="inline-flex items-center gap-1">
+                  Alquiler
+                  <span
+                    title="Precio de alquiler mensual (€/m²) según anuncios activos en Idealista. Refleja el mercado libre; puede ser superior a la media oficial del Ayuntamiento, que incluye contratos antiguos y vivienda protegida."
+                    className="cursor-help"
+                  >
+                    <Info className="w-3 h-3 text-slate-400 shrink-0" />
+                  </span>
+                </span>
               </Th>
               <Th col="rentabilidadBrutaPct" sort={sort} onSort={handleSort} align="right">
                 Rent. bruta
